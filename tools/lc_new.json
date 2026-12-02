@@ -548,5 +548,30 @@
 "upd": "June 21, 2026",
 "aq": "Moderate",
 "bu": "2208 University of Las Americas, Puebla"
+},
+"cologne": {
+"url": "https://livingcost.org/cost/germany/nw/cologne",
+"v": [
+1941.0,
+892.0,
+1049.0,
+538.0,
+208.0,
+3341.0,
+95.0,
+16.2,
+74.1,
+5.56,
+4.07,
+1071.0,
+805.0,
+150.0,
+40.5,
+69.0
+],
+"pop": "1.09M",
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "168 University of Cologne"
 }
 }
