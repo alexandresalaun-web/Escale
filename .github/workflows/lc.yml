@@ -1,0 +1,21 @@
+name: Coût de la vie (livingcost)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python tools/lc.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase || true
+          git add tools/lc_new.json
+          git diff --cached --quiet || git commit -m "Coût de la vie livingcost"
+          git push
