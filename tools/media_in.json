@@ -1,50 +1,10 @@
 {
-"monterrey": {
-"q": "Monterrey",
+"puebla": {
+"q": "Puebla",
 "yt": [
-"study abroad Monterrey student life",
-"cost of living in Monterrey",
-"Monterrey travel guide"
-]
-},
-"montevideo": {
-"q": "Montevideo",
-"yt": [
-"study abroad Montevideo student life",
-"cost of living in Montevideo",
-"Montevideo travel guide"
-]
-},
-"newdelhi": {
-"q": "New Delhi",
-"yt": [
-"study abroad New Delhi student life",
-"cost of living in New Delhi",
-"New Delhi travel guide"
-]
-},
-"lappeenranta": {
-"q": "Lappeenranta",
-"yt": [
-"study abroad Lappeenranta student life",
-"cost of living in Lappeenranta",
-"Lappeenranta travel guide"
-]
-},
-"nagoya": {
-"q": "Nagoya",
-"yt": [
-"study abroad Nagoya student life",
-"cost of living in Nagoya",
-"Nagoya travel guide"
-]
-},
-"pampelune": {
-"q": "Pamplona",
-"yt": [
-"study abroad Pamplona student life",
-"cost of living in Pamplona",
-"Pamplona travel guide"
+"study abroad Puebla student life",
+"cost of living in Puebla",
+"Puebla travel guide"
 ]
 },
 "maastricht": {
@@ -55,44 +15,68 @@
 "Maastricht travel guide"
 ]
 },
-"cologne": {
-"q": "Cologne",
+"liege": {
+"q": "Liege",
 "yt": [
-"study abroad Cologne student life",
-"cost of living in Cologne",
-"Cologne travel guide"
+"study abroad Liege student life",
+"cost of living in Liege",
+"Liege travel guide"
 ]
 },
-"gand": {
-"q": "Ghent",
+"bucarest": {
+"q": "Bucharest",
 "yt": [
-"study abroad Ghent student life",
-"cost of living in Ghent",
-"Ghent travel guide"
+"study abroad Bucharest student life",
+"cost of living in Bucharest",
+"Bucharest travel guide"
 ]
 },
-"linkoping": {
-"q": "Link\u00f6ping",
+"zagreb": {
+"q": "Zagreb",
 "yt": [
-"study abroad Link\u00f6ping student life",
-"cost of living in Link\u00f6ping",
-"Link\u00f6ping travel guide"
+"study abroad Zagreb student life",
+"cost of living in Zagreb",
+"Zagreb travel guide"
 ]
 },
-"valparaiso": {
-"q": "Valparaiso",
+"mayence": {
+"q": "Mainz",
 "yt": [
-"study abroad Valparaiso student life",
-"cost of living in Valparaiso",
-"Valparaiso travel guide"
+"study abroad Mainz student life",
+"cost of living in Mainz",
+"Mainz travel guide"
 ]
 },
-"puebla": {
-"q": "Puebla",
+"francfort": {
+"q": "Frankfurt",
 "yt": [
-"study abroad Puebla student life",
-"cost of living in Puebla",
-"Puebla travel guide"
+"study abroad Frankfurt student life",
+"cost of living in Frankfurt",
+"Frankfurt travel guide"
+]
+},
+"groningue": {
+"q": "Groningen",
+"yt": [
+"study abroad Groningen student life",
+"cost of living in Groningen",
+"Groningen travel guide"
+]
+},
+"odense": {
+"q": "Odense",
+"yt": [
+"study abroad Odense student life",
+"cost of living in Odense",
+"Odense travel guide"
+]
+},
+"turku": {
+"q": "Turku",
+"yt": [
+"study abroad Turku student life",
+"cost of living in Turku",
+"Turku travel guide"
 ]
 }
 }
