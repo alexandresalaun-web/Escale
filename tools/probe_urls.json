@@ -1,1 +1,42 @@
-{"LCTEST": ["https://livingcost.org/cost/thailand/bangkok", "https://livingcost.org/cost/lithuania/vilnius"]}
+{
+"UNS_vilnius": [
+"https://unsplash.com/s/photos/vilnius?orientation=landscape",
+"https://unsplash.com/s/photos/lithuanian-food?orientation=landscape"
+],
+"UNS_athenes": [
+"https://unsplash.com/s/photos/athens?orientation=landscape",
+"https://unsplash.com/s/photos/greek-food?orientation=landscape"
+],
+"UNS_hanoi": [
+"https://unsplash.com/s/photos/hanoi?orientation=landscape",
+"https://unsplash.com/s/photos/vietnamese-food?orientation=landscape"
+],
+"UNS_sherbrooke": [
+"https://unsplash.com/s/photos/sherbrooke?orientation=landscape",
+"https://unsplash.com/s/photos/poutine?orientation=landscape"
+],
+"UNS_bratislava": [
+"https://unsplash.com/s/photos/bratislava?orientation=landscape",
+"https://unsplash.com/s/photos/slovak-food?orientation=landscape"
+],
+"UNS_riga": [
+"https://unsplash.com/s/photos/riga?orientation=landscape",
+"https://unsplash.com/s/photos/latvia-food?orientation=landscape"
+],
+"UNS_tallinn": [
+"https://unsplash.com/s/photos/tallinn?orientation=landscape",
+"https://unsplash.com/s/photos/estonia-food?orientation=landscape"
+],
+"UNS_porto": [
+"https://unsplash.com/s/photos/porto-portugal?orientation=landscape",
+"https://unsplash.com/s/photos/francesinha?orientation=landscape"
+],
+"UNS_rotterdam": [
+"https://unsplash.com/s/photos/rotterdam?orientation=landscape",
+"https://unsplash.com/s/photos/dutch-food?orientation=landscape"
+],
+"UNS_grenade": [
+"https://unsplash.com/s/photos/granada-spain?orientation=landscape",
+"https://unsplash.com/s/photos/tapas?orientation=landscape"
+]
+}
