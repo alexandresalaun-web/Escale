@@ -1,0 +1,21 @@
+name: Géocodage générique
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python tools/geo2.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q || true
+          git add tools/geo_cache.json
+          git diff --cached --quiet || git commit -m "Cache de géocodage"
+          git push
