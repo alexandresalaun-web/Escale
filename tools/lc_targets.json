@@ -1,12 +1,12 @@
 {
-"glasgow": "https://livingcost.org/cost/united-kingdom/glasgow",
-"limerick": "https://livingcost.org/cost/ireland/limerick",
-"bergen": "https://livingcost.org/cost/norway/bergen",
-"oulu": "https://livingcost.org/cost/finland/oulu",
-"guadalajara": "https://livingcost.org/cost/mexico/guadalajara",
-"taichung": "https://livingcost.org/cost/taiwan/taichung",
-"rabat": "https://livingcost.org/cost/morocco/rabat",
-"daejeon": "https://livingcost.org/cost/south-korea/daejeon",
-"malaga": "https://livingcost.org/cost/spain/malaga",
-"halifax": "https://livingcost.org/cost/canada/halifax"
+"hambourg": "https://livingcost.org/cost/germany/hamburg",
+"anvers": "https://livingcost.org/cost/belgium/antwerp",
+"saintgall": "https://livingcost.org/cost/switzerland/st-gallen",
+"nuremberg": "https://livingcost.org/cost/germany/nuremberg",
+"tilburg": "https://livingcost.org/cost/netherlands/tilburg",
+"sheffield": "https://livingcost.org/cost/united-kingdom/sheffield",
+"salamanque": "https://livingcost.org/cost/spain/salamanca",
+"iasi": "https://livingcost.org/cost/romania/iasi",
+"kozhikode": "https://livingcost.org/cost/india/kozhikode",
+"vallendar": "https://livingcost.org/cost/germany/koblenz"
 }
