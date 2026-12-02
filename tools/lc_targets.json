@@ -1,12 +1,12 @@
 {
-"venise": "https://livingcost.org/cost/italy/venice",
-"curitiba": "https://livingcost.org/cost/brazil/curitiba",
-"cali": "https://livingcost.org/cost/colombia/cali",
-"sofia": "https://livingcost.org/cost/bulgaria/sofia",
-"bilbao": "https://livingcost.org/cost/spain/bilbao",
-"ljubljana": "https://livingcost.org/cost/slovenia/ljubljana",
-"innsbruck": "https://livingcost.org/cost/austria/innsbruck",
-"bochum": "https://livingcost.org/cost/germany/bochum",
-"cork": "https://livingcost.org/cost/ireland/cork",
-"munster": "https://livingcost.org/cost/germany/munster"
+"glasgow": "https://livingcost.org/cost/united-kingdom/glasgow",
+"limerick": "https://livingcost.org/cost/ireland/limerick",
+"bergen": "https://livingcost.org/cost/norway/bergen",
+"oulu": "https://livingcost.org/cost/finland/oulu",
+"guadalajara": "https://livingcost.org/cost/mexico/guadalajara",
+"taichung": "https://livingcost.org/cost/taiwan/taichung",
+"rabat": "https://livingcost.org/cost/morocco/rabat",
+"daejeon": "https://livingcost.org/cost/south-korea/daejeon",
+"malaga": "https://livingcost.org/cost/spain/malaga",
+"halifax": "https://livingcost.org/cost/canada/halifax"
 }
