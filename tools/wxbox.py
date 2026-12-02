@@ -1,13 +1,27 @@
 # Climat de référence depuis les {{Weather box}} de Wikipédia (normales WMO citées). Entrée tools/wx_in.json {id:"Titre de page"}
-import json,urllib.request,urllib.parse,re,os,time
+import json,urllib.request,urllib.error,urllib.parse,re,os,time
 IN=json.load(open('tools/wx_in.json'));OUT=json.load(open('tools/wx_out.json')) if os.path.exists('tools/wx_out.json') else {}
 UA={'User-Agent':'EscaleBot/1.0 (https://github.com/alexandresalaun-web/Escale)'}
 def wt(title):
     u='https://en.wikipedia.org/w/api.php?'+urllib.parse.urlencode({'action':'parse','page':title,'prop':'wikitext','format':'json','redirects':1})
-    j=json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40));return j.get('parse',{}).get('wikitext',{}).get('*','')
+    for a in range(5):
+        try:
+            j=json.load(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40));return j.get('parse',{}).get('wikitext',{}).get('*','')
+        except urllib.error.HTTPError as e:
+            if e.code==429: time.sleep(15*(a+1));continue
+            raise
+    return ''
+def boxes(t):
+    out=[];k=0
+    while True:
+        b,k=box1(t,k)
+        if not b:return out
+        out.append(b)
 def box(t):
-    i=t.lower().find('{{weather box')
-    if i<0: return None
+    r=boxes(t);return r[0] if r else None
+def box1(t,start):
+    i=t.lower().find('{{weather box',start)
+    if i<0: return None,0
     d=0;j=i
     while j<len(t):
         if t.startswith('{{',j):d+=1;j+=2;continue
@@ -16,12 +30,12 @@ def box(t):
             if d==0:break
             continue
         j+=1
-    return t[i:j]
+    return t[i:j],j
 M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
 def num(s):
     s=s.replace('−','-').replace(',','').strip();m=re.match(r'^-?[\d.]+',s);return float(m.group(0)) if m else None
 for k,title in IN.items():
-    if k in OUT and OUT[k].get('m'): continue
+    if k in OUT and OUT[k].get('m') and (any(OUT[k].get('sun') or []) or OUT[k].get('ysun')): continue
     try:
         t=wt(title);b=box(t);src=title
         if not b:
@@ -40,7 +54,19 @@ for k,title in IN.items():
            'm':row('mean C'),'hi':row('high C'),'lo':row('low C'),'p':row('precipitation mm') if any(row('precipitation mm')) else row('rain mm'),
            'pd':row('precipitation days') if any(x is not None for x in row('precipitation days')) else row('rain days'),
            'sun':row('sun'),'ysun':num(F.get('year sun','') or '') if F.get('year sun') else None}
+        if not any(o['sun']) and not o['ysun']:
+            for b2 in boxes(t)[1:] if 't' in dir() else []:
+                F2={}
+                for m in re.finditer(r'\|\s*([^=|\n]+?)\s*=\s*([^|\n]*)',b2): F2[m.group(1).strip()]=m.group(2).strip()
+                s2=[num(F2.get(f'{mo} sun','')) if F2.get(f'{mo} sun') else None for mo in M]
+                if any(s2): o['sun']=s2;o['sun_loc']=F2.get('location','');break
+        if not any(x is not None for x in o['pd']):
+            for b2 in boxes(t)[1:]:
+                F2={}
+                for m in re.finditer(r'\|\s*([^=|\n]+?)\s*=\s*([^|\n]*)',b2): F2[m.group(1).strip()]=m.group(2).strip()
+                s2=[num(F2.get(f'{mo} precipitation days','')) if F2.get(f'{mo} precipitation days') else None for mo in M]
+                if any(s2): o['pd']=s2;o['pd_loc']=F2.get('location','');break
         OUT[k]=o;print(k,src,o['loc'],o['ysun'],flush=True)
     except Exception as e: OUT[k]={'err':str(e)[:100]}
-    time.sleep(1)
+    time.sleep(4)
 json.dump(OUT,open('tools/wx_out.json','w'),ensure_ascii=False,indent=0)
