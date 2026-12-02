@@ -1,27 +1,21 @@
 {
 "RSB": [
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/2",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/3",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/4",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/5",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/6",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/7",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/8",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/9",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/10",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/11",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/12",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/13",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/14",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/15",
-"https://www.rennes-sb.com/the-experience/school/rennes-sb-partner-universities/page/16"
-],
-"EMN": [
-"https://en.em-normandie.com/em-normandie-experience/open-world-studying-abroad/partner-universities"
-],
-"KEDGE": [
-"https://student.kedge.edu/about-kedge/international/partner-universities"
+"https://www.rennes-sb.com/partner-universities/",
+"https://www.rennes-sb.com/partner-universities/page/2/",
+"https://www.rennes-sb.com/partner-universities/page/3/",
+"https://www.rennes-sb.com/partner-universities/page/4/",
+"https://www.rennes-sb.com/partner-universities/page/5/",
+"https://www.rennes-sb.com/partner-universities/page/6/",
+"https://www.rennes-sb.com/partner-universities/page/7/",
+"https://www.rennes-sb.com/partner-universities/page/8/",
+"https://www.rennes-sb.com/partner-universities/page/9/",
+"https://www.rennes-sb.com/partner-universities/page/10/",
+"https://www.rennes-sb.com/partner-universities/page/11/",
+"https://www.rennes-sb.com/partner-universities/page/12/",
+"https://www.rennes-sb.com/partner-universities/page/13/",
+"https://www.rennes-sb.com/partner-universities/page/14/",
+"https://www.rennes-sb.com/partner-universities/page/15/",
+"https://www.rennes-sb.com/partner-universities/page/16/"
 ],
 "EDHEC": [
 "https://www.edhec.edu/en/about-us/international-business-school/international-academic-partnerships?page=0",
@@ -45,26 +39,16 @@
 "EMS": [
 "https://www.em-strasbourg.com/en/the-school/international/partner-universities"
 ],
-"INSA": [
-"https://www.insa-lyon.fr/en/map/partners-universities"
+"ESIEE": [
+"https://www.esiee.fr/en/international/academic-partners"
+],
+"ENSIMAG": [
+"https://ensimag.grenoble-inp.fr/en/companies/academic-partners"
 ],
 "ECE": [
 "https://www.ece.fr/universites-partenaires"
 ],
-"EFREI": [
-"https://eng.efrei.fr/?p=625"
-],
-"AM": [
-"https://artsetmetiers.fr/en/node/331"
-],
-"BBS": [
-"https://brest-bs.com/lecole/partenaires-internationaux/"
-],
-"ESSCA": [
-"https://www.essca.eu/en/programmes/study-abroad-with-essca/partner-universities/europe/",
-"https://www.essca.eu/en/programmes/study-abroad-with-essca/partner-universities/asia-pacific/",
-"https://www.essca.eu/en/programmes/study-abroad-with-essca/partner-universities/north-america/",
-"https://www.essca.eu/en/programmes/study-abroad-with-essca/partner-universities/latin-america/",
-"https://www.essca.eu/en/programmes/study-abroad-with-essca/partner-universities/middle-east-africa/"
+"KEDGE": [
+"https://student.kedge.edu/about-kedge/international/partner-universities"
 ]
 }

@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 U=json.load(open('tools/probe_urls.json'));only=sys.argv[1:]
 os.makedirs('tools/probe_out',exist_ok=True)
 JS="""async()=>{const sl=ms=>new Promise(r=>setTimeout(r,ms));
-for(const b of document.querySelectorAll('button,a')){if(/accept|accepter|autoriser|allow all|tout accepter|j'accepte/i.test(b.innerText||'')&&b.offsetParent){try{b.click()}catch(e){}break}}
+
 let last=0;for(let i=0;i<80;i++){window.scrollTo(0,document.body.scrollHeight);await sl(700);
 const m=[...document.querySelectorAll('button')].find(b=>b.offsetParent&&/^(load more|show more|voir plus|afficher plus|charger plus|plus de r.sultats|see more|more results|view more)/i.test((b.innerText||'').trim()));
 if(m){try{m.click()}catch(e){};await sl(1500)} else {const h=document.body.scrollHeight;if(h===last)break;last=h}}
@@ -18,8 +18,13 @@ with sync_playwright() as p:
             try:
                 pg=b.new_page(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',viewport={'width':1366,'height':900})
                 pg.goto(u,timeout=150000,wait_until='commit');pg.wait_for_load_state('domcontentloaded',timeout=120000);pg.wait_for_timeout(5000)
-                pg.on('framenavigated',lambda f:None)
-                t=pg.evaluate(JS)
+                t=None
+                for _ in range(4):
+                    try:
+                        t=pg.evaluate(JS);break
+                    except Exception as e:
+                        pg.wait_for_timeout(6000)
+                if t is None: t=pg.inner_text('body')
                 open(f'tools/probe_out/{code}_{i}.txt','w').write(u+'\n'+t)
                 open(f'tools/probe_out/{code}_{i}.html','w').write(pg.content())
                 print(code,i,len(t),flush=True);pg.close()
