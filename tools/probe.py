@@ -1,0 +1,25 @@
+import json,os,re,sys
+from playwright.sync_api import sync_playwright
+U=json.load(open('tools/probe_urls.json'));only=sys.argv[1:]
+os.makedirs('tools/probe_out',exist_ok=True)
+JS="""async()=>{const sl=ms=>new Promise(r=>setTimeout(r,ms));
+for(const b of document.querySelectorAll('button,a')){if(/accept|accepter|autoriser|allow all|tout accepter|j'accepte/i.test(b.innerText||'')&&b.offsetParent){try{b.click()}catch(e){}break}}
+let last=0;for(let i=0;i<80;i++){window.scrollTo(0,document.body.scrollHeight);await sl(700);
+const m=[...document.querySelectorAll('button,a')].find(b=>b.offsetParent&&/^(load more|show more|voir plus|afficher plus|charger plus|plus de r.sultats|see more|more results|view more)/i.test((b.innerText||'').trim()));
+if(m){try{m.click()}catch(e){};await sl(1500)} else {const h=document.body.scrollHeight;if(h===last)break;last=h}}
+for(const d of document.querySelectorAll('details'))d.open=true;
+for(const b of document.querySelectorAll('[aria-expanded=false]')){try{b.click()}catch(e){}}
+await sl(1500);return document.body.innerText}"""
+with sync_playwright() as p:
+    b=p.chromium.launch()
+    for code,urls in U.items():
+        if only and code not in only:continue
+        for i,u in enumerate(urls):
+            try:
+                pg=b.new_page(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',viewport={'width':1366,'height':900})
+                pg.goto(u,timeout=90000,wait_until='domcontentloaded');pg.wait_for_timeout(5000)
+                t=pg.evaluate(JS)
+                open(f'tools/probe_out/{code}_{i}.txt','w').write(u+'\n'+t)
+                open(f'tools/probe_out/{code}_{i}.html','w').write(pg.content())
+                print(code,i,len(t),flush=True);pg.close()
+            except Exception as e:print(code,i,'ERR',str(e)[:150],flush=True)
