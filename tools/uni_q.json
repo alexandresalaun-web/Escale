@@ -1,0 +1,681 @@
+[
+[
+"barcelone",
+"EADA Business School",
+"EADA Business School",
+41.39,
+2.17
+],
+[
+"boston",
+"Bentley University",
+"Bentley University",
+42.36,
+-71.06
+],
+[
+"rio",
+"UERJ",
+"UERJ",
+-22.91,
+-43.17
+],
+[
+"lima",
+"Universidad Nacional Mayor de San Marcos",
+"Universidad Nacional Mayor de San Marcos",
+-12.05,
+-77.04
+],
+[
+"barcelone",
+"Universitat Abat Oliba CEU",
+"Universitat Abat Oliba CEU",
+41.39,
+2.17
+],
+[
+"madrid",
+"Universidad CEU San Pablo",
+"Universidad CEU San Pablo",
+40.42,
+-3.7
+],
+[
+"prague",
+"Anglo-American University",
+"Anglo-American University",
+50.08,
+14.44
+],
+[
+"lisbonne",
+"Universidade Lusíada de Lisboa",
+"Universidade Lusíada de Lisboa",
+38.72,
+-9.14
+],
+[
+"tunis",
+"IHET, Institut des Hautes Études de Tunis",
+"IHET, Institut des Hautes Études de Tunis",
+36.81,
+10.18
+],
+[
+"seoul",
+"Ajou University",
+"Ajou University",
+37.57,
+126.98
+],
+[
+"bangalore",
+"IBMR Business School",
+"IBMR Business School",
+12.97,
+77.59
+],
+[
+"osaka",
+"Kansai Gaidai University",
+"Kansai Gaidai University",
+34.69,
+135.5
+],
+[
+"seoul",
+"Soongsil University",
+"Soongsil University",
+37.57,
+126.98
+],
+[
+"bruxelles",
+"EPHEC",
+"EPHEC",
+50.85,
+4.35
+],
+[
+"budapest",
+"Budapest Business University (BGE)",
+"Budapest Business University (BGE)",
+47.5,
+19.04
+],
+[
+"shanghai",
+"Donghua University",
+"Donghua University",
+31.23,
+121.47
+],
+[
+"shanghai",
+"Shanghai Normal University",
+"Shanghai Normal University",
+31.23,
+121.47
+],
+[
+"shanghai",
+"SUIBE",
+"SUIBE",
+31.23,
+121.47
+],
+[
+"copenhague",
+"Roskilde University",
+"Roskilde University",
+55.68,
+12.57
+],
+[
+"budapest",
+"Budapest Metropolitan University",
+"Budapest Metropolitan University",
+47.5,
+19.04
+],
+[
+"bangalore",
+"St Joseph's Institute of Management",
+"St Joseph's Institute of Management",
+12.97,
+77.59
+],
+[
+"milan",
+"LIUC Università Cattaneo",
+"LIUC Università Cattaneo",
+45.46,
+9.19
+],
+[
+"prague",
+"Czech University of Life Sciences",
+"Czech University of Life Sciences",
+50.08,
+14.44
+],
+[
+"istanbul",
+"Istanbul Commerce University",
+"Istanbul Commerce University",
+41.01,
+28.98
+],
+[
+"saopaulo",
+"FIA Business School",
+"FIA Business School",
+-23.55,
+-46.63
+],
+[
+"saopaulo",
+"Universidade Nove de Julho",
+"Universidade Nove de Julho",
+-23.55,
+-46.63
+],
+[
+"shanghai",
+"Shanghai International Studies University",
+"Shanghai International Studies University",
+31.23,
+121.47
+],
+[
+"bangkok",
+"Bangkok University",
+"Bangkok University",
+13.75,
+100.5
+],
+[
+"quebec",
+"ENAP",
+"ENAP",
+46.81,
+-71.21
+],
+[
+"kualalumpur",
+"Universiti Kuala Lumpur (UniKL)",
+"Universiti Kuala Lumpur (UniKL)",
+3.14,
+101.69
+],
+[
+"bruxelles",
+"UC Leuven-Limburg",
+"UC Leuven-Limburg",
+50.85,
+4.35
+],
+[
+"istanbul",
+"Yıldız Technical University",
+"Yıldız Technical University",
+41.01,
+28.98
+],
+[
+"sydney",
+"Western Sydney University",
+"Western Sydney University",
+-33.87,
+151.21
+],
+[
+"casablanca",
+"HEM Business School",
+"HEM Business School",
+33.57,
+-7.59
+],
+[
+"kualalumpur",
+"Monash University Malaysia",
+"Monash University Malaysia",
+3.14,
+101.69
+],
+[
+"taipei",
+"Tamkang University",
+"Tamkang University",
+25.03,
+121.56
+],
+[
+"madrid",
+"Universidad de Alcalá",
+"Universidad de Alcalá",
+40.42,
+-3.7
+],
+[
+"londres",
+"University of Hertfordshire",
+"University of Hertfordshire",
+51.51,
+-0.13
+],
+[
+"buenosaires",
+"Pontificia Universidad Católica Argentina (UCA)",
+"Pontificia Universidad Católica Argentina (UCA)",
+-34.6,
+-58.38
+],
+[
+"buenosaires",
+"Universidad Nacional de San Martín (UNSAM)",
+"Universidad Nacional de San Martín (UNSAM)",
+-34.6,
+-58.38
+],
+[
+"mexico",
+"Universidad Iberoamericana",
+"Universidad Iberoamericana",
+19.43,
+-99.13
+],
+[
+"bangalore",
+"Acharya Institutes",
+"Acharya Institutes",
+12.97,
+77.59
+],
+[
+"berlin",
+"HTW Berlin",
+"HTW Berlin",
+52.52,
+13.4
+],
+[
+"vienne",
+"BOKU University",
+"BOKU University",
+48.21,
+16.37
+],
+[
+"seoul",
+"Kyonggi University",
+"Kyonggi University",
+37.57,
+126.98
+],
+[
+"seoul",
+"Inha University",
+"Inha University",
+37.57,
+126.98
+],
+[
+"newyork",
+"Lehman College (CUNY)",
+"Lehman College (CUNY)",
+40.71,
+-74.01
+],
+[
+"osaka",
+"Kindai University",
+"Kindai University",
+34.69,
+135.5
+],
+[
+"osaka",
+"Kwansei Gakuin University",
+"Kwansei Gakuin University",
+34.69,
+135.5
+],
+[
+"hsinchu",
+"National Central University",
+"National Central University",
+24.8,
+120.97
+],
+[
+"bangkok",
+"Ramkhamhaeng University",
+"Ramkhamhaeng University",
+13.75,
+100.5
+],
+[
+"istanbul",
+"Yeditepe University",
+"Yeditepe University",
+41.01,
+28.98
+],
+[
+"istanbul",
+"Istanbul Okan University",
+"Istanbul Okan University",
+41.01,
+28.98
+],
+[
+"londres",
+"University of Roehampton",
+"University of Roehampton",
+51.51,
+-0.13
+],
+[
+"saopaulo",
+"FAAP",
+"FAAP",
+-23.55,
+-46.63
+],
+[
+"tokyo",
+"Meiji Gakuin University",
+"Meiji Gakuin University",
+35.68,
+139.69
+],
+[
+"berlin",
+"Berliner Hochschule für Technik (BHT)",
+"Berliner Hochschule für Technik (BHT)",
+52.52,
+13.4
+],
+[
+"bruxelles",
+"UCLouvain Saint-Louis Bruxelles",
+"UCLouvain Saint-Louis Bruxelles",
+50.85,
+4.35
+],
+[
+"madrid",
+"ESERP Business School",
+"ESERP Business School",
+40.42,
+-3.7
+],
+[
+"londres",
+"London Metropolitan University",
+"London Metropolitan University",
+51.51,
+-0.13
+],
+[
+"tunis",
+"Paris Dauphine-PSL Tunis",
+"Paris Dauphine-PSL Tunis",
+36.81,
+10.18
+],
+[
+"istanbul",
+"Maltepe University",
+"Maltepe University",
+41.01,
+28.98
+],
+[
+"rio",
+"Universidade Federal Fluminense (UFF)",
+"Universidade Federal Fluminense (UFF)",
+-22.91,
+-43.17
+],
+[
+"pekin",
+"Capital University of Economics and Business",
+"Capital University of Economics and Business",
+39.9,
+116.4
+],
+[
+"seoul",
+"University of Seoul",
+"University of Seoul",
+37.57,
+126.98
+],
+[
+"seoul",
+"Chung-Ang University",
+"Chung-Ang University",
+37.57,
+126.98
+],
+[
+"tokyo",
+"Soka University",
+"Soka University",
+35.68,
+139.69
+],
+[
+"lima",
+"Universidad Científica del Sur",
+"Universidad Científica del Sur",
+-12.05,
+-77.04
+],
+[
+"dublin",
+"Maynooth University",
+"Maynooth University",
+53.35,
+-6.26
+],
+[
+"istanbul",
+"Istanbul Aydın University",
+"Istanbul Aydın University",
+41.01,
+28.98
+],
+[
+"vienne",
+"FHWien der WKW",
+"FHWien der WKW",
+48.21,
+16.37
+],
+[
+"helsinki",
+"Haaga-Helia University of Applied Sciences",
+"Haaga-Helia University of Applied Sciences",
+60.17,
+24.94
+],
+[
+"milan",
+"Università IULM",
+"Università IULM",
+45.46,
+9.19
+],
+[
+"casablanca",
+"ENCG Casablanca",
+"ENCG Casablanca",
+33.57,
+-7.59
+],
+[
+"lima",
+"Universidad Ricardo Palma",
+"Universidad Ricardo Palma",
+-12.05,
+-77.04
+],
+[
+"berlin",
+"Universität Potsdam",
+"Universität Potsdam",
+52.52,
+13.4
+],
+[
+"newyork",
+"Brooklyn College (CUNY)",
+"Brooklyn College (CUNY)",
+40.71,
+-74.01
+],
+[
+"buenosaires",
+"Universidad de Belgrano",
+"Universidad de Belgrano",
+-34.6,
+-58.38
+],
+[
+"lisbonne",
+"Universidade Lusófona",
+"Universidade Lusófona",
+38.72,
+-9.14
+],
+[
+"prague",
+"University of Chemistry and Technology",
+"University of Chemistry and Technology",
+50.08,
+14.44
+],
+[
+"seoul",
+"Myongji University",
+"Myongji University",
+37.57,
+126.98
+],
+[
+"hochiminh",
+"University of Economics and Finance (UEF)",
+"University of Economics and Finance (UEF)",
+10.78,
+106.7
+],
+[
+"berlin",
+"SRH Berlin University of Applied Sciences",
+"SRH Berlin University of Applied Sciences",
+52.52,
+13.4
+],
+[
+"barcelone",
+"ESERP Business School",
+"ESERP Business School",
+41.39,
+2.17
+],
+[
+"madrid",
+"Universidad Villanueva",
+"Universidad Villanueva",
+40.42,
+-3.7
+],
+[
+"prague",
+"Metropolitan University Prague",
+"Metropolitan University Prague",
+50.08,
+14.44
+],
+[
+"santiago",
+"Universidad Mayor",
+"Universidad Mayor",
+-33.45,
+-70.67
+],
+[
+"seoul",
+"The Catholic University of Korea",
+"The Catholic University of Korea",
+37.57,
+126.98
+],
+[
+"tokyo",
+"Gakushuin University",
+"Gakushuin University",
+35.68,
+139.69
+],
+[
+"cracovie",
+"Józef Tischner European University",
+"Józef Tischner European University",
+50.06,
+19.94
+],
+[
+"tokyo",
+"Rikkyo University",
+"Rikkyo University",
+35.68,
+139.69
+],
+[
+"buenosaires",
+"Universidad de Palermo",
+"Universidad de Palermo",
+-34.6,
+-58.38
+],
+[
+"seoul",
+"Sookmyung Women's University",
+"Sookmyung Women's University",
+37.57,
+126.98
+],
+[
+"boston",
+"Brandeis University",
+"Brandeis University",
+42.36,
+-71.06
+],
+[
+"boston",
+"University of Massachusetts Boston",
+"University of Massachusetts Boston",
+42.36,
+-71.06
+],
+[
+"dublin",
+"Griffith College Dublin",
+"Griffith College Dublin",
+53.35,
+-6.26
+],
+[
+"londres",
+"University of Westminster",
+"University of Westminster",
+51.51,
+-0.13
+]
+]
