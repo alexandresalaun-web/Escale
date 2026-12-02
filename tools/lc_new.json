@@ -20,7 +20,9 @@
 41.1
 ],
 "pop": "581K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "621 Vilnius University"
 },
 "athenes": {
 "url": "https://livingcost.org/cost/greece/athens",
@@ -43,7 +45,9 @@ null,
 31.7
 ],
 "pop": "643K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Good",
+"bu": "228 National and Kapodistrian University of Athens"
 },
 "hanoi": {
 "url": "https://livingcost.org/cost/vietnam/hanoi",
@@ -66,7 +70,9 @@ null,
 8.74
 ],
 "pop": "8.72M",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Bad",
+"bu": "1357 Vietnam National University, Hanoi"
 },
 "sherbrooke": {
 "url": "https://livingcost.org/cost/canada/qc/sherbrooke",
@@ -89,7 +95,9 @@ null,
 63.0
 ],
 "pop": "181K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "474 University of Sherbrooke"
 },
 "bratislava": {
 "url": "https://livingcost.org/cost/slovakia/bratislava",
@@ -112,7 +120,9 @@ null,
 44.8
 ],
 "pop": "481K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Good",
+"bu": "658 Comenius University in Bratislava"
 },
 "riga": {
 "url": "https://livingcost.org/cost/latvia/riga",
@@ -135,7 +145,9 @@ null,
 35.0
 ],
 "pop": "595K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "954 University of Latvia"
 },
 "tallinn": {
 "url": "https://livingcost.org/cost/estonia/tallinn",
@@ -158,7 +170,9 @@ null,
 36.1
 ],
 "pop": "458K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "1005 Tallinn University of Technology"
 },
 "porto": {
 "url": "https://livingcost.org/cost/portugal/porto",
@@ -181,7 +195,9 @@ null,
 46.0
 ],
 "pop": "232K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "229 University of Porto"
 },
 "rotterdam": {
 "url": "https://livingcost.org/cost/netherlands/rotterdam",
@@ -204,7 +220,9 @@ null,
 102.0
 ],
 "pop": "664K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Excellent",
+"bu": "137 Delft University of Technology"
 },
 "grenade": {
 "url": "https://livingcost.org/cost/spain/granada",
@@ -227,7 +245,9 @@ null,
 40.8
 ],
 "pop": "234K",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Good",
+"bu": "273 University of Granada"
 },
 "bangkok_test": {
 "url": "https://livingcost.org/cost/thailand/bangkok",
@@ -250,6 +270,8 @@ null,
 35.0
 ],
 "pop": "5.68M",
-"upd": null
+"upd": "June 21, 2026",
+"aq": "Moderate",
+"bu": "443 Chulalongkorn University"
 }
 }
