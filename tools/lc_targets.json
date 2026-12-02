@@ -1,12 +1,1 @@
-{
-"kaohsiung": "https://livingcost.org/cost/taiwan/kaohsiung",
-"canton": "https://livingcost.org/cost/china/guangzhou",
-"wuhan": "https://livingcost.org/cost/china/wuhan",
-"perth": "https://livingcost.org/cost/australia/wa/perth",
-"canberra": "https://livingcost.org/cost/australia/act/canberra",
-"jyvaskyla": "https://livingcost.org/cost/finland/jyvaskyla",
-"vaasa": "https://livingcost.org/cost/finland/vaasa",
-"sanjose": "https://livingcost.org/cost/costa-rica/san-jose",
-"macao": "https://livingcost.org/cost/macau/macau",
-"nicosie": "https://livingcost.org/cost/cyprus/nicosia"
-}
+{"macao":"https://livingcost.org/cost/macao"}
