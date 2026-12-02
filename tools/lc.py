@@ -4,10 +4,24 @@ out=json.load(open('tools/lc_new.json')) if os.path.exists('tools/lc_new.json') 
 def num(s):
     s=s.replace(',','');m=re.match(r'([\d.]+)',s);return float(m.group(1)) if m else None
 LAB=[('Total with rent',0),('Without rent',0),('Rent & Utilities',0),('Food',0),('Transport',0),('Monthly salary after tax',0),('Quality of life',1),('Lunch Menu',0),('Dinner in a Restaurant',0),('Beer in a Pub',0),('Cappuccino',0),('1 bedroom apartment in city Center',0),('Cheap 1 bedroom apartment',0),('Utility Bill one person',0),('Internet plan',0),('Monthly ticket local transport',0)]
+def fetch(u): return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=40).read().decode('utf-8','replace')
+def find(u):
+    try: return u,fetch(u)
+    except Exception as e:
+        parts=u.rstrip('/').split('/');country=parts[parts.index('cost')+1];slug=parts[-1]
+        idx=fetch('https://livingcost.org/cost/'+country)
+        cands=sorted(set(re.findall(r'href="(https://livingcost.org/cost/'+country+r'/[^"]*?'+slug[:5]+r'[^"/]*)"',idx)))
+        if not cands:
+            for sub in sorted(set(re.findall(r'href="(https://livingcost.org/cost/'+country+r'/[a-z-]+)"',idx)))[:40]:
+                try: cands=sorted(set(re.findall(r'href="(https://livingcost.org/cost/'+country+r'/[^"]*?'+slug[:5]+r'[^"/]*)"',fetch(sub))))
+                except Exception: cands=[]
+                if cands: break
+        if not cands: raise
+        return cands[0],fetch(cands[0])
 for k,u in T.items():
     if out.get(k,{}).get('aq') and None not in out[k]['v']:continue
     try:
-        h=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=40).read().decode('utf-8','replace')
+        u,h=find(u)
         t=re.sub(r'<[^>]+>','\n',h);t=re.sub(r'&amp;','&',t);t=re.sub(r'[ \t ]+',' ',t)
         L=[x.strip() for x in t.split('\n') if x.strip()]
         r=[]
