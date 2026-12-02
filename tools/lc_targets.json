@@ -1,12 +1,12 @@
 {
-"hambourg": "https://livingcost.org/cost/germany/hamburg",
-"anvers": "https://livingcost.org/cost/belgium/antwerp",
-"saintgall": "https://livingcost.org/cost/switzerland/st-gallen",
-"nuremberg": "https://livingcost.org/cost/germany/nuremberg",
-"tilburg": "https://livingcost.org/cost/netherlands/tilburg",
-"sheffield": "https://livingcost.org/cost/united-kingdom/sheffield",
-"salamanque": "https://livingcost.org/cost/spain/salamanca",
-"iasi": "https://livingcost.org/cost/romania/iasi",
-"kozhikode": "https://livingcost.org/cost/india/kozhikode",
-"vallendar": "https://livingcost.org/cost/germany/koblenz"
+"kaohsiung": "https://livingcost.org/cost/taiwan/kaohsiung",
+"canton": "https://livingcost.org/cost/china/guangzhou",
+"wuhan": "https://livingcost.org/cost/china/wuhan",
+"perth": "https://livingcost.org/cost/australia/wa/perth",
+"canberra": "https://livingcost.org/cost/australia/act/canberra",
+"jyvaskyla": "https://livingcost.org/cost/finland/jyvaskyla",
+"vaasa": "https://livingcost.org/cost/finland/vaasa",
+"sanjose": "https://livingcost.org/cost/costa-rica/san-jose",
+"macao": "https://livingcost.org/cost/macau/macau",
+"nicosie": "https://livingcost.org/cost/cyprus/nicosia"
 }
