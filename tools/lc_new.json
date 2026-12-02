@@ -325,8 +325,29 @@
 "bu": "1527 University of the Republic"
 },
 "newdelhi": {
-"url": "https://livingcost.org/cost/india/new-delhi",
-"err": "HTTP Error 404: "
+"url": "https://livingcost.org/cost/india/hr/delhi",
+"v": [
+479.0,
+287.0,
+192.0,
+183.0,
+57.4,
+282.0,
+62.0,
+4.69,
+21.1,
+2.6,
+2.45,
+224.0,
+136.0,
+30.3,
+7.45,
+10.4
+],
+"pop": "26.5M",
+"upd": "June 21, 2026",
+"aq": "Unhealthy",
+"bu": "460 University of Delhi"
 },
 "lappeenranta": {
 "url": "https://livingcost.org/cost/finland/lappeenranta",
@@ -429,7 +450,7 @@
 "bu": "309 Maastricht University"
 },
 "cologne": {
-"url": "https://livingcost.org/cost/germany/cologne",
+"url": "https://livingcost.org/cost/germany/koln",
 "err": "HTTP Error 404: "
 },
 "gand": {
@@ -481,5 +502,55 @@
 "upd": "June 21, 2026",
 "aq": "Excellent",
 "bu": "298 Linkoping University"
+},
+"valparaiso": {
+"url": "https://livingcost.org/cost/chile/valparaiso",
+"v": [
+937.0,
+492.0,
+445.0,
+348.0,
+60.8,
+800.0,
+73.0,
+10.7,
+38.1,
+3.92,
+3.35,
+428.0,
+343.0,
+65.9,
+20.0,
+47.1
+],
+"pop": "297K",
+"upd": "June 21, 2026",
+"aq": "Moderate",
+"bu": "1377 Pontifical Catholic University of Valparaiso"
+},
+"puebla": {
+"url": "https://livingcost.org/cost/mexico/puebla",
+"v": [
+1051.0,
+655.0,
+396.0,
+413.0,
+139.0,
+715.0,
+62.0,
+11.5,
+50.6,
+2.92,
+3.48,
+598.0,
+264.0,
+40.0,
+25.2,
+26.3
+],
+"pop": "1.43M",
+"upd": "June 21, 2026",
+"aq": "Moderate",
+"bu": "2208 University of Las Americas, Puebla"
 }
 }
