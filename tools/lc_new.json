@@ -449,10 +449,6 @@
 "aq": "Excellent",
 "bu": "309 Maastricht University"
 },
-"cologne": {
-"url": "https://livingcost.org/cost/germany/koln",
-"err": "HTTP Error 404: "
-},
 "gand": {
 "url": "https://livingcost.org/cost/belgium/ghent",
 "v": [
