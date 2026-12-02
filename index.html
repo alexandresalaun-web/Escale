@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OXAA4RKzDr99H4BOPpehJxNy3R1Sh/y8fZgi4MAbif8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5MvwTowhLP2cVSO0ypxj1emvJIUB8Q+N4ulTrb50aoo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -2004,6 +2004,12 @@ for(const [id,L] of Object.entries(UADD)){const c=C.find(x=>x.id===id);if(!c)con
 for(const [k,f] of Object.entries(LADD)){const [id,i]=k.split('/');(LOGO[id]=LOGO[id]||[])[+i]=f}
 /* on ne garde que les villes avec au moins une université partenaire */
 for(let i=C.length-1;i>=0;i--){const c=C[i];if(!c.unis.some((u,j)=>(PART[c.id+"/"+j]||[]).length))C.splice(i,1)}
+/* et dans chaque ville, que les universités où un échange est possible */
+for(const c of C){const keep=c.unis.map((u,j)=>(PART[c.id+"/"+j]||[]).length?j:-1).filter(j=>j>=0);if(keep.length===c.unis.length)continue;
+ const P2={};keep.forEach((j,k)=>{P2[c.id+"/"+k]=PART[c.id+"/"+j]});c.unis.forEach((u,j)=>delete PART[c.id+"/"+j]);Object.assign(PART,P2);
+ c.unis=keep.map(j=>c.unis[j]);if(typeof LOGO!=="undefined"&&LOGO[c.id])LOGO[c.id]=keep.map(j=>LOGO[c.id][j]);
+ if(typeof EXTRA!=="undefined"&&EXTRA[c.id]&&EXTRA[c.id].unis)EXTRA[c.id].unis=keep.map(j=>EXTRA[c.id].unis[j]);
+ if(typeof GEO!=="undefined"&&GEO[c.id]&&GEO[c.id].u)GEO[c.id].u=keep.map(j=>GEO[c.id].u[j])}
 applyHT();
 for(const c of C){const k=CLIM[c.id];if(k&&k.tx){c.tx=k.tx.map(Math.round);c.tn=k.tn.map(Math.round);c.temps=k.tx.map((x,i)=>Math.round((x+k.tn[i])/2));c.rainD=k.rain_days}c.sunny=Math.round(c.sun/12)}
 const sunT=c=>c.sunny!=null?"≈ "+c.sunny+" jours de plein soleil":c.sun.toLocaleString("fr-FR")+" h de soleil";
