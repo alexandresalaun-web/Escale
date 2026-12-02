@@ -18,7 +18,6 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull -q --rebase || true
           git add tools/probe_out tools/schools_out || true
           git diff --cached --quiet || git commit -m "Sonde des pages partenaires"
-          git push
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push && break; sleep 5; done
