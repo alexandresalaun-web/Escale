@@ -1,82 +1,82 @@
 {
-"vilnius": {
-"q": "Vilnius",
+"monterrey": {
+"q": "Monterrey",
 "yt": [
-"study abroad Vilnius student life",
-"cost of living in Vilnius",
-"Vilnius travel guide"
+"study abroad Monterrey student life",
+"cost of living in Monterrey",
+"Monterrey travel guide"
 ]
 },
-"athenes": {
-"q": "Athens",
+"montevideo": {
+"q": "Montevideo",
 "yt": [
-"study abroad Athens student life",
-"cost of living in Athens",
-"Athens travel guide"
+"study abroad Montevideo student life",
+"cost of living in Montevideo",
+"Montevideo travel guide"
 ]
 },
-"hanoi": {
-"q": "Hanoi",
+"newdelhi": {
+"q": "New Delhi",
 "yt": [
-"study abroad Hanoi student life",
-"cost of living in Hanoi",
-"Hanoi travel guide"
+"study abroad New Delhi student life",
+"cost of living in New Delhi",
+"New Delhi travel guide"
 ]
 },
-"sherbrooke": {
-"q": "Sherbrooke",
+"lappeenranta": {
+"q": "Lappeenranta",
 "yt": [
-"study abroad Sherbrooke student life",
-"cost of living in Sherbrooke",
-"Sherbrooke travel guide"
+"study abroad Lappeenranta student life",
+"cost of living in Lappeenranta",
+"Lappeenranta travel guide"
 ]
 },
-"bratislava": {
-"q": "Bratislava",
+"nagoya": {
+"q": "Nagoya",
 "yt": [
-"study abroad Bratislava student life",
-"cost of living in Bratislava",
-"Bratislava travel guide"
+"study abroad Nagoya student life",
+"cost of living in Nagoya",
+"Nagoya travel guide"
 ]
 },
-"riga": {
-"q": "Riga",
+"pampelune": {
+"q": "Pamplona",
 "yt": [
-"study abroad Riga student life",
-"cost of living in Riga",
-"Riga travel guide"
+"study abroad Pamplona student life",
+"cost of living in Pamplona",
+"Pamplona travel guide"
 ]
 },
-"tallinn": {
-"q": "Tallinn",
+"maastricht": {
+"q": "Maastricht",
 "yt": [
-"study abroad Tallinn student life",
-"cost of living in Tallinn",
-"Tallinn travel guide"
+"study abroad Maastricht student life",
+"cost of living in Maastricht",
+"Maastricht travel guide"
 ]
 },
-"porto": {
-"q": "Porto city",
+"cologne": {
+"q": "Cologne",
 "yt": [
-"study abroad Porto student life",
-"cost of living in Porto",
-"Porto travel guide"
+"study abroad Cologne student life",
+"cost of living in Cologne",
+"Cologne travel guide"
 ]
 },
-"rotterdam": {
-"q": "Rotterdam",
+"gand": {
+"q": "Ghent",
 "yt": [
-"study abroad Rotterdam student life",
-"cost of living in Rotterdam",
-"Rotterdam travel guide"
+"study abroad Ghent student life",
+"cost of living in Ghent",
+"Ghent travel guide"
 ]
 },
-"grenade": {
-"q": "Granada city",
+"linkoping": {
+"q": "Link\u00f6ping",
 "yt": [
-"study abroad Granada student life",
-"cost of living in Granada",
-"Granada travel guide"
+"study abroad Link\u00f6ping student life",
+"cost of living in Link\u00f6ping",
+"Link\u00f6ping travel guide"
 ]
 }
 }
