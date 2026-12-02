@@ -1,0 +1,9723 @@
+{
+"Aix-Marseille": [
+[
+"University of WISCONSIN",
+"Madison",
+43.0989,
+-89.3016
+],
+[
+"TILBURG University",
+"Tilbourg",
+51.5853,
+5.0564
+],
+[
+"EADA Business School",
+"Barcelone",
+41.3851,
+2.1734
+],
+[
+"BENTLEY University",
+"Boston",
+42.3601,
+-71.0589
+],
+[
+"CFVG",
+"Hanoï",
+21.0278,
+105.8342
+],
+[
+"CFVG",
+"Hô Chi Minh-Ville",
+10.8231,
+106.6297
+]
+],
+"Amiens": [],
+"Angers": [],
+"Bordeaux": [
+[
+"McGill University",
+"Montréal",
+45.5017,
+-73.5673
+],
+[
+"Université de Moncton",
+"Moncton",
+46.0878,
+-64.7782
+],
+[
+"Bill Greehey School of Business, St. Mary’s University",
+"San Antonio",
+29.4241,
+-98.4936
+],
+[
+"Alabama West University",
+"",
+32.3182,
+-86.9023
+],
+[
+"Carl Lindner College of Business, University of Cincinnati",
+"Cincinnati",
+39.1031,
+-84.512
+],
+[
+"Universidad de Ciencias Empresariales y Sociales",
+"",
+-38.4161,
+-63.6167
+],
+[
+"Universidad de Bueno Aires (FCE)",
+"Buenos Aires",
+-34.6037,
+-58.3816
+],
+[
+"Universidade Estado do Rio de Janeiro",
+"Rio de Janeiro",
+-22.9068,
+-43.1729
+],
+[
+"Universidade Federal do Rio de Janeiro",
+"Rio de Janeiro",
+-22.9068,
+-43.1729
+],
+[
+"Universidade Federal do Salvador de Bahia",
+"",
+-12.9722,
+-38.5014
+],
+[
+"Universidad de Valparaiso",
+"Valparaíso",
+-33.0472,
+-71.6127
+],
+[
+"Universidad Autonoma de Chile (UC)",
+"",
+-35.6751,
+-71.543
+],
+[
+"Universidad del Rosario",
+"Bogota",
+4.711,
+-74.0721
+],
+[
+"Universidad Tecnologica Empresarial de Guayaquil (UTEG)",
+"Guayaquil",
+-2.171,
+-79.9224
+],
+[
+"University Benemerita de Puebla",
+"Puebla",
+19.0414,
+-98.2063
+],
+[
+"Escuela Superior de Administración y de Negocios",
+"Lima",
+-12.0464,
+-77.0428
+],
+[
+"Universidad Nacional Mayor de San Marcos",
+"Lima",
+-12.0464,
+-77.0428
+],
+[
+"Universidad Pontifica Católica Madre y Maestra",
+"Santiago de los Caballeros",
+19.4792,
+-70.6931
+],
+[
+"Polytechnic University of Tirana",
+"Tirana",
+41.3275,
+19.8187
+],
+[
+"Zeppelin University",
+"Friedrichshafen",
+47.6618,
+9.48
+],
+[
+"Darmstadt University of Technology",
+"Darmstadt",
+49.8728,
+8.6512
+],
+[
+"Hochshule Bochum",
+"Bochum",
+51.4818,
+7.2162
+],
+[
+"IMC- FH Krems - University of Applied Sciences",
+"Krems an der Donau",
+48.41,
+15.6038
+],
+[
+"Sofia University St. Kliment Ohridski",
+"Sofia",
+42.6977,
+23.3219
+],
+[
+"Universidad Ceu San Pablo Abat Oliba",
+"Barcelone",
+41.3851,
+2.1734
+],
+[
+"Universidad Ceu San Pablo",
+"Madrid",
+40.4168,
+-3.7038
+],
+[
+"Universidad Pública de Navarra - Pampelune",
+"Pampelune",
+42.8125,
+-1.6458
+],
+[
+"Tallinn University of Technology",
+"Tallinn",
+59.437,
+24.7536
+],
+[
+"University of Tampere School of Management",
+"Tampere",
+61.4978,
+23.761
+],
+[
+"University of Pécs",
+"Pécs",
+46.0727,
+18.2323
+],
+[
+"Cork Institute of Technology",
+"Cork",
+51.8969,
+-8.4863
+],
+[
+"Niccolo Cusano University",
+"Rome",
+41.9028,
+12.4964
+],
+[
+"Universita degli Studi di Roma",
+"Rome",
+41.9028,
+12.4964
+],
+[
+"Parthenope University of Naples",
+"Naples",
+40.8518,
+14.2681
+],
+[
+"Universita Degli studi di Torino",
+"Turin",
+45.0703,
+7.6869
+],
+[
+"Kaunas University of Technology",
+"Kaunas",
+54.8985,
+23.9036
+],
+[
+"Lillenammer University of College",
+"Lillehammer",
+61.1153,
+10.4662
+],
+[
+"Anglo American University in Prague",
+"Prague",
+50.0755,
+14.4378
+],
+[
+"University of Economics in Katowice",
+"Katowice",
+50.2649,
+19.0238
+],
+[
+"Universidade Lusiada de Lisboa",
+"Lisbonne",
+38.7223,
+-9.1393
+],
+[
+"Industrial Management Institute",
+"Téhéran",
+35.6892,
+51.389
+],
+[
+"Lebanese Canadian University",
+"Antoura",
+33.958,
+35.6355
+],
+[
+"Institut des Hautes Etudes de Tunis",
+"Tunis",
+36.8065,
+10.1815
+],
+[
+"Dokuz Eylul University",
+"Dokuz Eylül Mahallesi",
+38.311,
+27.1476
+],
+[
+"Nankai University",
+"Tianjin",
+39.3434,
+117.3616
+],
+[
+"Southwestern University of Finance and Economics",
+"Chengdu",
+30.5728,
+104.0668
+],
+[
+"Ajou University",
+"Suwon",
+37.2636,
+127.0286
+],
+[
+"Greatlakes Institute of Management",
+"Chennai",
+13.0827,
+80.2707
+],
+[
+"Institute of Business Management and Research of Bangalore",
+"Bangalore",
+12.9716,
+77.5946
+],
+[
+"Institute for Management Development",
+"",
+29.0588,
+76.0856
+],
+[
+"Taylor’s University",
+"Kuala Lumpur",
+3.139,
+101.6869
+],
+[
+"Université de la Polynésie Française - Punaauia",
+"Puna'auia",
+-17.623,
+-149.6046
+],
+[
+"Taiwan Soochow University",
+"Taipei",
+25.033,
+121.5654
+]
+],
+"Brest": [
+[
+"Fachhorschule Kiel",
+"Kiel",
+54.3325,
+10.181
+],
+[
+"University of applied sciences",
+"Emden",
+53.3594,
+7.206
+],
+[
+"Kymenlaakso University of Applied Sciences",
+"Kouvola",
+60.8679,
+26.7042
+],
+[
+"Mikkeli University of Applied Sciences",
+"Mikkeli",
+61.6887,
+27.2721
+],
+[
+"Seinajoki University of Applied Sciences",
+"Seinäjoki",
+62.7877,
+22.8504
+],
+[
+"Universidad de Burgos",
+"Burgos",
+42.344,
+-3.6969
+],
+[
+"Universidad de Cadiz",
+"Cadix",
+36.5271,
+-6.2886
+],
+[
+"Universitat de les Isles Balears",
+"Palma de Majorque",
+39.5696,
+2.6502
+],
+[
+"Universidad de la Coruna",
+"La Corogne",
+43.3623,
+-8.4115
+],
+[
+"Universita di Genoa",
+"Gênes",
+44.4056,
+8.9463
+],
+[
+"Universita di Salerno",
+"Salerne",
+40.6824,
+14.7681
+],
+[
+"Universita di Messina",
+"Messine",
+38.1938,
+15.554
+],
+[
+"Université de Pécs",
+"Pécs",
+46.0727,
+18.2323
+],
+[
+"Université de Valahia",
+"Târgoviște",
+44.9118,
+25.4558
+],
+[
+"University of Maine at Augusta",
+"Augusta",
+33.4735,
+-82.0105
+],
+[
+"Université de Sherbrooke",
+"Sherbrooke",
+45.4042,
+-71.8929
+],
+[
+"Université Chouaib Doukkali",
+"El Jadida",
+33.2316,
+-8.5007
+]
+],
+"Bretagne Sud": [
+[
+"Technische Hochschule Aschaffenburg",
+"Aschaffenburg",
+49.9741,
+9.1494
+],
+[
+"Technische Universität Chemnitz",
+"Chemnitz",
+50.8324,
+12.9189
+],
+[
+"HOCHSCHULE RHEINMAIN / RHEINMAIN UNIVERSITY OF APPLIED SCIENCES /WIESBADEN RÜSSELSHEIM GEISENHEIM",
+"WIESBADEN",
+50.082,
+8.2417
+],
+[
+"VIVES University of Applied Sciences",
+"Kortrijk",
+50.8276,
+3.266
+],
+[
+"University of Prince Edward Island",
+"Charlottetown",
+46.235,
+-63.1329
+],
+[
+"Université de Hearst",
+"Hearst",
+39.4937,
+-123.2083
+],
+[
+"Université de Moncton",
+"Moncton",
+46.098,
+-64.8001
+],
+[
+"Neapolis University Pafos",
+"Pafos",
+34.7744,
+32.4232
+],
+[
+"Universidad de Granada",
+"Granada",
+37.1735,
+-3.5995
+],
+[
+"Universidad de Jaén",
+"Jaén",
+37.9557,
+-3.4921
+],
+[
+"Universidad de Las Palmas de Gran Canaria",
+"Las Palmas de Gran Canaria",
+28.1248,
+-15.4287
+],
+[
+"Universidad de Malaga",
+"Malaga",
+36.7213,
+-4.4216
+],
+[
+"Universitat de les Iles Balears",
+"Palma de Majorque",
+39.5696,
+2.6501
+],
+[
+"UNIVERSIDADE DE VIGO",
+"VIGO",
+42.2377,
+-8.7247
+],
+[
+"International Hellenic University",
+"Thessaloniki",
+40.6403,
+22.9353
+],
+[
+"Università degli Studi di Cassino e del Lazio Meridionale",
+"Cassino",
+41.4926,
+13.8305
+],
+[
+"Università degli Studi di Teramo",
+"Teramo",
+42.6581,
+13.6979
+],
+[
+"UNIVERSITA' DEGLI STUDI DI URBINO",
+"URBINO",
+43.7263,
+12.6363
+],
+[
+"Ventspils University of Applied Sciences",
+"Ventspils",
+57.3904,
+21.5636
+],
+[
+"Vytautas Magnus University",
+"Kaunas",
+54.8982,
+23.9045
+],
+[
+"Inland Norway University of Applied Sciences",
+"Elverum",
+60.9728,
+11.7344
+],
+[
+"Instituto Politecnico do Porto",
+"Porto",
+41.1495,
+-8.6108
+],
+[
+"University of South Bohemia",
+"Ceske",
+49.75,
+15.0
+],
+[
+"Palacký University Olomouc",
+"Olomouc",
+49.5941,
+17.2511
+],
+[
+"Université de Sainte Anne",
+"Pointe-de-l'Eglise",
+46.5061,
+-72.2064
+],
+[
+"CDA Collège",
+"Nicosie",
+35.045,
+33.0511
+],
+[
+"European University Cyprus",
+"",
+34.9823,
+33.1451
+]
+],
+"Caen": [
+[
+"CREPUQ",
+"",
+52.9399,
+-73.5491
+],
+[
+"Arkansas State University",
+"Pine Bluff",
+34.2284,
+-92.0032
+],
+[
+"Baylor  University",
+"Waco",
+31.5493,
+-97.1467
+],
+[
+"Clayton  State  University",
+"Clayton",
+34.8781,
+-83.401
+],
+[
+"Middle Tennessee State University",
+"Murfreesboro",
+35.8456,
+-86.3903
+],
+[
+"South Carolina University Upstate",
+"Valley Falls",
+35.016,
+-81.9748
+],
+[
+"University of Louisiana at Lafayette",
+"Lafayette",
+30.2241,
+-92.0198
+],
+[
+"University of St Thomas - Minneapolis",
+"Minneapolis",
+44.9778,
+-93.265
+],
+[
+"University of Wisconsin - La Crosse",
+"La Crosse",
+43.8138,
+-91.2519
+],
+[
+"Virginia Polytechnic Institute and State University",
+"Blacksburg",
+37.2296,
+-80.4139
+],
+[
+"Universidad De Guanajuato",
+"Guanajuato",
+21.019,
+-101.2574
+],
+[
+"Kansai Gaidai University",
+"Hirakata",
+34.8143,
+135.6507
+],
+[
+"Nagoya University of Foreign Studies",
+"Nisshin",
+35.132,
+137.0394
+],
+[
+"Thammasat University",
+"Bangkok",
+13.7563,
+100.5018
+],
+[
+"Università degli studi di Parma",
+"Parme",
+44.8015,
+10.3279
+]
+],
+"Clermont-Auvergne": [
+[
+"University of Pretoria",
+"Pretoria",
+-25.7545,
+28.2314
+],
+[
+"Université d'Etat de Santa Catarina",
+"",
+-27.6006,
+-48.5196
+],
+[
+"Université de Sherbrooke",
+"Sherbrooke",
+45.3783,
+-71.9257
+],
+[
+"Université de Wuhan",
+"Wuhan",
+30.536,
+114.3643
+],
+[
+"Université de Soongsil",
+"",
+37.4964,
+126.9569
+],
+[
+"University of Oklahoma",
+"Norman",
+35.2059,
+-97.4457
+],
+[
+"Drake university, Des Moines",
+"Des Moines",
+41.6029,
+-93.6553
+],
+[
+"Universitat zu Koln",
+"Köln",
+50.9282,
+6.9288
+],
+[
+"Universitat Regensburg",
+"Regensburg",
+48.9981,
+12.0952
+],
+[
+"Hochschule Aalen",
+"Aalen",
+48.8378,
+10.0736
+],
+[
+"Université de Mainz",
+"Mainz",
+49.9926,
+8.2416
+],
+[
+"Universidad de Oviedo",
+"Oviedo",
+43.3617,
+-5.8463
+],
+[
+"Universidad de Granada",
+"Granada",
+37.1837,
+-3.6006
+],
+[
+"Universidad de Murcia",
+"Murcia",
+38.0188,
+-1.1694
+],
+[
+"Athens University of Economics and Business",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"University of macedonia",
+"Thessaloniki",
+40.6253,
+22.9601
+],
+[
+"University of Pecs",
+"Pécs",
+46.0742,
+18.2377
+],
+[
+"National University of Ireland Galway",
+"",
+53.277,
+-9.0615
+],
+[
+"Universita Degli Studi Di Roma Tre",
+"Roma",
+41.8626,
+12.4791
+],
+[
+"Zuyd University of Applied Sciences",
+"Maastricht",
+50.8514,
+5.691
+],
+[
+"Wyza Skolo Cla I Logistyki w Warszawie",
+"Varsovie",
+52.2297,
+21.0122
+],
+[
+"Uniwersytet Wroclawski",
+"Wrocław",
+51.114,
+17.0345
+],
+[
+"Jagiellonian University",
+"Kraków",
+50.061,
+19.9341
+],
+[
+"Universidade do Minho (Braga)",
+"Braga",
+41.5607,
+-8.3962
+],
+[
+"Polytechnic Institute Santarem",
+"Santarem",
+39.2217,
+-8.6878
+],
+[
+"Université d'Olomouc",
+"Olomouc",
+49.5954,
+17.26
+],
+[
+"Universitatea de vest din Timisoara",
+"Timișoara",
+45.7471,
+21.2316
+],
+[
+"Universitatea",
+"Iași",
+47.174,
+27.5721
+],
+[
+"Université de Bucarest",
+"București",
+44.4355,
+26.1012
+],
+[
+"Université Ovidius de Constanta",
+"Constanța",
+44.1945,
+28.6503
+],
+[
+"GEA College – Faculty of Entrepreneurship - Ljubljana",
+"",
+46.0823,
+14.5139
+],
+[
+"Istanbul Bilgi",
+"",
+41.0729,
+28.9915
+],
+[
+"Ankara Baskent University",
+"",
+39.8877,
+32.6544
+]
+],
+"Corse": [],
+"Dijon": [
+[
+"Hochschule Bochum",
+"Bochum",
+51.4818,
+7.2162
+],
+[
+"Johannes Gutenberg - Universität Mainz",
+"Mayence",
+49.9929,
+8.2473
+],
+[
+"Hochschule",
+"Mayence",
+49.9929,
+8.2473
+],
+[
+"Ludwig Maximilians - Universität München",
+"Munich",
+48.1351,
+11.582
+],
+[
+"Friedrich Alexander - Universität Erlangen",
+"Nuremberg",
+49.4521,
+11.0767
+],
+[
+"Hochschule Trier - University of Applied Sciences",
+"Trèves",
+49.75,
+6.6371
+],
+[
+"Université de Namur",
+"Namur",
+50.4674,
+4.872
+],
+[
+"Ecole Pratique des Hautes Etudes Commerciales (EPHEC)",
+"",
+50.826,
+4.3802
+],
+[
+"Universidad de Granada",
+"Grenade",
+37.1773,
+-3.5986
+],
+[
+"Universidad de Santiago de Compostela",
+"Saint-Jacques-de-Compostelle",
+42.8782,
+-8.5448
+],
+[
+"Universidad de Valladolid",
+"Valladolid",
+41.6523,
+-4.7245
+],
+[
+"Universidad de València",
+"Valence",
+39.4699,
+-0.3763
+],
+[
+"Budapest Business School - Faculty of International Management and administration and Business",
+"Budapest",
+47.4979,
+19.0402
+],
+[
+"Università di Macerata",
+"Macerata",
+43.2984,
+13.4535
+],
+[
+"Turiba University",
+"Riga",
+56.9496,
+24.1052
+],
+[
+"International Business School – Vilnius University",
+"Vilnius",
+54.6872,
+25.2797
+],
+[
+"HOGSKOLEN I INNLANDET Inland Norway University of Applied Sciences",
+"",
+61.3967,
+11.5627
+],
+[
+"The Hague University of Applied Science",
+"La Haye",
+52.0705,
+4.3007
+],
+[
+"Poznan University of Economics",
+"Poznań",
+52.4064,
+16.9252
+],
+[
+"Universty of Lodz",
+"Łódź",
+51.7791,
+19.4457
+],
+[
+"Universitatea 'Lucian Blaga' din Sibiu",
+"Sibiu",
+45.7983,
+24.1256
+],
+[
+"Universitatea din Craiova",
+"Craiova",
+44.3302,
+23.7949
+],
+[
+"Univerza v Mariboru",
+"Maribor",
+46.5547,
+15.6459
+],
+[
+"Masarykova Univerzita v Brne",
+"Brno",
+49.1951,
+16.6068
+],
+[
+"Univerzita Jana Evangelisty Purkyne v Ústí Nad Labem",
+"",
+50.6668,
+14.0303
+],
+[
+"Universidade de Ribeirão Pre to",
+"",
+-21.2009,
+-47.7791
+],
+[
+"Universidad de Talca",
+"Talca",
+-35.4232,
+-71.6485
+],
+[
+"Donghua University",
+"Shanghai",
+31.2304,
+121.4737
+],
+[
+"Shanghai Normal University (SHNU)",
+"Shanghai",
+31.2304,
+121.4737
+],
+[
+"Sichuan International Studies University (SISU)",
+"Chongqing",
+29.4316,
+106.9123
+],
+[
+"Konkuk University",
+"Séoul",
+37.5665,
+126.978
+],
+[
+"Soongsil University",
+"Séoul",
+37.5665,
+126.978
+],
+[
+"Dankook University",
+"",
+37.4138,
+127.5183
+],
+[
+"Binus University",
+"Jakarta",
+-6.1751,
+106.865
+],
+[
+"Josai University",
+"Tokyo",
+35.6895,
+139.6917
+],
+[
+"National Chengchi University",
+"Taipei",
+25.033,
+121.5654
+],
+[
+"National Taichung University of Education",
+"",
+24.1477,
+120.6736
+],
+[
+"Kasetsart University (KU)",
+"Bangkok",
+13.7563,
+100.5018
+]
+],
+"Grenoble": [
+[
+"Eberhard Karls Universität Tübingen",
+"Tübingen",
+48.5199,
+9.0524
+],
+[
+"Münster University of Applied Sciences",
+"Münster",
+51.9683,
+7.5954
+],
+[
+"Universität Regensburg",
+"Regensburg",
+48.9992,
+12.0932
+],
+[
+"FH Upper Austria",
+"Steyr",
+48.043,
+14.4186
+],
+[
+"University of Applied Sciences Wiener Neustadt",
+"Wiener Neustadt",
+47.8388,
+16.2479
+],
+[
+"Université de Liège - HEC Liège",
+"Liège",
+50.6371,
+5.5628
+],
+[
+"Université de Gent",
+"Gent",
+51.0466,
+3.7279
+],
+[
+"Varna University of Management",
+"Варна",
+43.2119,
+27.9092
+],
+[
+"Shanghai University Internationale Business and Economics",
+"",
+31.0464,
+121.2172
+],
+[
+"Zhejiang Gongshang University",
+"Hangzhou Shi",
+30.3088,
+120.3885
+],
+[
+"Lillebaelt Academy of Professional Higher Education",
+"Odense",
+55.4035,
+10.3799
+],
+[
+"Roskilde University",
+"Roskilde",
+55.6532,
+12.1408
+],
+[
+"Syddansk Universitet - University of Southern Denmark",
+"Odense",
+55.3859,
+10.3632
+],
+[
+"EDEM",
+"Valencia",
+39.4619,
+-0.3292
+],
+[
+"Universidad Autónoma de Madrid",
+"Madrid",
+40.5467,
+-3.6944
+],
+[
+"Universitat de Valencia",
+"València",
+39.4793,
+-0.3594
+],
+[
+"Åbo Akademi",
+"Turku",
+60.451,
+22.2776
+],
+[
+"Centria University of Applied Sciences",
+"Kokkola",
+63.8339,
+23.1589
+],
+[
+"Oulu University Of Applied Sciences",
+"Oulu",
+65.0066,
+25.4901
+],
+[
+"Budapest Metropolitan University",
+"Budapest",
+47.5064,
+19.1351
+],
+[
+"St Joseph Institue of Management",
+"Bengaluru",
+12.9724,
+77.6129
+],
+[
+"University College Cork",
+"Cork",
+51.8921,
+-8.4933
+],
+[
+"Università Carlo Cattaneo",
+"Castellanza",
+45.6122,
+8.9014
+],
+[
+"Biznesa Augtskola Turiba",
+"Riga",
+56.9107,
+24.0797
+],
+[
+"Riga Technical University",
+"Rīga",
+56.9472,
+24.1052
+],
+[
+"Vilnius University",
+"Vilnius",
+54.6826,
+25.2876
+],
+[
+"Molde University College",
+"",
+62.7366,
+7.1093
+],
+[
+"University of Agder",
+"",
+58.1638,
+8.003
+],
+[
+"Warsaw School of Economics",
+"Warszawa",
+52.2089,
+21.0087
+],
+[
+"Instituto Superior de Línguas e Administração-Universidade Europeia",
+"Lisboa",
+41.8087,
+-6.7711
+],
+[
+"Czech University of Life Sciences Prague",
+"",
+50.13,
+14.3736
+],
+[
+"Universitatea 'Alexandru Ioan Cuza'",
+"Iași",
+47.174,
+27.5721
+],
+[
+"University of Liverpool",
+"Liverpool",
+53.4048,
+-2.9653
+],
+[
+"Kristianstad University",
+"",
+56.048,
+14.1479
+],
+[
+"Instanbul Ticaret University",
+"",
+41.0581,
+28.9512
+],
+[
+"EMAE",
+"Setif",
+36.1962,
+5.4287
+],
+[
+"FIA Fundaçao Instituto de Administraçao",
+"",
+-23.5689,
+-46.6464
+],
+[
+"USP Universidade de Sao Paulo",
+"São Paulo",
+-23.5614,
+-46.7308
+],
+[
+"UNINOV Universidade Nove de Julho",
+"",
+-23.5298,
+-46.6667
+],
+[
+"Shanghai University",
+"",
+31.3066,
+121.494
+],
+[
+"Shanghai Inernational Studies University",
+"",
+31.2773,
+121.4818
+],
+[
+"University of Teheran",
+"Tehran",
+35.7022,
+51.3957
+],
+[
+"SAMAN BANK",
+"Téhéran",
+35.7954,
+51.4258
+],
+[
+"Université Saint Joseph",
+"Beyrouth",
+33.8814,
+35.5118
+],
+[
+"Mundiapolis",
+"Casablanca",
+33.5922,
+-7.6332
+],
+[
+"Bangkok University",
+"",
+13.7117,
+100.5819
+],
+[
+"Institut polytechnique de Hanoï",
+"",
+21.0056,
+105.8435
+]
+],
+"Évry Paris-Saclay": [],
+"La Rochelle": [
+[
+"Universität Ulm",
+"Ulm",
+48.4251,
+9.963
+],
+[
+"Westsächsische Hochschule Zwickau",
+"Zwickau",
+50.7159,
+12.4958
+],
+[
+"Karlsruhe Institute of Technology",
+"Karlsruhe",
+49.0117,
+8.4304
+],
+[
+"VIA University College",
+"Horsens",
+55.8717,
+9.8862
+],
+[
+"University of Las Palmas de Gran Canaria",
+"Las Palmas de Gran Canaria",
+28.099,
+-15.4199
+],
+[
+"Universidad de Cadiz",
+"Cádiz",
+36.5339,
+-6.2977
+],
+[
+"Universidad de Córdoba",
+"Córdoba",
+37.8848,
+-4.7873
+],
+[
+"Universidad de Castilla - La Mancha",
+"Toledo",
+39.8649,
+-4.035
+],
+[
+"Universidad de La Laguna",
+"San Cristóbal de La Laguna",
+28.4874,
+-16.3159
+],
+[
+"Saimaa University of Applied Sciences",
+"Lappeenranta",
+61.0583,
+28.1047
+],
+[
+"Mykolo Romerio universitetas, Teises fakultetas",
+"Vilnius",
+54.7346,
+25.2675
+],
+[
+"Avans Hogeschool’s Hertogenbosch",
+"'s-Hertogenbosch",
+51.6885,
+5.2866
+],
+[
+"Instituto Politecnico de Santarem",
+"Santarém",
+39.2849,
+-8.7041
+],
+[
+"Babes-Bolyai University",
+"Cluj-Napoca",
+46.7712,
+23.6236
+],
+[
+"University of Central Lancashire",
+"",
+53.7613,
+-2.7074
+],
+[
+"Matej Bel University",
+"",
+48.7334,
+19.1456
+],
+[
+"State University of New York",
+"Cortland",
+42.599,
+-76.1878
+],
+[
+"Université Laval",
+"Québec",
+46.7792,
+-71.2697
+],
+[
+"Polytechnique Montréal",
+"Montréal",
+45.5027,
+-73.6152
+],
+[
+"Université de Sherbrooke",
+"Longueuil",
+45.5248,
+-73.5213
+],
+[
+"Université du Québec à Montréal",
+"Montréal",
+45.5141,
+-73.5606
+],
+[
+"Université du Québec à Trois-Rivières",
+"Montréal",
+45.5141,
+-73.5606
+],
+[
+"Université du Québec à Rimouski",
+"Rimouski",
+48.4525,
+-68.5121
+],
+[
+"Université du Québec en outaouais",
+"Gatineau",
+45.4248,
+-75.7203
+],
+[
+"Université du Québec en Abitibi-Témiscamingue",
+"Rouyn-Noranda",
+48.2308,
+-79.0079
+],
+[
+"Ecole nationale d'administration publique,",
+"Québec",
+46.8139,
+-71.2224
+],
+[
+"Bishop's University",
+"Sherbrooke",
+45.3616,
+-71.8452
+],
+[
+"Universidad de Valparaiso",
+"Valparaíso",
+-33.0406,
+-71.6254
+],
+[
+"Universidad Nacional de Nordeste",
+"Corrientes",
+-27.4641,
+-58.8396
+],
+[
+"Universidad Nacional de Tucuman",
+"San Miguel de Tucumán",
+-26.8364,
+-65.2111
+],
+[
+"Universidad Nacional Autónoma de México",
+"Ciudad de México",
+19.4379,
+-99.1333
+],
+[
+"Universidade Federal de Paraiba",
+"João Pessoa",
+-7.1378,
+-34.8459
+],
+[
+"University of Waikato",
+"Hamilton",
+-37.7869,
+175.3185
+],
+[
+"Auckland University",
+"Auckland",
+-36.8523,
+174.7691
+],
+[
+"University of Canterbury",
+"Christchurch",
+-43.5235,
+172.5839
+],
+[
+"Victoria University of Wellington",
+"Wellington",
+-41.2893,
+174.7625
+],
+[
+"University of Sydney",
+"Camperdown",
+-33.8886,
+151.1873
+],
+[
+"University of Newcastle",
+"Newcastle",
+-32.9274,
+151.7712
+],
+[
+"Université de Kuala Lumpur",
+"Kuala Lumpur",
+3.1593,
+101.7014
+],
+[
+"Ecole Supérieure de Marrakech",
+"Marrakesh",
+31.6282,
+-8.0504
+],
+[
+"Chambre de Commerce, d'Industrie et de Services d'Essaouira",
+"Essaouria",
+31.5098,
+-9.7679
+],
+[
+"Ecole Supérieure de Gestion",
+"Douala",
+4.0511,
+9.7679
+]
+],
+"Lille": [
+[
+"Technische Universität Dresden",
+"Dresde",
+51.0504,
+13.7373
+],
+[
+"Hochschule Anhalt",
+"",
+51.9503,
+11.6923
+],
+[
+"Hochschule Zittau/Görlitz",
+"Görlitz",
+51.1506,
+14.9687
+],
+[
+"Fachhochschule Brandenburg",
+"Brandebourg",
+52.1314,
+13.2162
+],
+[
+"Westsächsische Hochschule Zwickau",
+"Zwickau",
+50.7102,
+12.4734
+],
+[
+"Westfälische Wilhelms-Universität Münster",
+"Münster",
+51.9607,
+7.6261
+],
+[
+"Hochschule RheinMain (Wiesbaden Business School)",
+"Wiesbaden",
+50.0782,
+8.2398
+],
+[
+"Hochschule Heidelberg",
+"Heidelberg",
+49.3988,
+8.6724
+],
+[
+"Universiteit Antwerpen",
+"Antwerpen",
+51.2228,
+4.4102
+],
+[
+"UC Leuven-Limburg Leuven Campus",
+"Leuven",
+50.879,
+4.7151
+],
+[
+"Neapolis University Pafos",
+"Paphos",
+34.772,
+32.4297
+],
+[
+"Universidad de Cordoba",
+"Córdoba",
+37.8847,
+-4.7885
+],
+[
+"- University of Applied Sciences",
+"Lappeenranta",
+61.055,
+28.1897
+],
+[
+"Technological Educational Institute of Athens",
+"Athènes",
+37.9838,
+23.7275
+],
+[
+"Glasgow Caledonian University",
+"Glasgow",
+55.8662,
+-4.2508
+],
+[
+"University of Bradford",
+"Bradford",
+53.7908,
+-1.7635
+],
+[
+"Waterford Institute of Technology",
+"Waterford",
+52.2459,
+-7.1388
+],
+[
+"Dundalk Institute of Technology",
+"Dundalk",
+53.9849,
+-6.394
+],
+[
+"Università degli Studi di Siena",
+"Siena",
+43.3192,
+11.333
+],
+[
+"Università degli Studi di Perugia",
+"Perugia",
+43.1163,
+12.3869
+],
+[
+"Università degli Studi di Trento - Department of Economics and Management",
+"Trento",
+46.0663,
+11.1177
+],
+[
+"Kaunas University of Technology",
+"Kaunas",
+54.899,
+23.9128
+],
+[
+"Hanzehogeschool Groningen",
+"Groningen",
+53.241,
+6.5335
+],
+[
+"Noordelijke Hogeschool Leeuwarden",
+"Leeuwarden",
+53.212,
+5.7989
+],
+[
+"Zuyd University of Applied Sciences Maastricht",
+"Maastricht",
+50.8812,
+5.9592
+],
+[
+"FONTYS University of Applied Sciences",
+"Eindhoven",
+51.4499,
+5.4933
+],
+[
+"Hogeschool Rotterdam / Rotterdam University",
+"Rotterdam",
+51.9102,
+4.4628
+],
+[
+"Jagiellonian University in Krakow",
+"Kraków",
+50.061,
+19.9341
+],
+[
+"AGH University of Science & Technology",
+"Kraków",
+50.0669,
+19.9136
+],
+[
+"University of Szczecin",
+"Szczecin",
+53.4365,
+14.5447
+],
+[
+"Technical University of Lodz",
+"Łódź",
+51.7537,
+19.4517
+],
+[
+"University of Information Technology and Management in Rzeszow",
+"Rzeszów",
+50.0489,
+21.9817
+],
+[
+"Poznan University of Economics",
+"Poznań",
+52.4062,
+16.9185
+],
+[
+"Poznan University of Technology",
+"Poznań",
+52.3941,
+16.9184
+],
+[
+"Polytechnic Institute of Leiria",
+"Leiria",
+39.7495,
+-8.8077
+],
+[
+"Academia de Studii Economice din Bucuresti",
+"București",
+44.4476,
+26.0968
+],
+[
+"Universitatea Alexandru Ioan Cuza",
+"Iași",
+47.174,
+27.5721
+],
+[
+"West University of Timisoara",
+"Timișoara",
+45.7471,
+21.2316
+],
+[
+"University of Boras",
+"Boras",
+57.7247,
+12.94
+],
+[
+"Linnaeus University",
+"",
+56.8545,
+14.83
+],
+[
+"Yildiz University",
+"Istanbul",
+41.0521,
+29.0107
+],
+[
+"Istanbul Sehir Üniversitesi",
+"Istanbul",
+40.9051,
+29.1562
+],
+[
+"Izmir University",
+"Izmir",
+38.4237,
+27.1428
+],
+[
+"Southern Oregon University",
+"Ashland",
+42.1946,
+-122.7095
+],
+[
+"Baylor University",
+"Waco",
+31.5497,
+-97.1143
+],
+[
+"Kansas State University",
+"",
+39.0119,
+-98.4842
+],
+[
+"Missouri University of Science and Technology",
+"Rolla",
+37.9537,
+-91.7756
+],
+[
+"Oklahoma State University",
+"Stillwater",
+36.127,
+-97.0737
+],
+[
+"Southern Illinois University at Carbondale",
+"Carbondale",
+37.7273,
+-89.2168
+],
+[
+"Texas State University, San Marcos",
+"San Marcos",
+27.2153,
+-112.0774
+],
+[
+"Texas Tech University",
+"Lubbock",
+33.5843,
+-101.8783
+],
+[
+"University of Kansas",
+"Lawrence",
+38.9543,
+-95.2558
+],
+[
+"University of Minnesota at Morris",
+"Morris",
+45.589,
+-95.897
+],
+[
+"University of Missouri-Kansas City",
+"Kansas City",
+39.0336,
+-94.576
+],
+[
+"University of Missouri",
+"Saint Louis",
+38.9404,
+-92.3277
+],
+[
+"University of Nebraska at Kearney",
+"Kearney",
+40.7012,
+-99.1014
+],
+[
+"University of Nebraska at Lincoln",
+"Lincoln",
+40.8202,
+-96.7005
+],
+[
+"University of Nebraska at Omaha",
+"Omaha",
+41.2582,
+-96.0107
+],
+[
+"University of Oklahoma",
+"",
+35.0078,
+-97.0929
+],
+[
+"Deakin University, Victoria",
+"Victoria",
+-35.316,
+149.107
+],
+[
+"Edith Cowan University",
+"Joondalup",
+-31.7517,
+115.7727
+],
+[
+"Griffith University",
+"Nathan",
+-27.5539,
+153.0537
+],
+[
+"University of Tasmania",
+"",
+-41.4545,
+145.9707
+],
+[
+"University of Western Sydney",
+"Sydney",
+-33.8757,
+151.2092
+],
+[
+"University of Wollongong",
+"Wollongong",
+-34.4054,
+150.8784
+],
+[
+"Université de Moncton",
+"Moncton",
+46.105,
+-64.7821
+],
+[
+"Laurentian University",
+"Sudbury",
+46.4668,
+-80.9742
+],
+[
+"Saint Mary’s University",
+"Halifax",
+44.6316,
+-63.5822
+],
+[
+"École de Technologie Supérieure",
+"Montréal",
+45.4947,
+-73.5623
+],
+[
+"École Nationale d’Administration publique",
+"Québec",
+46.8138,
+-71.2225
+],
+[
+"Université de Laval",
+"Québec",
+46.7817,
+-71.2747
+],
+[
+"Université de Sherbrooke",
+"Sherbrooke",
+45.3783,
+-71.9257
+],
+[
+"Université du Québec à Montréal",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université du Québec à Rimouski",
+"Rimouski",
+48.4526,
+-68.5121
+],
+[
+"Université du Québec à Trois-Rivières",
+"Trois-Rivières",
+46.3472,
+-72.5769
+],
+[
+"Université du Québec en Abitibi-Témiscamingue",
+"Rouyn-Noranda",
+48.2306,
+-79.0083
+],
+[
+"Université du Québec en Outaouais",
+"Gatineau",
+45.4225,
+-75.7384
+],
+[
+"Bishop’s University",
+"Sherbrooke",
+45.3658,
+-71.8492
+],
+[
+"Universidad Nacional del Sur",
+"Bahía Blanca",
+-38.7018,
+-62.2702
+],
+[
+"Universidade Federal de Ouro Preto",
+"",
+-19.9298,
+-43.937
+],
+[
+"Universidade Federal de Minas Gerais",
+"",
+-19.8691,
+-43.9664
+],
+[
+"Universidade Federal de Uberlândia",
+"",
+-18.9113,
+-48.2861
+],
+[
+"Pontificia Universidade Catolica de Minas Gerais",
+"",
+-18.5122,
+-44.555
+],
+[
+"Universidade Federal do Rio de Janeiro",
+"Rio de Janeiro",
+-22.9541,
+-43.1754
+],
+[
+"Pontificia Universidade Catolica do Rio de Janeiro",
+"Rio de Janeiro",
+-22.9791,
+-43.2331
+],
+[
+"Universidade Federal de Sergipe",
+"",
+-10.9256,
+-37.6691
+],
+[
+"Universidade Estadual Pauliste Julio de Mesquita Filho (UNESP)",
+"",
+-23.56,
+-46.6514
+],
+[
+"Universidad Catolica del Norte (Antofagasta)",
+"Antofagasta",
+-23.6811,
+-70.4105
+],
+[
+"Universidad de Chile (Santiago)",
+"Santiago",
+-33.4445,
+-70.6509
+],
+[
+"Instituto Politécnico Nacional (IPN)",
+"Reynosa",
+26.0697,
+-98.3135
+],
+[
+"Université Nationale Autonome du Mexique (UNAM)",
+"Coyoacán",
+19.3184,
+-99.1775
+],
+[
+"Universidad de Guadalajara",
+"Guadalajara",
+20.6597,
+-103.3496
+],
+[
+"Benemérita Universidad Autonoma de Puebla (BUAP)",
+"Heroica Puebla de Zaragoza",
+19.0345,
+-98.2012
+],
+[
+"Universidad Catolica de Santa Maria (Arequipa)",
+"Yanahuara",
+-16.4062,
+-71.5476
+],
+[
+"Universidad Nacional de San Agustin (Arequipa)",
+"Arequipa",
+-16.409,
+-71.5375
+],
+[
+"National Research University Higher School of Economics",
+"Saint-Pétersbourg",
+59.9343,
+30.3351
+],
+[
+"Ural Federal University (Ekateringburg)",
+"Iekaterinbourg",
+56.8389,
+60.6057
+],
+[
+"Plekhanov Russian University of Economics (Moscou)",
+"Moscou",
+55.7558,
+37.6173
+],
+[
+"Shanghai University",
+"Shanghai",
+31.0572,
+121.2084
+],
+[
+"Tongji University",
+"",
+35.8617,
+104.1954
+],
+[
+"Chungnam National University",
+"",
+36.37,
+127.346
+],
+[
+"Kyonggi University",
+"",
+37.4138,
+127.5183
+],
+[
+"Dongguk University",
+"",
+37.5575,
+127.0021
+],
+[
+"Southern Taiwan University of Science and Technology (STUST)",
+"",
+23.0221,
+120.2243
+],
+[
+"National Taiwan University",
+"",
+25.0173,
+121.5398
+]
+],
+"Limoges": [
+[
+"Univeristy of Chicoutimi",
+"Saguenay",
+48.4203,
+-71.0526
+]
+],
+"Lyon": [
+[
+"Ecole Supérieure Algérienne des Affaires",
+"Mohammadia",
+36.7316,
+3.1608
+],
+[
+"Université de Ouagadougou",
+"Ouagadougou",
+12.3788,
+-1.4997
+],
+[
+"Université Félix Houphouët-Boigny; Abidjan",
+"Abidjan",
+5.347,
+-3.9853
+],
+[
+"HEM; Casablanca",
+"Casablanca",
+33.5315,
+-7.6213
+],
+[
+"INSCAE; Antananarivo",
+"Tananarive",
+-18.8817,
+47.5089
+],
+[
+"BEM Dakar",
+"Dakar",
+14.7153,
+-17.4667
+],
+[
+"Université Kwazulu Natal",
+"Durban",
+-29.8674,
+30.9807
+],
+[
+"Institut des Hautes Etudes",
+"Mutuelleville",
+36.8233,
+10.1777
+],
+[
+"  Sun Yat Sen University",
+"Guangzhou Shi",
+23.0965,
+113.2989
+],
+[
+"Shanghai University;",
+"",
+31.0572,
+121.2084
+],
+[
+"Peking University HSBC Business School",
+"",
+39.9869,
+116.3059
+],
+[
+"Xiamen University",
+"Xiamen Shi",
+24.4373,
+118.0979
+],
+[
+"Chinese University of Hong-Kong",
+"",
+22.4163,
+114.2109
+],
+[
+"Hong Kong University",
+"",
+22.283,
+114.1371
+],
+[
+"Indian Institute of Management",
+"Ahmedabad",
+23.0329,
+72.5328
+],
+[
+"University of Delhi",
+"New Delhi",
+28.5843,
+77.1638
+],
+[
+"Indian Institute of Management",
+"Ahmedabad",
+23.0329,
+72.5328
+],
+[
+"Keio Business School",
+"Minato-ku",
+35.649,
+139.7429
+],
+[
+"Nagoya University",
+"Nagoya",
+35.1535,
+136.9676
+],
+[
+"Meiji University",
+"Chiyoda",
+35.6972,
+139.7615
+],
+[
+"Waseda University",
+"Shinjuku",
+35.7087,
+139.7196
+],
+[
+"University of Malaya",
+"Kuala Lumpur",
+3.1201,
+101.6544
+],
+[
+"Monash University",
+"Subang Jaya",
+3.0649,
+101.601
+],
+[
+"Sungkyunkwan University",
+"",
+37.5882,
+126.9936
+],
+[
+"Dongguk University",
+"",
+37.5575,
+127.0021
+],
+[
+"  Sogang University",
+"",
+37.5509,
+126.941
+],
+[
+"National Chiao Tung University",
+"",
+24.7874,
+120.9979
+],
+[
+"Tamkang University;",
+"",
+25.1753,
+121.45
+],
+[
+"National Taiwan University",
+"",
+25.0173,
+121.5398
+],
+[
+"Thuongmai University ;",
+"",
+21.0367,
+105.7751
+],
+[
+"Université Française d’Arménie",
+"Yerevan",
+40.2028,
+44.5293
+],
+[
+"Johannes Kepler",
+"Weil der Stadt",
+48.7521,
+8.8608
+],
+[
+"Universität Wien",
+"Wien",
+48.2132,
+16.3601
+],
+[
+"Université de Gent",
+"Gent",
+51.0466,
+3.7279
+],
+[
+"Katholieke Universiteit Leuven",
+"Leuven",
+50.878,
+4.7003
+],
+[
+"University of Economics",
+"",
+50.0842,
+14.4412
+],
+[
+"University of Southern Denmark",
+"Odense",
+55.369,
+10.4282
+],
+[
+"Lappeenranta University of Technology",
+"Lappeenranta",
+61.0648,
+28.093
+],
+[
+"University of Vaasa",
+"Vaasa",
+63.1042,
+21.5954
+],
+[
+"Albert Ludwig Universität",
+"Freiburg im Breisgau",
+47.9935,
+7.8459
+],
+[
+"Christian Albrechts Universität",
+"Kiel",
+54.3461,
+10.1147
+],
+[
+"Eberhard Karls Universität",
+"Tübingen",
+48.5295,
+9.0438
+],
+[
+"Johannes Gutenberg Universität",
+"Mainz",
+49.9926,
+8.2416
+],
+[
+"Otto-Friedrich Universität",
+"Bamberg",
+49.8938,
+10.8861
+],
+[
+"Universität Hamburg",
+"Hambourg",
+53.5666,
+9.9846
+],
+[
+"Universität Stuttgart",
+"Stuttgart",
+48.7816,
+9.1725
+],
+[
+"Zeppelin  Universität",
+"Friedrichshafen",
+47.6587,
+9.4338
+],
+[
+"Budapest Business School",
+"Budapest",
+47.5081,
+19.1245
+],
+[
+"Budapest University of Technology and Economics",
+"Budapest",
+47.4813,
+19.0555
+],
+[
+"University of Szeged",
+"Szeged",
+46.2473,
+20.1476
+],
+[
+"Corvinus Budapest University of Economic",
+"Szeged",
+46.2473,
+20.1476
+],
+[
+"Reykjavik University",
+"Reykjavík",
+64.1237,
+-21.9269
+],
+[
+"Dublin Institute of Technology",
+"",
+53.3371,
+-6.2682
+],
+[
+"University College Cork",
+"Cork",
+51.8921,
+-8.4933
+],
+[
+"Università Cattolicà del Sacro Cuore",
+"Milano",
+45.4621,
+9.1772
+],
+[
+"Università degli Studi di Parma",
+"Parma",
+44.8012,
+10.3256
+],
+[
+"Università degli Studi di Torino",
+"Torino",
+45.0694,
+7.6889
+],
+[
+"Università Libera Internazionale degli studi Sociali",
+"Roma",
+41.9244,
+12.494
+],
+[
+"RISEBA University of Business, Arts and Technology",
+"Rīga",
+56.9445,
+24.0796
+],
+[
+"  International Business School at Vilnius",
+"Vilnius",
+54.7249,
+25.3362
+],
+[
+"Radboud Nijmegen University;",
+"Nijmegen",
+51.8193,
+5.8569
+],
+[
+"NTNU   Norwegian University of Science",
+"",
+63.4195,
+10.4021
+],
+[
+"Cracow University of Economics",
+"Kraków",
+50.0686,
+19.9551
+],
+[
+"University of Lodz",
+"Łódź",
+51.7721,
+19.474
+],
+[
+"Instituto Superior Ciências Trabalho Empresa",
+"Lisboa",
+38.7487,
+-9.1544
+],
+[
+"Universidade de Aveiro",
+"Aveiro",
+40.6303,
+-8.6575
+],
+[
+"Finance University;",
+"Genève",
+46.1988,
+6.137
+],
+[
+"HSE Saint Petersburg",
+"Sankt-Peterburg",
+59.9231,
+30.2901
+],
+[
+"Université Russe d’Economie de Plékhanov",
+"Moskva",
+55.7274,
+37.6277
+],
+[
+"Comenius University; Bratislava",
+"",
+48.1412,
+17.116
+],
+[
+"Universidad Alcalà de Hénares",
+"Alcalá de Henares",
+40.4825,
+-3.3629
+],
+[
+"Universidad Autonoma",
+"Madrid",
+40.5467,
+-3.6944
+],
+[
+"Universidad de Granada",
+"Granada",
+37.1839,
+-3.601
+],
+[
+"Universidad Loyola Andalucia",
+"Córdoba",
+37.8685,
+-4.79
+],
+[
+"Universidad de Navarra",
+"Pamplona",
+42.8015,
+-1.6597
+],
+[
+"Universidad de Sevilla",
+"Sevilla",
+37.3808,
+-5.9912
+],
+[
+"Universidad de València",
+"València",
+39.4793,
+-0.3594
+],
+[
+"Linköping University;",
+"",
+58.3978,
+15.576
+],
+[
+"Mälardalen University",
+"",
+59.6186,
+16.5404
+],
+[
+"Orebro University",
+"",
+59.2543,
+15.2492
+],
+[
+"Zhaw School of Management;",
+"Winterthur",
+47.5023,
+8.7263
+],
+[
+"Galatasaray University",
+"",
+41.046,
+29.0199
+],
+[
+"Istanbul Bilgi University",
+"",
+41.0672,
+28.9455
+],
+[
+"Kingston University",
+"",
+51.4032,
+-0.3035
+],
+[
+"Liverpool John Moores University",
+"",
+53.8036,
+-1.5474
+],
+[
+"Sheffield Business School",
+"",
+53.4035,
+-2.9713
+],
+[
+"Strathclyde University Business School",
+"",
+53.3827,
+-1.4997
+],
+[
+"Swansea University; Swansea",
+"",
+55.8621,
+-4.2423
+],
+[
+"University of Birmingham",
+"",
+51.6094,
+-3.9797
+],
+[
+"University of East Anglia",
+"",
+52.6219,
+1.2392
+],
+[
+"University of Essex",
+"",
+51.8777,
+0.9472
+],
+[
+"University of Hertfordshire",
+"",
+51.7618,
+-0.2468
+],
+[
+"University of Hull",
+"",
+53.7737,
+-0.3681
+],
+[
+"University of Hull",
+"",
+53.7737,
+-0.3681
+],
+[
+"University of Kent",
+"",
+51.2985,
+1.0716
+],
+[
+"University of Leicester",
+"",
+52.6211,
+-1.1246
+],
+[
+"University of Balamand",
+"",
+34.3644,
+35.7837
+],
+[
+"University Saint Esprit",
+"جونيه",
+33.9819,
+35.6187
+],
+[
+"University Saint Joseph;",
+"Bayrut",
+33.8804,
+35.5143
+],
+[
+"Industrial Management Institute",
+"Tehran",
+35.781,
+51.4137
+],
+[
+"University of Tehran",
+"Tehran",
+35.7022,
+51.3957
+],
+[
+"Carleton University",
+"Ottawa",
+45.3876,
+-75.696
+],
+[
+"Concordia University;",
+"Montréal",
+45.4973,
+-73.579
+],
+[
+"Mc Gill University",
+"Montréal",
+45.5048,
+-73.5772
+],
+[
+"Mc Master University",
+"Hamilton",
+43.2609,
+-79.9192
+],
+[
+"University of British Columbia",
+"Vancouver",
+49.2606,
+-123.246
+],
+[
+"Université Laval",
+"Québec",
+46.7817,
+-71.2747
+],
+[
+"Université de Montréal & HEC Montréal",
+"Montréal",
+45.5034,
+-73.6208
+],
+[
+"Université du Québec à Montréal",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université de Sherbrooke",
+"Sherbrooke",
+45.3766,
+-71.9255
+],
+[
+"University of Toronto",
+"Toronto",
+43.6629,
+-79.3957
+],
+[
+"University of Windsor",
+"Windsor",
+42.3043,
+-83.066
+],
+[
+"Baruch College",
+"New York",
+40.7405,
+-73.9832
+],
+[
+"Hawaii Pacific University",
+"Honolulu",
+21.3103,
+-157.8607
+],
+[
+"Louisiana State University",
+"Bâton-Rouge",
+30.4133,
+-91.18
+],
+[
+"  New Mexico State University",
+"Las Cruces",
+32.2788,
+-106.7479
+],
+[
+"University of Arizona",
+"Tucson",
+32.2319,
+-110.9501
+],
+[
+"University of Georgia at Athens",
+"Athens",
+33.9524,
+-83.3774
+],
+[
+"University of Minnesota; Carlson School of Management",
+"Minneapolis",
+44.9704,
+-93.2448
+],
+[
+"University of Missouri Columbia",
+"Columbia",
+38.9404,
+-92.3277
+],
+[
+"University of Missouri Saint Louis",
+"St. Louis",
+38.7092,
+-90.3083
+],
+[
+"University of North Carolina at Charlotte",
+"Charlotte",
+35.3071,
+-80.7352
+],
+[
+"University of North Carolina at Greensboro",
+"Greensboro",
+36.0689,
+-79.8102
+],
+[
+"University of Washington;",
+"Seattle",
+47.6553,
+-122.3035
+],
+[
+"Pontificia Universidad Catolica Argentina",
+"AFB",
+-34.6128,
+-58.3661
+],
+[
+"Universidad Austral",
+"Pilar",
+-34.4557,
+-58.8591
+],
+[
+"Universidad Nacional de San Martin",
+"San Martin",
+-34.5764,
+-58.5359
+],
+[
+"Universidad San Andres",
+"Victoria",
+-34.4461,
+-58.5299
+],
+[
+"Pontificia Universidade Catolica do Rio de Janeiro",
+"",
+-22.9791,
+-43.2331
+],
+[
+"Universidade Federal do Rio de Janeiro",
+"Rio de Janeiro",
+-22.9541,
+-43.1754
+],
+[
+"Universidade de Sao Paolo",
+"",
+-23.5614,
+-46.7308
+],
+[
+"Pontificia Universidad Catolica de Valparaiso",
+"Valparaíso",
+-33.0444,
+-71.6059
+],
+[
+"Universidad de Los Andes",
+"Bogotá",
+4.6015,
+-74.0664
+],
+[
+"Universidad Diego Portales",
+"Santiago",
+-33.4499,
+-70.6616
+],
+[
+"Universidad del Rosario",
+"Bogotá",
+4.6007,
+-74.0733
+],
+[
+"Universidad de Costa Rica,",
+"San Pedro",
+9.937,
+-84.051
+],
+[
+"nstituto Tecnolog. Estudios Superiores Monterrey  (ITESM)",
+"Tlalnepantla",
+19.549,
+-99.1868
+],
+[
+"Universidad de Las Americas",
+"San Andrés Cholula",
+19.0544,
+-98.2831
+],
+[
+"Universidad Iberoamericana",
+"Ciudad de México",
+19.37,
+-99.2639
+],
+[
+"Universidad Nacional Autonoma de Mexico (UNAM)",
+"Ciudad de México",
+19.3228,
+-99.1866
+],
+[
+"Universidad de los Andes",
+"Santiago",
+-33.4043,
+-70.5064
+],
+[
+"Pontificia Universidad Catolica del Péru",
+"San Miguel",
+-12.0693,
+-77.0801
+],
+[
+"Universidad ESAN",
+"Santiago de Surco",
+-12.1049,
+-76.9616
+],
+[
+"Universidad Catolica del Uruguay",
+"Montevideo",
+-34.8887,
+-56.1589
+],
+[
+"Australian National University",
+"Canberra",
+-35.2777,
+149.1185
+],
+[
+"Monash University",
+"Clayton",
+-37.9142,
+145.1317
+],
+[
+"Monash University",
+"Clayton",
+-37.9142,
+145.1317
+],
+[
+"University of New South Wales",
+"Sydney",
+-33.9173,
+151.2313
+],
+[
+"University of Sydney",
+"Camperdown",
+-33.8886,
+151.1873
+],
+[
+"University of Western Australia",
+"Crawley",
+-31.9801,
+115.8179
+],
+[
+"University of Auckland",
+"Auckland",
+-36.8523,
+174.7691
+],
+[
+"University of Otago",
+"Dunedin",
+-45.8647,
+170.5144
+],
+[
+"Victoria University of Wellington",
+"Wellington",
+-41.2904,
+174.7687
+]
+],
+"Metz": [
+[
+"Europa-Universität Viadrina Frankfurt",
+"Frankfurt (Oder)",
+52.3422,
+14.5543
+],
+[
+"Hochschule Anhalt (FH)",
+"Köthen (Anhalt)",
+51.7547,
+11.9682
+],
+[
+"Fachhochschule Mainz",
+"Mainz",
+49.9972,
+8.2791
+],
+[
+"Hochschule Mittweida",
+"Mittweida",
+50.9875,
+12.973
+],
+[
+"Universität Passau",
+"Passau",
+48.567,
+13.4518
+],
+[
+"Fachhochschule Trier",
+"Trèves",
+49.7675,
+6.6266
+],
+[
+"Europa-Universität Viadrina Frankfurt (Oder)",
+"Frankfurt (Oder)",
+52.3422,
+14.5543
+],
+[
+"Karel de Grote Hogeschool",
+"Antwerpen",
+51.2235,
+4.4049
+],
+[
+"Université du Québec à Trois-Rivières",
+"Trois-Rivières",
+46.3487,
+-72.5781
+],
+[
+"McGill University",
+"Montréal",
+45.5048,
+-73.5772
+],
+[
+"UCAQ",
+"Saguenay",
+48.4203,
+-71.0526
+],
+[
+"Sichuan International Studies University",
+"",
+29.5744,
+106.4367
+],
+[
+"Universidad de Almería",
+"Almería",
+36.8312,
+-2.403
+],
+[
+"Universidad de Córdoba",
+"Córdoba",
+-31.4355,
+-64.1856
+],
+[
+"Universidad de Las Palmas de Gran Canaria",
+"Las Palmas de Gran Canaria",
+28.0992,
+-15.4199
+],
+[
+"Panepistimio Ioanninon",
+"",
+39.6159,
+20.8451
+],
+[
+"Dunaújvárosi Fõiskola",
+"Dunaújváros",
+46.9605,
+18.9337
+],
+[
+"Acharya Institute",
+"Bengaluru",
+13.085,
+77.4844
+],
+[
+"Chambre des salariés du Luxembourg et APEMH-UFEP",
+"Bettange-sur-Mess",
+49.5758,
+5.9825
+],
+[
+"Institut supérieur de l'Economie-HdW de Luxembourg",
+"Luxembourg",
+49.6242,
+6.1487
+],
+[
+"Université Internationale d’Agadir",
+"Agadir",
+30.404,
+-9.5303
+],
+[
+"Panstwowa Wyzsza Szkola Zawodowa w Gorzowa Wielkopolskim",
+"Gorzów Wielkopolski",
+52.7504,
+15.2314
+],
+[
+"Politechnika Lodzka",
+"Łódź",
+51.7498,
+19.4528
+],
+[
+"University Goce Delcev",
+"Штип",
+41.7368,
+22.1903
+],
+[
+"Universitatea de Vest din Timisoara",
+"Timișoara",
+45.7471,
+21.2316
+],
+[
+"Université Matej Bel",
+"",
+48.7334,
+19.1456
+],
+[
+"Univerzita Komenskeho v Bratislave",
+"",
+48.1502,
+17.1739
+],
+[
+"Högskolan Dalarna",
+"",
+60.6138,
+15.6536
+],
+[
+"La Haute Ecole Spécialisée de Suisse Occidentale",
+"Genève",
+46.1939,
+6.1443
+],
+[
+"Université Nzuchâte",
+"Neuchâtel",
+46.9939,
+6.9387
+],
+[
+"University of Economics and Managemen",
+"",
+50.0529,
+14.3321
+]
+],
+"Montpellier": [
+[
+"Hochschule Augsburg |",
+"Augsburg",
+48.3559,
+10.9056
+],
+[
+"Fachhochschule für Technik und Wirtschaft Berlin",
+"Berlin",
+52.4932,
+13.5255
+],
+[
+"Europa-Universität Viadrina",
+"Frankfurt (Oder)",
+52.3422,
+14.5543
+],
+[
+"Technische Hochschule Mittelhessen",
+"Gießen",
+50.587,
+8.6835
+],
+[
+"Friedrich-Schiller-Universität Jena - Faculty of Economics and Business",
+"Jena",
+50.9296,
+11.5898
+],
+[
+"Karl-Franzens-Universität Graz",
+"Graz",
+47.0784,
+15.455
+],
+[
+"University of Antwerp - Faculty of Applied Economics",
+"Antwerpen",
+51.2228,
+4.4102
+],
+[
+"University of National Resources and Applied Life Sciences",
+"Wien",
+48.2337,
+16.3376
+],
+[
+"University of Antwerp - Faculty of Applied Economics",
+"Antwerpen",
+51.2224,
+4.4101
+],
+[
+"Hasselt University Centre",
+"Hasselt",
+50.9335,
+5.3423
+],
+[
+"Katholieke Universiteit Leuven",
+"Leuven",
+50.876,
+4.7005
+],
+[
+"University of Economics and Business Zagreb",
+"Zagreb",
+45.8154,
+16.0126
+],
+[
+"IT Copenhagen",
+"København",
+55.6596,
+12.591
+],
+[
+"Universidad de Almeria",
+"Almería",
+36.8385,
+-2.4027
+],
+[
+"Universdad de Girona",
+"Girona",
+41.9633,
+2.8304
+],
+[
+"Universidad de Granada",
+"Granada",
+37.1932,
+-3.5996
+],
+[
+"Universidad Rey Juan Carlos Campus de Madrid",
+"Madrid",
+40.428,
+-3.6677
+],
+[
+"Universidad de Malaga",
+"Málaga",
+36.72,
+-4.4161
+],
+[
+"Universidad de Sevilla",
+"Sevilla",
+37.3808,
+-5.9912
+],
+[
+"Mikkeli Polytechnic",
+"Mikkeli",
+61.6803,
+27.2596
+],
+[
+"University of Eastern Finland",
+"Kuopio",
+62.8962,
+27.6414
+],
+[
+"Athens University of Economics and Business",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"National and Kapodistrian University of Athens",
+"Athens",
+37.9682,
+23.7787
+],
+[
+"Dublin Institute of Technology",
+"",
+53.3371,
+-6.2682
+],
+[
+"National University of Ireland",
+"Galway",
+53.277,
+-9.0615
+],
+[
+"Waterford Institute of Technology",
+"Waterford",
+52.2451,
+-7.1377
+],
+[
+"University of Bergamo",
+"Bergamo",
+45.6867,
+9.6613
+],
+[
+"Norwegian University of Science and Technology",
+"",
+63.4289,
+10.3904
+],
+[
+"Arnhem Business School",
+"Arnhem",
+51.989,
+5.9494
+],
+[
+"Radboud University Nijmegen",
+"Nijmegen",
+51.8167,
+5.8653
+],
+[
+"Gdansk University of Technology",
+"Gdańsk",
+54.3717,
+18.6163
+],
+[
+"University of Warsaw",
+"Warszawa",
+52.2403,
+21.0186
+],
+[
+"University of Management & Law in Warsaw",
+"Warszawa",
+52.1706,
+21.012
+],
+[
+"University of West Bohemia",
+"",
+49.7236,
+13.3516
+],
+[
+"University of Bristol",
+"",
+51.4584,
+-2.603
+],
+[
+"University of Portsmouth",
+"",
+50.7952,
+-1.0936
+],
+[
+"Bern University of Applied Sciences",
+"Bern",
+46.942,
+7.4403
+],
+[
+"Central University of Technology",
+"Bloemfontein",
+-29.1213,
+26.2128
+],
+[
+"Azerbaijan State University of Economics",
+"Bakı",
+40.3859,
+49.8274
+],
+[
+"Universidade de Brasilia",
+"",
+-15.7652,
+-47.8699
+],
+[
+"Universidade Federal do Parana",
+"",
+-25.4291,
+-49.2677
+],
+[
+"Université de Moncton",
+"Moncton",
+46.105,
+-64.7821
+],
+[
+"Hanyang University",
+"",
+37.5572,
+127.0453
+],
+[
+"Kyonggi University",
+"Suwon",
+37.3005,
+127.0358
+],
+[
+"INHA University",
+"",
+37.45,
+126.6535
+],
+[
+"Universidad San Francisco de Quito",
+"Quito",
+-0.1969,
+-78.4357
+],
+[
+"Universidad de Especialidades Espiritu Santo",
+"Samborondón",
+-2.1324,
+-79.8652
+],
+[
+"Nazareth College",
+"Rochester",
+43.1025,
+-77.5204
+],
+[
+"City University of New York - Lehman College",
+"",
+40.8708,
+-73.8867
+],
+[
+"University of Texas Arlington",
+"Arlington",
+32.7305,
+-97.1229
+],
+[
+"Central Michigan University",
+"Mount Pleasant",
+43.5819,
+-84.7756
+],
+[
+"Chitkara University",
+"Chandigarh",
+30.7087,
+76.7721
+],
+[
+"Kindai University",
+"Higashiōsaka-shi",
+34.6512,
+135.587
+],
+[
+"Kwansei Gakuin University",
+"Nishinomiya-shi",
+34.7677,
+135.3486
+],
+[
+"ISCAE Casablanca",
+"Casablanca",
+33.5271,
+-7.6382
+],
+[
+"Universidad del Mayab",
+"Mérida",
+21.1108,
+-89.6119
+],
+[
+"Universidad de Guadalajara",
+"Guadalajara",
+20.6844,
+-103.3467
+],
+[
+"Universidad San Ignacio de Loyola",
+"Lima",
+-12.0729,
+-76.9538
+],
+[
+"Ateneo de Manila University",
+"Quezon City",
+14.6395,
+121.0781
+],
+[
+"University of the Philippines",
+"Quezon City",
+14.6527,
+121.065
+],
+[
+"Xavier University - Ateneo de Cagayan",
+"Cagayan de Oro",
+8.4766,
+124.6461
+],
+[
+"Graduate School of Economics and Management Ural Federal University",
+"Yekaterinburg",
+56.8404,
+60.6161
+],
+[
+"ITMO University",
+"Sankt-Peterburg",
+59.9572,
+30.3082
+],
+[
+"National Taiwan University",
+"",
+25.0173,
+121.5398
+],
+[
+"National Central University",
+"",
+24.968,
+121.1922
+],
+[
+"Tunghai University",
+"",
+24.1799,
+120.6045
+],
+[
+"Ramkhamhaeng University",
+"",
+13.7615,
+100.6183
+],
+[
+"Kasetsart University",
+"Bangkok",
+13.8476,
+100.5696
+]
+],
+"Nancy": [
+[
+"Hochschule Osnabrück",
+"Osnabrück",
+52.2824,
+8.0249
+],
+[
+"Universität Passau",
+"Passau",
+48.567,
+13.4518
+],
+[
+"Fachhochschule Trier",
+"Trier",
+49.7676,
+6.6304
+],
+[
+"Hochschule Harz",
+"Wernigerode",
+51.8272,
+10.7598
+],
+[
+"Leopold-Franzens-Universität",
+"Innsbruck",
+47.2634,
+11.3838
+],
+[
+"Karel de Grote Hogeschool",
+"Antwerpen",
+51.226,
+4.4365
+],
+[
+"Universiteit Antwerpen",
+"Antwerpen",
+51.1844,
+4.4205
+],
+[
+"Haute Ecole  de la Province de Liège",
+"Jemeppe",
+50.6204,
+5.5167
+],
+[
+"Université Catholique de Louvain",
+"Louvain-la-Neuve",
+50.6697,
+4.6156
+],
+[
+"Sveučilište u Zagrebu",
+"Zagreb",
+45.8106,
+15.9698
+],
+[
+"Universidad Pública de navarra",
+"Pamplona",
+42.7973,
+-1.6322
+],
+[
+"Universidad de vigo",
+"Vigo",
+42.1695,
+-8.6835
+],
+[
+"Vaasan yliopisto",
+"Vaasa",
+63.1042,
+21.5954
+],
+[
+"Panepistimio ioanninon",
+"Ιωαννίνων",
+39.6159,
+20.8451
+],
+[
+"Institute of Technology Tallaght",
+"",
+53.2911,
+-6.363
+],
+[
+"Università degli Studi di Firenze",
+"Firenze",
+43.7776,
+11.2598
+],
+[
+"Goce Delcev University",
+"Штип",
+41.7368,
+22.1903
+],
+[
+"NHL Hogeschool",
+"Leeuwarden",
+53.212,
+5.7989
+],
+[
+"zachodniopomorski Uniwersytet  Technologiczny w Szczecinie",
+"Szczecin",
+53.4245,
+14.5355
+],
+[
+"Uniwersytet Warszawski",
+"Warszawa",
+52.2403,
+21.0186
+],
+[
+"Universidade da Beira",
+"Covilhã",
+40.2779,
+-7.509
+],
+[
+"instituto Politécnico de Leiria",
+"Leiria",
+39.7371,
+-8.8107
+],
+[
+"Univerzita Mateja Bela",
+"",
+48.7333,
+19.1456
+],
+[
+"Univerzita komenskeho v  bratislave",
+"",
+48.1412,
+17.116
+],
+[
+"Dalarna University",
+"",
+60.6138,
+15.6536
+],
+[
+"Universitåt Bern",
+"Bern",
+46.9505,
+7.4381
+],
+[
+"Vysoká škola báňská - Technická  univerzita Ostrava",
+"",
+49.8337,
+18.1636
+],
+[
+"Galatasaray Universitesi",
+"",
+41.046,
+29.0199
+],
+[
+"Istanbul bilgi üniversitesi",
+"",
+41.0672,
+28.9455
+],
+[
+"T.C. yeditepe Universitesi",
+"",
+40.9689,
+29.1035
+],
+[
+"Okan üniversitesi",
+"",
+40.9518,
+29.3921
+]
+],
+"Nantes": [
+[
+"Hochschule für Wirtschaft und Recht",
+"Berlin",
+52.4854,
+13.3379
+],
+[
+"Technische Universität (TU) Chemnitz",
+"Chemnitz",
+50.8392,
+12.9275
+],
+[
+"Technische Universität (TU) Dresden",
+"Dresde",
+51.0293,
+13.729
+],
+[
+"Fachhochschule Düsseldorf",
+"Düsseldorf",
+51.1877,
+6.7939
+],
+[
+"Universität Hamburg",
+"Hambourg",
+53.5666,
+9.9846
+],
+[
+"Technische Hochschule Ingolstadt",
+"Ingolstadt",
+48.7669,
+11.4321
+],
+[
+"Universität Konstanz",
+"Constance",
+47.6901,
+9.1875
+],
+[
+"University of Rostock",
+"Rostock",
+54.0755,
+12.1035
+],
+[
+"Hasselt University",
+"Hasselt",
+50.9335,
+5.3423
+],
+[
+"Universidade do Vale do Itaja",
+"",
+-26.9164,
+-48.6646
+],
+[
+"University of Caxias do Sul",
+"",
+-29.1674,
+-51.1498
+],
+[
+"Universidade Federal do Rio Grande do Norte",
+"",
+-5.8407,
+-35.2006
+],
+[
+"Universidade de Pernambuco",
+"",
+-8.0441,
+-34.8861
+],
+[
+"ESFAM",
+"Sofia",
+42.6771,
+23.2515
+],
+[
+"Université Royale Des Sciences Economiques",
+"Phnom Penh",
+11.5356,
+104.9247
+],
+[
+"Université d'Alberta",
+"Edmonton",
+53.5232,
+-113.5263
+],
+[
+"Université de Moncton",
+"Moncton",
+46.105,
+-64.7821
+],
+[
+"Université de Toronto",
+"Toronto",
+43.6629,
+-79.3957
+],
+[
+"Guangdong",
+"Canton",
+49.2508,
+-123.0008
+],
+[
+"Université de Chongqing",
+"",
+29.5649,
+106.4681
+],
+[
+"Beijing University of Technology",
+"",
+39.8716,
+116.4795
+],
+[
+"Shanghai University of International Business and Economics",
+"",
+31.0464,
+121.2172
+],
+[
+"Zhejiang GongShang University",
+"Hangzhou Shi",
+30.3088,
+120.3885
+],
+[
+"Shandong University Weihai Campus",
+"Weihai Shi",
+37.5297,
+122.0608
+],
+[
+"Université Externado de Colombie",
+"Bogotá",
+4.5954,
+-74.0686
+],
+[
+"Universidad de Santander UDES",
+"Bogotá",
+4.6664,
+-74.0564
+],
+[
+"Universidad del Magadalena",
+"Santa Marta",
+11.2258,
+-74.1869
+],
+[
+"Ajou University",
+"Suwon",
+37.2828,
+127.0464
+],
+[
+"Université Française d'Egypte",
+"",
+30.1504,
+31.6069
+],
+[
+"Universidad de Huelva",
+"Huelva",
+37.2703,
+-6.9234
+],
+[
+"Universidad Rey Juan Carlos",
+"Fuenlabrada",
+40.2822,
+-3.8195
+],
+[
+"Universidad de Sevilla",
+"Sevilla",
+37.3808,
+-5.9912
+],
+[
+"Universidad pablo de Olavide",
+"Sevilla",
+37.3552,
+-5.9374
+],
+[
+"Universitat de Valencia",
+"València",
+39.4793,
+-0.3594
+],
+[
+"Georgia state university",
+"Atlanta",
+33.7531,
+-84.3853
+],
+[
+"Pitzer college",
+"Claremont",
+34.1036,
+-117.7039
+],
+[
+"University of Washington",
+"Seattle",
+47.6553,
+-122.3035
+],
+[
+"University of Oulu",
+"Oulu",
+65.0593,
+25.4663
+],
+[
+"Panepistimio Pireos",
+"Pireas",
+37.9415,
+23.6528
+],
+[
+"Universita di Bologna",
+"Bologna",
+44.4962,
+11.3542
+],
+[
+"Universidad de Guadalajara",
+"Puerto Vallarta",
+20.6608,
+-105.237
+],
+[
+"Benemérita Universidad Autonoma de Puebla",
+"Heroica Puebla de Zaragoza",
+19.0421,
+-98.1951
+],
+[
+"Universidad Autonoma de Queretaro",
+"Santiago de Querétaro",
+20.5926,
+-100.4131
+],
+[
+"Universidad Autonoma de San Luis Potosi",
+"San Luis Potosí",
+22.1439,
+-101.0141
+],
+[
+"Universidad Veracruzana",
+"Xalapa-Enríquez",
+19.518,
+-96.9172
+],
+[
+"Norges Handelshøyskole",
+"",
+60.4229,
+5.3024
+],
+[
+"Universitetet i Tromso",
+"",
+69.6798,
+18.971
+],
+[
+"Universidade de Evora",
+"Évora",
+38.5673,
+-7.9101
+],
+[
+"Mendel university",
+"",
+49.2099,
+16.6162
+],
+[
+"Transilvania University of Brasov",
+"Brașov",
+45.6452,
+25.5891
+],
+[
+"Academia de Studii Economice din Bucuresti",
+"București",
+44.4476,
+26.0968
+],
+[
+"Aberystwyth University",
+"Penglais",
+52.4178,
+-4.0659
+],
+[
+"University of Abertay Dundee",
+"",
+56.4633,
+-2.9739
+],
+[
+"Keele University",
+"Keele",
+53.0034,
+-2.2721
+],
+[
+"Southampton Solent University",
+"",
+50.9082,
+-1.4004
+],
+[
+"Galatasaray Üniversitesi",
+"",
+41.046,
+29.0199
+],
+[
+"Foreign Trade University",
+"",
+21.023,
+105.8054
+],
+[
+"Ecole Internationale de l'Université Nationale",
+"",
+21.0377,
+105.7814
+],
+[
+"Universidad pablo de Olavide",
+"Sevilla",
+37.3552,
+-5.9374
+]
+],
+"Nice": [
+[
+"Western Sydney University",
+"Sydney",
+-33.8757,
+151.2092
+],
+[
+"University of Canberra",
+"Canberra",
+-35.2809,
+149.13
+],
+[
+"Chitkara University",
+"Chandigarh",
+30.7333,
+76.7794
+],
+[
+"Udayana University",
+"Denpasar",
+-8.6705,
+115.2126
+],
+[
+"Western Sydney University",
+"",
+-33.2263,
+150.8609
+],
+[
+"University of Roehampton",
+"",
+51.458,
+-0.2433
+],
+[
+"Philipps-Universität Marburg",
+"Marburg",
+50.8107,
+8.7742
+],
+[
+"Università Cattolica del Sacro Cuore",
+"Milan",
+45.4642,
+9.19
+],
+[
+"Universidad Católica del Uruguay",
+"Montevideo",
+-34.9011,
+-56.1645
+],
+[
+"Western Sydney University",
+"Parramatta",
+-33.815,
+151.0011
+],
+[
+"Plymouth University",
+"Plymouth",
+50.3755,
+-4.1427
+],
+[
+"Central Queensland University",
+"Rockhampton",
+-23.3791,
+150.51
+],
+[
+"University of the South Pacific",
+"Suva",
+-18.1248,
+178.4501
+],
+[
+"University of Technology Sydney",
+"Sydney",
+-33.8688,
+151.2093
+],
+[
+"University of Tartu",
+"Tartu",
+58.378,
+26.729
+],
+[
+"Alfred University",
+"Alfred",
+42.2542,
+-77.7906
+],
+[
+"Benedictine College",
+"Atchison",
+39.5631,
+-95.1216
+],
+[
+"Western Sydney University",
+"Bankstown",
+-33.9182,
+151.035
+],
+[
+"Western Washington University",
+"Bellingham",
+48.7519,
+-122.4787
+],
+[
+"Appalachian State University",
+"Boone",
+36.2168,
+-81.6746
+],
+[
+"La Trobe University",
+"Melbourne",
+-37.8136,
+144.9631
+],
+[
+"Universidad Icesi",
+"Cali",
+3.4516,
+-76.532
+],
+[
+"Emporia State University",
+"Emporia",
+38.4039,
+-96.1817
+],
+[
+"Upper Iowa University",
+"",
+42.9258,
+-91.9099
+],
+[
+"Université de Fribourg",
+"Fribourg",
+46.8065,
+7.162
+],
+[
+"Fort Hays State University",
+"Hays",
+38.8792,
+-99.3268
+],
+[
+"University of Helsinki",
+"Helsinki",
+60.1699,
+24.9384
+],
+[
+"Lenoir-Rhyne University",
+"Hickory",
+35.7345,
+-81.3445
+],
+[
+"Vietnam National University Ho Chi Minh City",
+"Hô Chi Minh-Ville",
+10.8231,
+106.6297
+],
+[
+"University of Eastern Finland",
+"Joensuu",
+62.601,
+29.7636
+],
+[
+"Arkansas State University",
+"Jonesboro",
+35.8423,
+-90.7043
+],
+[
+"University of Jyväskylä",
+"Jyväskylä",
+62.2426,
+25.7473
+],
+[
+"Truman State University",
+"Kirksville",
+40.1948,
+-92.5832
+],
+[
+"University of Wyoming",
+"Laramie",
+41.3114,
+-105.5911
+],
+[
+"Texas A&M International University",
+"Laredo",
+27.5306,
+-99.4803
+],
+[
+"New Mexico State University",
+"Las Cruces",
+32.3199,
+-106.7637
+],
+[
+"University of Nebraska",
+"Lincoln",
+40.8136,
+-96.7026
+],
+[
+"Johannes Kepler Universität Linz",
+"Linz",
+48.3069,
+14.2858
+],
+[
+"Johannes Kepler Universität Linz",
+"Linz",
+48.3069,
+14.2858
+],
+[
+"Edgewood College",
+"Madison",
+43.0731,
+-89.4012
+],
+[
+"University of Puerto Rico",
+"",
+18.2013,
+-67.1452
+],
+[
+"Universidad La Salle",
+"Mexico",
+19.4326,
+-99.1332
+],
+[
+"University of Montana",
+"Missoula",
+46.8721,
+-113.994
+],
+[
+"University of Idaho",
+"Moscow",
+46.7324,
+-117.0002
+],
+[
+"Middle Tennessee State University",
+"Murfreesboro",
+35.8456,
+-86.3903
+],
+[
+"Chukyo University",
+"Nagoya",
+35.1814,
+136.9064
+],
+[
+"Jiangxi University of Finance and Economics (JUFE)",
+"Nanchang",
+28.6829,
+115.8582
+],
+[
+"Tennessee State University",
+"Nashville",
+36.1627,
+-86.7816
+],
+[
+"University of Nebraska at Omaha",
+"Omaha",
+41.2565,
+-95.9345
+],
+[
+"University of North Carolina at Pembroke",
+"Pembroke",
+34.6802,
+-79.195
+],
+[
+"Western Sydney University",
+"Ville de Penrith",
+-33.75,
+150.7
+],
+[
+"Fundação Armando Alvares Penteado",
+"São Paulo",
+-23.5505,
+-46.6333
+],
+[
+"Yonsei University",
+"Séoul",
+37.5665,
+126.978
+],
+[
+"University of Illinois Springfield",
+"Springfield",
+39.7817,
+-89.6501
+],
+[
+"Northeastern State University",
+"Tahlequah",
+35.9215,
+-94.9675
+],
+[
+"Providence University",
+"",
+24.1649,
+120.6447
+],
+[
+"Instituto Tecnológico y de Estudios Superiores de Occidente (ITESO)",
+"Guadalajara",
+20.6597,
+-103.3496
+],
+[
+"University of Turku",
+"Turku",
+60.4518,
+22.2666
+],
+[
+"University of Mississippi",
+"Oxford",
+34.3659,
+-89.5254
+],
+[
+"University, Mississippi, United States",
+"Oxford",
+34.3647,
+-89.5384
+],
+[
+"Mälardalen University",
+"Västerås",
+59.6099,
+16.5448
+],
+[
+"Vilnius University",
+"Vilnius",
+54.6872,
+25.2797
+],
+[
+"Wichita State University",
+"Wichita",
+37.6872,
+-97.3301
+],
+[
+"Shenandoah University",
+"Winchester",
+39.1857,
+-78.1633
+],
+[
+"NSYSU (National Sun Yat-Sen University)",
+"Kaohsiung",
+22.6273,
+120.3014
+],
+[
+"UFRJ",
+"Rio de Janeiro",
+-22.9068,
+-43.1729
+],
+[
+"Meiji Gakuin University",
+"Yokohama",
+35.4437,
+139.638
+],
+[
+"University of Alcalá",
+"Alcalá de Henares",
+40.482,
+-3.3635
+],
+[
+"University of Aveiro",
+"Aveiro",
+40.6405,
+-8.6538
+],
+[
+"Hochschule Bochum-University of Applied Sciences",
+"Bochum",
+51.4782,
+7.2084
+],
+[
+"Università di Bologna",
+"Bologne",
+44.4949,
+11.3426
+],
+[
+"Comenius University in Bratislava",
+"Bratislava",
+48.1486,
+17.1077
+],
+[
+"Università degli studi di Brescia",
+"Brescia",
+45.5416,
+10.2118
+],
+[
+"Mendel University",
+"Brno",
+49.1951,
+16.6068
+],
+[
+"Budapest Business School",
+"Budapest",
+47.4979,
+19.0402
+],
+[
+"Universitá Degli Studi Magna Graecia Catanzaro",
+"Catanzaro",
+38.9098,
+16.5877
+],
+[
+"Universidade de Coimbra",
+"Coïmbre",
+40.2033,
+-8.4103
+],
+[
+"Universitatea Din Craiova",
+"Craiova",
+44.3302,
+23.7949
+],
+[
+"University of Debrecen",
+"Debrecen",
+47.5316,
+21.6273
+],
+[
+"Gdansk University of Technology",
+"Gdańsk",
+54.352,
+18.6466
+],
+[
+"Karl Franzens Universität",
+"Graz",
+47.0707,
+15.4395
+],
+[
+"Leibniz Universitat (Gottfried Wilhelm)",
+"Hanovre",
+52.3759,
+9.732
+],
+[
+"Universität Kassel",
+"Cassel",
+51.3127,
+9.4797
+],
+[
+"Technical University",
+"",
+48.7218,
+21.2503
+],
+[
+"Krakow, Pologne",
+"Kraków",
+50.061,
+19.9341
+],
+[
+"University of Eastern Finland",
+"Kuopio",
+62.8939,
+27.6399
+],
+[
+"The Hague University of Applied Sciences",
+"La Haye",
+52.0705,
+4.3007
+],
+[
+"Universidad de Leon",
+"León",
+42.5987,
+-5.5671
+],
+[
+"Liberec, République Tchèque",
+"Liberec",
+50.773,
+15.0745
+],
+[
+"Liverpool John Moores University",
+"Liverpool",
+53.4084,
+-2.9916
+],
+[
+"University of Lodz (Faculty of Economics and Sociology)",
+"Łódź",
+51.7592,
+19.456
+],
+[
+"Lodz University of Technology",
+"Łódź",
+51.7592,
+19.456
+],
+[
+"Universitario Maria Cristina Universidad Complutense de Madrid-Real Centro",
+"Madrid",
+40.4168,
+-3.7038
+],
+[
+"Otto-Van-Guericke-Universitat",
+"Magdebourg",
+52.1205,
+11.6276
+],
+[
+"Fachhochschule Mainz",
+"Mayence",
+49.9929,
+8.2473
+],
+[
+"Università Cattolica del Sacro Cuore",
+"Milan",
+45.4642,
+9.19
+],
+[
+"Ludwig Maximilians Universität",
+"Munich",
+48.1351,
+11.582
+],
+[
+"University of Naples Federico II",
+"Naples",
+40.8518,
+14.2681
+],
+[
+"Technische-Hochschule Nurnberg",
+"Nuremberg",
+49.4521,
+11.0767
+],
+[
+"Carl von Ossietzky Universität School of Business Aministration Economics and Law",
+"Oldenbourg",
+53.1435,
+8.2146
+],
+[
+"University of Sevilla in Osuna",
+"Osuna",
+37.2374,
+-5.1033
+],
+[
+"Università di Padova",
+"Padoue",
+45.4064,
+11.8768
+],
+[
+"Università di Pavia",
+"Pavie",
+45.1847,
+9.1582
+],
+[
+"Univerista di Pisa",
+"Pise",
+43.7228,
+10.4017
+],
+[
+"University of Economics",
+"Prague",
+50.0755,
+14.4378
+],
+[
+"University of Latvia",
+"Riga",
+56.9496,
+24.1052
+],
+[
+"University of Rijeka",
+"Rijeka",
+45.3278,
+14.4668
+],
+[
+"La Sapienza",
+"Rome",
+41.9028,
+12.4964
+],
+[
+"Roskilde University",
+"Roskilde",
+55.6419,
+12.0878
+],
+[
+"Università di Salerno",
+"Salerne",
+40.6824,
+14.7681
+],
+[
+"Università di Siena",
+"Sienne",
+43.3188,
+11.3308
+],
+[
+"Hogskolan I Skovde",
+"Skövde",
+58.3903,
+13.8461
+],
+[
+"University of National and World Economy",
+"Sofia",
+42.6977,
+23.3219
+],
+[
+"Universität Hohenheim",
+"Stuttgart",
+48.7758,
+9.1829
+],
+[
+"Aristotle University of Thessaloniki",
+"Thessalonique",
+40.6401,
+22.9444
+],
+[
+"Fontys University of Applied Sciences (Fontys School of Economics)",
+"Tilbourg",
+51.5606,
+5.0919
+],
+[
+"West University of Timisoara",
+"Timișoara",
+45.7489,
+21.2087
+],
+[
+"Fachhochschule Trier",
+"Trèves",
+49.75,
+6.6371
+],
+[
+"UiT The Arctic University of Norway",
+"Tromsø",
+69.6492,
+18.9553
+],
+[
+"Norvegian University of Science and Technology NTNU",
+"Trondheim",
+63.4305,
+10.3951
+],
+[
+"Universidad de Valladolid",
+"Valladolid",
+41.6523,
+-4.7245
+],
+[
+"Linnaeus University",
+"Växjö",
+56.879,
+14.8059
+],
+[
+"Duale Hochschule Baden Württemberg",
+"Villingen-Schwenningen",
+48.0594,
+8.4641
+],
+[
+"Università degli studi di Tuscia",
+"Viterbe",
+42.4207,
+12.1077
+],
+[
+"Technische Universität Wien",
+"Vienne",
+48.2082,
+16.3738
+],
+[
+"Uniwersytet Wroclawski",
+"Wrocław",
+51.1079,
+17.0385
+],
+[
+"Tomas Bata University in Zlin",
+"Zlín",
+49.2244,
+17.6628
+],
+[
+"UQAM",
+"Montréal",
+45.5017,
+-73.5673
+],
+[
+"Université du Québec - UQO",
+"Gatineau",
+45.4765,
+-75.7013
+],
+[
+"Universidad de los Andes",
+"Santiago",
+-33.4043,
+-70.5064
+]
+],
+"Nouvelle-Calédonie": [],
+"Orléans": [
+[
+"Technische Universität Darmstad",
+"Darmstadt",
+49.8611,
+8.6709
+],
+[
+"Technische Hochschule Nürnberg Georg Simon Ohm",
+"Nürnberg",
+49.4528,
+11.0932
+],
+[
+"Hochschule Trier",
+"Trier",
+49.7676,
+6.6304
+],
+[
+"Universität Leipzig",
+"Leipzig",
+51.3386,
+12.3785
+],
+[
+"University of Namur",
+"Namur",
+50.4662,
+4.8602
+],
+[
+"Universiteit Gent",
+"Gent",
+51.0365,
+3.7238
+],
+[
+"UC Leuven-Limburg",
+"Hasselt",
+50.9212,
+5.3469
+],
+[
+"New Bulgarian University",
+"Sofia",
+42.6779,
+23.2527
+],
+[
+"University of National and World Economy Sofia",
+"Sofia",
+42.6513,
+23.3488
+],
+[
+"Varna University of Economics",
+"Varna",
+43.2091,
+27.9236
+],
+[
+"Universidad Complutense de Madrid (CUNEF)",
+"Madrid",
+40.4478,
+-3.7286
+],
+[
+"Universidad de Jaen",
+"Jaén",
+37.7884,
+-3.7771
+],
+[
+"Universidad de Leon",
+"León",
+42.6136,
+-5.5585
+],
+[
+"Universidad de Sevilla",
+"Sevilla",
+37.3808,
+-5.9912
+],
+[
+"Universidad de Zaragoza",
+"Zaragoza",
+41.6466,
+-0.8878
+],
+[
+"Universidad Politecnica de Cartagena",
+"Cartagena",
+37.6043,
+-0.9796
+],
+[
+"Universitat Rovira i Virgili",
+"Tarragona",
+41.1197,
+1.2605
+],
+[
+"Tampere University of Technology",
+"Tampere",
+61.4498,
+23.8586
+],
+[
+"Turku School of Economics",
+"Turku",
+60.4546,
+22.2886
+],
+[
+"Athens University of Economics and Business",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"Universita Ca' Foscari di Venezia",
+"Venezia",
+45.4345,
+12.3262
+],
+[
+"Universita degli Studi di Ferrara",
+"Ferrara",
+44.8325,
+11.6212
+],
+[
+"Universita degli Studi di Genova",
+"Genova",
+44.414,
+8.9225
+],
+[
+"Universita degli Studi di Milano-Bicocca",
+"Milano",
+45.5184,
+9.2135
+],
+[
+"University of Latvia",
+"Rīga",
+56.9508,
+24.1163
+],
+[
+"University of Agder à Kristiansand",
+"",
+58.1638,
+8.003
+],
+[
+"Katolicki Uniwersytet Lubelski Jana Pawla",
+"Lublin",
+51.2477,
+22.5448
+],
+[
+"Politechnika Gdanska",
+"Gdańsk",
+54.3717,
+18.6163
+],
+[
+"Universidade de Coimbra",
+"Coimbra",
+40.2089,
+-8.4242
+],
+[
+"Silesian University à Karvina",
+"Opava",
+49.9388,
+17.8981
+],
+[
+"Academia de Studii Economice din Bucuresti",
+"București",
+44.4476,
+26.0968
+],
+[
+"Universitatea Alexandru Ioan Cuza",
+"Iași",
+47.174,
+27.5721
+],
+[
+"Universitatea din Oradea",
+"Oradea",
+47.0446,
+21.9206
+],
+[
+"Comenius University Bratislava",
+"",
+48.1412,
+17.116
+],
+[
+"University of Economics in Bratislava",
+"",
+48.1258,
+17.1332
+],
+[
+"University of Ljubljana",
+"",
+46.0492,
+14.5042
+],
+[
+"Lulea University of Technology",
+"",
+65.618,
+22.1402
+],
+[
+"University of Gävle",
+"",
+60.6685,
+17.1188
+],
+[
+"Université Galatasaray",
+"",
+41.046,
+29.0199
+],
+[
+"Yildiz Teknik Universitesi",
+"",
+41.0521,
+29.0107
+]
+],
+"Paris-Est": [
+[
+"Otto-Friedrich-Universitat Bamberg",
+"Bamberg",
+49.8938,
+10.8861
+],
+[
+"Beuth Hochschule für Technik",
+"Berlin",
+52.5452,
+13.3516
+],
+[
+"EBC Hoschule",
+"Hamburg",
+53.5574,
+9.9916
+],
+[
+"Universität Jena Friedrich Schiller Universität Jena",
+"Jena",
+50.9296,
+11.5898
+],
+[
+"Fachhochschule Koblenz",
+"Koblenz",
+50.336,
+7.5696
+],
+[
+"EBC Hoschule",
+"Hamburg",
+53.5574,
+9.9916
+],
+[
+"Hoschule Fulda",
+"Fulda",
+50.5654,
+9.6883
+],
+[
+"Friedrich Alexander Universität  Erlangen-Nürberg",
+"Erlangen",
+49.5979,
+11.0046
+],
+[
+"Universität Osnabrück",
+"Osnabrück",
+52.2711,
+8.0448
+],
+[
+"Fachhochschule Worms",
+"Worms",
+49.6349,
+8.3451
+],
+[
+"University of Applied Sciences Uppe Austria",
+"Hagenberg im Mühlkreis",
+48.3683,
+14.515
+],
+[
+"Artevelde University",
+"Gent",
+51.0555,
+3.7234
+],
+[
+"facultés universitaires Saint-Louis",
+"Bruxelles",
+50.8536,
+4.3613
+],
+[
+"Universiteit Gent",
+"Gent",
+51.0466,
+3.7279
+],
+[
+"VIVES University College",
+"Kortrijk",
+50.8058,
+3.284
+],
+[
+"University of Applied Sciences Baltazar Zapresic",
+"Zaprešić",
+45.8654,
+15.8008
+],
+[
+"University of Split",
+"Split",
+43.5122,
+16.4419
+],
+[
+"Zealand Institute of Business and Technology",
+"Roskilde",
+55.6308,
+12.0782
+],
+[
+"ESERP Business School",
+"Madrid",
+40.4588,
+-3.6751
+],
+[
+"Universidad de Almeria",
+"La Cañada",
+36.8293,
+-2.4045
+],
+[
+"Universidad Europea del Atlantico",
+"Santander",
+43.4513,
+-3.8756
+],
+[
+"Universidad de Alicante",
+"San Vicente del Raspeig",
+38.3845,
+-0.5139
+],
+[
+"Universidad Carlos III",
+"Getafe",
+40.3171,
+-3.7275
+],
+[
+"Universidad de Valencia",
+"València",
+39.4793,
+-0.3594
+],
+[
+"Universidad de Zaragoza",
+"Zaragoza",
+41.6421,
+-0.9015
+],
+[
+"University Of Oulu",
+"Oulu",
+65.0593,
+25.4663
+],
+[
+"University of Vaasa",
+"Vaasa",
+63.1042,
+21.5954
+],
+[
+"JAMK University of Applied Science",
+"Jyväskylä",
+62.2513,
+25.7433
+],
+[
+"Athens University of Economics and Business / Ikonomiko Panepistimio Athinon",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"Alexander Technological Educational Institute",
+"Sindos",
+40.657,
+22.8038
+],
+[
+"Budapest Business School, College of International Management and Business Studies",
+"Budapest",
+47.5087,
+19.2022
+],
+[
+"Università degli Studi di Bologna",
+"Bologna",
+44.498,
+11.3559
+],
+[
+"",
+"Cassino",
+41.4719,
+13.8283
+],
+[
+"Università degli Studi di Lecce",
+"Lecce",
+40.3558,
+18.1673
+],
+[
+"Universita degli studi di Milano-Bicocca",
+"Milano",
+45.5184,
+9.2135
+],
+[
+"Universita degli studi di torino",
+"Torino",
+45.0694,
+7.6889
+],
+[
+"Universita degli studi di Udine",
+"Udine",
+46.0811,
+13.2119
+],
+[
+"Kaunas University of technologie",
+"Kaunas",
+54.899,
+23.9128
+],
+[
+"Vilnius University",
+"Vilnius",
+54.6826,
+25.2876
+],
+[
+"Vilnius Gediminias University",
+"Vilnius",
+54.7223,
+25.3357
+],
+[
+"HZ University of Applied Sciences",
+"Vlissingen",
+51.4498,
+3.5896
+],
+[
+"Radboud University",
+"Nijmegen",
+51.8193,
+5.8569
+],
+[
+"Avans University",
+"'s-Hertogenbosch",
+51.6887,
+5.287
+],
+[
+"University  of Gdansk",
+"Gdańsk",
+54.3961,
+18.5743
+],
+[
+"Nicolaus Copernicus University",
+"Toruń",
+53.0195,
+18.5712
+],
+[
+"Universidade do Minho",
+"Braga",
+41.5607,
+-8.3962
+],
+[
+"Metropolitan University",
+"",
+51.5516,
+-0.1107
+],
+[
+"Universitatea Alexandru Iona Cuza",
+"Iași",
+47.174,
+27.5721
+],
+[
+"York Saint John University",
+"",
+53.9649,
+-1.0801
+],
+[
+"Högskolan i Gävle",
+"",
+60.6686,
+17.1188
+],
+[
+"Högskolan Dalarna",
+"Borlänge",
+60.4874,
+15.4093
+],
+[
+"Högskolan Kritianstad",
+"",
+56.0485,
+14.1463
+],
+[
+"University of Applied Sciences and Arts Northwestern Switzerland",
+"Windisch",
+47.4819,
+8.2115
+],
+[
+"Universita della svizzera italiana",
+"Lugano",
+46.0107,
+8.9581
+],
+[
+"Bern University of Applied Sciences",
+"Bern",
+46.942,
+7.4403
+]
+],
+"Paris-Sorbonne": [
+[
+"MDI Alger Business School",
+"Alger",
+36.7538,
+3.0588
+],
+[
+"University of International Business and Economics - IFCM",
+"Pékin",
+39.9042,
+116.4074
+],
+[
+"AIM (Analysis Institute of Management)",
+"Ebene",
+-20.2419,
+57.4896
+],
+[
+"Saint-Joseph University",
+"Beyrouth",
+33.8938,
+35.5018
+],
+[
+"HEM Business School",
+"Casablanca",
+33.5731,
+-7.5898
+],
+[
+"CESAG Business School",
+"Dakar",
+14.7167,
+-17.4677
+],
+[
+"Dauphine Tunis",
+"Tunis",
+36.8065,
+10.1815
+],
+[
+"National Economics University - CFVG",
+"Hanoï",
+21.0278,
+105.8342
+],
+[
+"University of Economics (UEH) - CFVG",
+"Hô Chi Minh-Ville",
+10.8231,
+106.6297
+]
+],
+"Pau-Bayonne": [
+[
+"ESEADE",
+"Buenos Aires",
+-34.6037,
+-58.3816
+],
+[
+"Universidad ce Cuyo",
+"Mendoza",
+-32.8895,
+-68.8458
+],
+[
+"Universidad Nacional del Sur",
+"Bahía Blanca",
+-38.7183,
+-62.2663
+],
+[
+"Pontificia Universidad Catolica do Parana",
+"Curitiba",
+-25.4809,
+-49.3044
+],
+[
+"Universidade Federal de Rio de Janeiro",
+"Rio de Janeiro",
+-22.9068,
+-43.1729
+],
+[
+"Universidade de Sao Paulo",
+"São Paulo",
+-23.5505,
+-46.6333
+],
+[
+"Universidad Autonoma de Bucaramanga",
+"Bucaramanga",
+7.1193,
+-73.1227
+],
+[
+"Pontificia Universidad Javeriana",
+"Cali",
+3.4516,
+-76.532
+],
+[
+"Universidad del Desarollo",
+"Santiago",
+-33.4489,
+-70.6693
+],
+[
+"Universidad de Chile",
+"Santiago",
+-33.4489,
+-70.6693
+],
+[
+"Universidad de Valparaiso",
+"Valparaíso",
+-33.0472,
+-71.6127
+],
+[
+"Universidad Nacional Autonoma de Mexico",
+"Mexico",
+19.4326,
+-99.1332
+],
+[
+"Universidad Nacional Mayor de San Marcos",
+"Lima",
+-12.0464,
+-77.0428
+],
+[
+"Universidad Santa Maria de Arequipa",
+"Arequipa",
+-16.409,
+-71.5375
+],
+[
+"Universidad Catolica del Uruguay",
+"Montevideo",
+-34.9011,
+-56.1645
+],
+[
+"University of Wollongong",
+"Wollongong",
+-34.4278,
+150.8931
+],
+[
+"ENAP",
+"Montréal",
+45.5017,
+-73.5673
+],
+[
+"SWUFE university",
+"Chengdu",
+30.5728,
+104.0668
+],
+[
+"SHANGHAI JIAO TONG",
+"Shanghai",
+31.2304,
+121.4737
+],
+[
+"TIANJIN FOREIGN STUDIES UNIV",
+"Tianjin",
+39.3434,
+117.3616
+],
+[
+"University of Baltimore",
+"Baltimore",
+39.2904,
+-76.6122
+],
+[
+"UNI KL",
+"Kuala Lumpur",
+3.139,
+101.6869
+],
+[
+"State University of Economics",
+"Saint-Pétersbourg",
+59.9343,
+30.3351
+],
+[
+"MAE FAH LUANG",
+"Mueang Chiang Rai",
+19.9105,
+99.8406
+],
+[
+"Frei Universitat Berlin",
+"Berlin",
+52.52,
+13.405
+],
+[
+"University of Applied Sciences",
+"Francfort",
+50.1109,
+8.6821
+],
+[
+"Universitat Graz",
+"Graz",
+47.0778,
+15.4499
+],
+[
+"University of Dubrovnik",
+"Dubrovnik",
+42.6441,
+18.1003
+],
+[
+"Southern denmark University",
+"Odense",
+55.369,
+10.4282
+],
+[
+"Escuela U. de Relaciones Laborales",
+"Alicante",
+38.346,
+-0.4907
+],
+[
+"DEUSTO",
+"Bilbao",
+43.263,
+-2.935
+],
+[
+"Universidad del Pais Vasco",
+"Bilbao",
+43.263,
+-2.935
+],
+[
+"Universidad de Las Palmas de Gran Canaria",
+"Las Palmas de Gran Canaria",
+28.099,
+-15.4199
+],
+[
+"Universitat de Lleida",
+"Lérida",
+41.6176,
+0.62
+],
+[
+"Universidad Rey Juan Carlos",
+"Madrid",
+40.4168,
+-3.7038
+],
+[
+"Universidad de Salamanca",
+"Salamanque",
+40.9613,
+-5.6669
+],
+[
+"Universidad de Cantabria",
+"Santander",
+43.4623,
+-3.81
+],
+[
+"Universidad de Valladolid",
+"Valladolid",
+41.6523,
+-4.7245
+],
+[
+"Universidad de Vigo",
+"Vigo",
+42.2406,
+-8.7207
+],
+[
+"Universidad de Zaragoza",
+"Saragosse",
+41.6488,
+-0.8891
+],
+[
+"Centria University of Applied Sciences",
+"Kokkola",
+63.8415,
+23.125
+],
+[
+"Saimaa University of Applied Sciences",
+"Lappeenranta",
+61.055,
+28.1897
+],
+[
+"Waterford Institute of Technology",
+"Waterford",
+52.2593,
+-7.1101
+],
+[
+"Norwegian University of Science and Technology",
+"Trondheim",
+63.4305,
+10.3951
+],
+[
+"University of Applied Sciences",
+"Flessingue",
+51.4537,
+3.5709
+],
+[
+"Universidade de Aveiro",
+"Aveiro",
+40.6405,
+-8.6538
+],
+[
+"Usti Nad Labem",
+"Ústí nad Labem",
+50.6611,
+14.0531
+],
+[
+"Comenius University",
+"",
+48.1413,
+17.116
+],
+[
+"Linkoping University",
+"",
+58.3978,
+15.576
+],
+[
+"University of Maltepe",
+"",
+40.9582,
+29.189
+],
+[
+"University of Yalova",
+"Yalova",
+40.6549,
+29.2842
+]
+],
+"Perpignan": [
+[
+"Universität Bayreuth",
+"Bayreuth",
+49.9288,
+11.5858
+],
+[
+"Universitat Flensburg",
+"Flensburg",
+54.7767,
+9.4583
+],
+[
+"Hochschule Ravensburg-Weingarten",
+"Weingarten",
+47.8115,
+9.649
+],
+[
+"Universitat Abat UAO CEU Barcelone",
+"Barcelona",
+41.4099,
+2.1264
+],
+[
+"Universitat de Girone",
+"Girona",
+41.9633,
+2.8304
+],
+[
+"universitat de les iles baleares",
+"Palma",
+39.6412,
+2.6456
+],
+[
+"Universidade da Coruña",
+"La Coruna",
+43.4832,
+-8.2241
+],
+[
+"Universidad De La Rioja",
+"Logroño",
+42.4632,
+-2.4281
+],
+[
+"Universidad Rey Juan Carlos",
+"Madrid",
+40.4061,
+-3.6106
+],
+[
+"Universidad De Málaga",
+"Málaga",
+36.72,
+-4.4161
+],
+[
+"Piraeu University of applied",
+"Egaleo",
+37.9788,
+23.6736
+],
+[
+"International Hellenic University",
+"Nea Moudania",
+40.5373,
+23.0085
+],
+[
+"Eszterhazy Karoly Foiskola",
+"Eger",
+47.898,
+20.3713
+],
+[
+"Waterford Institute of Technology",
+"Waterford",
+52.2451,
+-7.1377
+],
+[
+"Dublin Institute of Technology",
+"",
+53.3371,
+-6.2682
+],
+[
+"Universita Di Bologna",
+"Bologna",
+44.4965,
+11.3513
+],
+[
+"Universita Diegli Studi Di Brescia",
+"Brescia",
+45.5435,
+10.2222
+],
+[
+"Università Degli Studi Di Genova",
+"Genova",
+44.414,
+8.9225
+],
+[
+"Universita Di Milano Ii Bicocca",
+"Milano",
+45.5184,
+9.2135
+],
+[
+"Università degli Studi Firenze",
+"Firenze",
+43.7776,
+11.2598
+],
+[
+"Universita Degli Studi Di Perugia",
+"Perugia",
+43.1163,
+12.3871
+],
+[
+"Universidade Do Minho",
+"Braga",
+41.5607,
+-8.3962
+],
+[
+"Univerzita Palackého v Olomouci",
+"Olomouc",
+49.5946,
+17.2144
+],
+[
+"Universite Aberystwyth",
+"Penglais",
+52.4168,
+-4.0637
+],
+[
+"Akdeniz University",
+"",
+36.8945,
+30.6554
+]
+],
+"Poitiers": [
+[
+"Otto-Friedrich Universität Bamberg",
+"Bamberg",
+49.8938,
+10.8861
+],
+[
+"Fachhochschule Bochum",
+"Bochum",
+51.4477,
+7.2709
+],
+[
+"Hochschule Bonn-Rhein Sieg",
+"Sankt Augustin",
+50.7801,
+7.1825
+],
+[
+"Karl-Franzens-Universität Graz",
+"Graz",
+47.0778,
+15.4499
+],
+[
+"Universiteit Antwerpen",
+"Antwerpen",
+51.2228,
+4.4102
+],
+[
+"Universiteit Gent",
+"Gent",
+51.0466,
+3.7279
+],
+[
+"Katholieke Universiteit Leuven",
+"Leuven",
+50.878,
+4.7003
+],
+[
+"Université Catholique de Louvain (UCL)",
+"Louvain-la-Neuve",
+50.6697,
+4.6156
+],
+[
+"Université de Moncton - Faculté d'Administration",
+"Moncton",
+46.105,
+-64.7821
+],
+[
+"Université de Moncton - Campus de Shippagan",
+"Shippagan",
+47.7454,
+-64.7107
+],
+[
+"Bishop’s University",
+"Sherbrooke",
+45.3658,
+-71.8492
+],
+[
+"Université Laval",
+"Québec",
+46.7817,
+-71.2747
+],
+[
+"Université de Sherbrooke",
+"Sherbrooke",
+45.3783,
+-71.9257
+],
+[
+"Université du Québec à Montréal (UQAM)",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université du Québec à Trois-Rivières (UQTR)",
+"Trois-Rivières",
+46.3472,
+-72.5769
+],
+[
+"Université du Québec à Rimouski (UQAR)",
+"Rimouski",
+48.4526,
+-68.5121
+],
+[
+"Université du Québec en Outaouais (UQO)",
+"Gatineau",
+45.4225,
+-75.7384
+],
+[
+"Université du Québec en Abitibi-Témiscamingue (UQAT)",
+"Rouyn-Noranda",
+48.2306,
+-79.0083
+],
+[
+"Nanchang University",
+"Nanchang",
+28.6835,
+115.9373
+],
+[
+"Universitat de Barcelona",
+"Barcelona",
+41.3866,
+2.164
+],
+[
+"Universidad del Pais Vasco",
+"Bilbao",
+43.263,
+-2.935
+],
+[
+"Aïns Shams University",
+"Le Caire",
+30.0444,
+31.2357
+],
+[
+"Université d'Alexandrie",
+"",
+31.2105,
+29.9132
+],
+[
+"Universidad de Granada",
+"Granada",
+37.1837,
+-3.6006
+],
+[
+"Universidad de La Rioja",
+"Logroño",
+42.4632,
+-2.4281
+],
+[
+"Universidad de Salamanca",
+"Salamanque",
+40.9613,
+-5.6669
+],
+[
+"Tallin University of Technology",
+"Tallinn",
+59.437,
+24.7536
+],
+[
+"Eastern Oregon University (EOU), La Grande",
+"La Grande",
+45.3211,
+-118.0914
+],
+[
+"Oregon Institute of Technology (Oregon Tech), Klamath Falls and Wilsonville",
+"Wilsonville",
+45.3217,
+-122.7664
+],
+[
+"Southern Oregon University (SOU)",
+"Portland",
+45.4989,
+-122.6713
+],
+[
+"Western Oregon University (WOU), Monmouth",
+"Monmouth",
+44.8536,
+-123.241
+],
+[
+"Oregon State University (OSU), Corvallis",
+"Corvallis",
+44.5638,
+-123.2794
+],
+[
+"Portland State University (PSU), Portland",
+"Portland",
+45.5111,
+-122.6833
+],
+[
+"University of Oregon (UP), Eugene",
+"Eugene",
+44.0448,
+-123.0726
+],
+[
+"",
+"Åbo",
+60.451,
+22.2776
+],
+[
+"Pécsi Tudományegyetem",
+"Pécs",
+46.0742,
+18.2377
+],
+[
+"Høgskolen i Buskerud og Vestfold",
+"",
+59.3683,
+10.441
+],
+[
+"Radboud Universiteit Nijmegen",
+"Nijmegen",
+51.8193,
+5.8569
+],
+[
+"Universidade de Coimbra",
+"Coimbra",
+40.2089,
+-8.4242
+],
+[
+"Université Alexandru Ioan Cuza din Iasi",
+"Iaşi",
+47.1585,
+27.6014
+],
+[
+"Universite",
+"Bacău",
+46.567,
+26.9146
+],
+[
+"University of Reading",
+"",
+51.4414,
+-0.9418
+],
+[
+"Plekhanov Russian University of Economics, Moscou",
+"Moskva",
+55.7274,
+37.6277
+],
+[
+"Lunds Universitet",
+"Lund",
+55.7119,
+13.2035
+]
+],
+"Reims-Troyes": [],
+"Rennes": [
+[
+"Georg-August-Universität",
+"Göttingen",
+51.5408,
+9.9374
+],
+[
+"The Khüne Logistics University (KLU)",
+"Hamburg",
+53.5405,
+9.9943
+],
+[
+"Christian-Albrechts-Universität",
+"Kiel",
+54.3461,
+10.1147
+],
+[
+"Hochschule Harz",
+"Wernigerode",
+51.8272,
+10.7598
+],
+[
+"tuhh Hamburg",
+"Hamburg",
+53.461,
+9.9699
+],
+[
+"The University of Tasmania",
+"Hobart",
+-42.9041,
+147.3248
+],
+[
+"Karl-Franzens-Universität Graz",
+"Graz",
+47.0784,
+15.455
+],
+[
+"Ghent University",
+"Gent",
+51.0466,
+3.7279
+],
+[
+"Katholiek Universiteit",
+"Leuven",
+50.878,
+4.7003
+],
+[
+"The Universidade Federal Fluminense",
+"",
+-22.9031,
+-43.1167
+],
+[
+"",
+"RIo",
+-1.4503,
+-48.4938
+],
+[
+"UQAC (Université du Québec à Chicoutimi)",
+"Saguenay",
+48.4203,
+-71.0526
+],
+[
+"UQAM (Université du Québec à Montréal)",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université de Laval",
+"Québec",
+46.7817,
+-71.2747
+],
+[
+"Sichuan International Studies University (SISU)",
+"",
+29.5734,
+106.4336
+],
+[
+"Shandong Finance University",
+"Dongying Shi",
+37.4304,
+118.6302
+],
+[
+"East China Univeristy of Science Technology, business schoo",
+"",
+31.1423,
+121.423
+],
+[
+"Shanghai University, Sydney Institute of Language & Commerce",
+"",
+31.3776,
+121.2485
+],
+[
+"Beijing Normal University, Franchising Management School",
+"Zhuhai Shi",
+22.3459,
+113.5305
+],
+[
+"Capital University of Economics and Business",
+"",
+39.8401,
+116.3189
+],
+[
+"University Colegio Mayor de Nuestra Senora del Rosario",
+"Bogotá",
+4.6003,
+-74.0731
+],
+[
+"AJOU University",
+"Suwon",
+37.2828,
+127.0464
+],
+[
+"Université de Séou",
+"",
+37.5839,
+127.0588
+],
+[
+"Chung Ang University",
+"",
+37.5051,
+126.9571
+],
+[
+"SEJONG Universitu",
+"",
+37.5503,
+127.0731
+],
+[
+"Universidad de Cadiz",
+"Cádiz",
+36.5335,
+-6.3034
+],
+[
+"Facultad de Ciencias Economicas y Empresariales",
+"Granada",
+37.1921,
+-3.5947
+],
+[
+"Universidad Autonoma de Madrid",
+"Madrid",
+40.5467,
+-3.6944
+],
+[
+"Universidad Complutense de Madrid",
+"Madrid",
+40.4478,
+-3.7286
+],
+[
+"Universidad de Oviedo",
+"Oviedo",
+43.3617,
+-5.8463
+],
+[
+"Universidade de Santiago de Compostela",
+"Santiago de Compostela",
+42.8796,
+-8.5436
+],
+[
+"Universidad de Salamanca",
+"Salamanque",
+40.9613,
+-5.6669
+],
+[
+"Universitat de Valencia",
+"València",
+39.4767,
+-0.3595
+],
+[
+"Universidad de Malaga",
+"Málaga",
+36.72,
+-4.4161
+],
+[
+"Abo Akademi",
+"Turku",
+60.451,
+22.2776
+],
+[
+"Budapest Business School College of International Management & Business",
+"Budapest",
+47.5087,
+19.2022
+],
+[
+"Pondichery University",
+"Kalapet",
+12.0263,
+79.8493
+],
+[
+"Cork University College",
+"Cork",
+51.8936,
+-8.4912
+],
+[
+"University of Iceland International",
+"Reykjavik",
+64.1396,
+-21.9519
+],
+[
+"Università degli Studi di Siena",
+"Siena",
+43.3192,
+11.333
+],
+[
+"Faculty of Intercultural Studies Kobe",
+"Kōbe-shi",
+34.7302,
+135.2366
+],
+[
+"Waseda IGR",
+"Shinjuku-ku",
+35.7087,
+139.7196
+],
+[
+"Ibaraki University",
+"Mito-shi",
+36.4013,
+140.4425
+],
+[
+"MEIJI University",
+"Chiyoda-ku",
+35.6972,
+139.7615
+],
+[
+"SOKA University",
+"Hachiōji-shi",
+35.6893,
+139.3285
+],
+[
+"Taylor's University",
+"Subang Jaya",
+3.0646,
+101.6159
+],
+[
+"University of Twente",
+"Enschede",
+52.2394,
+6.8509
+],
+[
+"FEB Grohingen",
+"Groningen",
+53.2414,
+6.5359
+],
+[
+"Radboud Universiteit Nijmegen",
+"Nijmegen",
+51.8167,
+5.8653
+],
+[
+"Saxion University of Applied Sciences",
+"Enschede",
+52.2207,
+6.8865
+],
+[
+"ESAN - Graduate School of Business",
+"Lima",
+-12.1048,
+-76.9607
+],
+[
+"Universidad Cientifica del sun",
+"Villa EL Salvador",
+-12.2239,
+-76.977
+],
+[
+"University of Economics",
+"Poznań",
+52.4062,
+16.9185
+],
+[
+"Universidade de Coimbra",
+"Coimbra",
+40.2089,
+-8.4242
+],
+[
+"ISCTE",
+"Lisboa",
+38.7487,
+-9.1544
+],
+[
+"Czech University of Life Science Prague",
+"",
+50.13,
+14.3736
+],
+[
+"University of Bern",
+"Bern",
+46.9505,
+7.4381
+],
+[
+"UWA DD",
+"Livingston",
+32.5843,
+-88.1872
+],
+[
+"Concordia College",
+"Moorhead",
+46.8628,
+-96.7701
+],
+[
+"University of Rhode Island",
+"South Kingstown",
+41.4861,
+-71.5309
+],
+[
+"VNU University",
+"",
+20.9952,
+105.8072
+],
+[
+"University of Danang, campus in Kontum",
+"",
+16.071,
+108.2193
+]
+],
+"Réunion": [],
+"Rouen Normandie": [
+[
+"Technische Universität Dresden",
+"Dresden",
+51.0254,
+13.7231
+],
+[
+"Universität Kassel",
+"Kassel",
+51.3228,
+9.5074
+],
+[
+"Université Fédérale de Rio Grande Do Sul",
+"",
+-30.0333,
+-51.2192
+],
+[
+"Université de Sao Paulo",
+"São Paulo",
+-23.5505,
+-46.6333
+],
+[
+"Université Nationale de Colombie",
+"Bogotá",
+4.6382,
+-74.084
+],
+[
+"Inha University",
+"Incheon",
+37.4481,
+126.6524
+],
+[
+"Universidad de Almería",
+"Almería",
+36.8385,
+-2.4027
+],
+[
+"Universidad de Castilla",
+"Toledo",
+39.8581,
+-4.027
+],
+[
+"Universidad Politecnica de Cartagena",
+"Carthagène",
+37.6043,
+-0.9795
+],
+[
+"Universidad Rey Juan Carlos",
+"Móstoles",
+40.3348,
+-3.8722
+],
+[
+"Universidad de Cantabria",
+"Santander",
+43.4628,
+-3.7902
+],
+[
+"Universidad de Salamanca",
+"Salamanque",
+40.9613,
+-5.6669
+],
+[
+"University of Piraeus",
+"Pireas",
+37.9415,
+23.6528
+],
+[
+"Hang Seng College of Management",
+"",
+22.3794,
+114.2123
+],
+[
+"IILM Institute of Higher Education",
+"New Delhi",
+28.5874,
+77.2275
+],
+[
+"National University of Ireland, Maynooth",
+"",
+53.3845,
+-6.6011
+],
+[
+"Vilniaus Universitetas",
+"Vilnius",
+54.6826,
+25.2876
+],
+[
+"Instituto Politécnico Nacional de México",
+"Mexico",
+19.503,
+-99.1309
+],
+[
+"Siedlce University of Natural Sciences and Humanities -",
+"Siedlce",
+52.1696,
+22.2843
+],
+[
+"University of Szczecin",
+"Szczecin",
+53.4365,
+14.5447
+],
+[
+"Universitatea Alexandru Ioan Cuza",
+"Iași",
+47.174,
+27.5721
+],
+[
+"Universitatea 'Valahia' Din Targoviste",
+"Târgoviște",
+44.9241,
+25.4577
+],
+[
+"Comenius University of Bratislava",
+"",
+48.1412,
+17.116
+],
+[
+"Aydin Universitesi",
+"",
+40.9919,
+28.7975
+],
+[
+"Istanbul Yeditepe Universitesi",
+"",
+40.973,
+29.1528
+],
+[
+"Okan Üniversitesi",
+"",
+40.95,
+29.3917
+],
+[
+"Izmir University of Economics",
+"",
+38.3883,
+27.0451
+],
+[
+"Kocaeli Universitesi",
+"",
+40.693,
+30.042
+],
+[
+"Inonu Universitesi",
+"",
+38.3342,
+38.4381
+],
+[
+"Foreign Trade University",
+"",
+21.023,
+105.8054
+],
+[
+"Université Nationale de Colombie",
+"Bogotá",
+4.6382,
+-74.084
+]
+],
+"Saint-Etienne": [
+[
+"Université du Québec à Chicoutimi",
+"Chicoutimi",
+48.337,
+-71.1235
+],
+[
+"Université Vina Del Mar",
+"Vina Del Mar",
+-33.0245,
+-71.5518
+],
+[
+"Université La Salle De Laguna",
+"San Cristobal de la laguna",
+19.3163,
+-97.859
+],
+[
+"Université Kansai Gadai",
+"Osaka",
+34.6616,
+135.4999
+],
+[
+"École nationale de Commerce et de Gestion de Settat",
+"Settat",
+33.0024,
+-7.6199
+],
+[
+"Fachochschule Aachen",
+"Aachen",
+50.7764,
+6.0839
+],
+[
+"Saarland University",
+"Saarland",
+49.3842,
+6.9537
+],
+[
+"Sofia University St. Kliment Ohridski",
+"Sofia",
+42.6977,
+23.3217
+],
+[
+"Universidad de Almeria",
+"Almeria",
+36.8414,
+-2.4628
+],
+[
+"Universidad de Granada",
+"Granada",
+37.1735,
+-3.5995
+],
+[
+"University of Alicante",
+"Alicante",
+38.3436,
+-0.4882
+],
+[
+"Estonaina Academy of Arts",
+"Tallin",
+59.4372,
+24.7454
+],
+[
+"Satakunnan University of applied sciences",
+"Pori",
+61.4866,
+21.7969
+],
+[
+"Munster Technological University",
+"Kerry",
+52.1453,
+-9.5174
+],
+[
+"National University of Ireland Maynooth",
+"Maynooth",
+53.383,
+-6.5923
+],
+[
+"Università degli studi di Napoli Parthenope",
+"Naples",
+40.8359,
+14.2488
+],
+[
+"Universita degli studi di Pavia",
+"Pavie",
+45.0369,
+9.1378
+],
+[
+"University of Trieste",
+"Trieste",
+45.6496,
+13.7773
+],
+[
+"Akademia Ekonomiczna Katowice",
+"Katowice",
+50.2599,
+19.0216
+],
+[
+"Universidade Católica Portuguesa",
+"Lisbonne",
+38.7078,
+-9.1366
+],
+[
+"Comenius University - Bratislava",
+"Bratislava",
+48.1517,
+17.1093
+],
+[
+"University of Primorska",
+"Koper",
+45.548,
+13.7305
+],
+[
+"Mid Sweden University",
+"Ostersund",
+63.1794,
+14.6357
+],
+[
+"Vytautas Magnus University",
+"Kaunas",
+54.8982,
+23.9045
+],
+[
+"Vilnius University",
+"Vilnius",
+54.687,
+25.2829
+],
+[
+"Istanbul Aydin University",
+"Istanbul",
+41.0064,
+28.9759
+],
+[
+"Yeditepe University",
+"Istanbul",
+41.0064,
+28.9759
+]
+],
+"Savoie Mont-Blanc": [
+[
+"Hochschule Harz - Hochschule für Angewandte Wissenschaften",
+"Wernigerode",
+51.8368,
+10.7844
+],
+[
+"Hochschule Heilbronn",
+"Heilbronn",
+49.1427,
+9.2109
+],
+[
+"Hochschule München",
+"Munich",
+48.1351,
+11.582
+],
+[
+"Hochschule für Technik und Wirtschaft des Saarlandes",
+"Sarrebruck",
+49.2402,
+6.9969
+],
+[
+"Technische Hochschule Deggendorf",
+"Deggendorf",
+48.8294,
+12.9564
+],
+[
+"FHWien der WKW",
+"Vienne",
+48.2082,
+16.3738
+],
+[
+"Thomas More",
+"Malines",
+51.0259,
+4.4775
+],
+[
+"Artesis Platijn Hogeschool Antwerpen / FLAHOST",
+"Anvers",
+51.2194,
+4.4025
+],
+[
+"Ontario",
+"",
+51.2538,
+-85.3232
+],
+[
+"University College of Northern Denmark",
+"Aalborg",
+57.0488,
+9.9217
+],
+[
+"FLORIDA - Centre de Formación",
+"Valence",
+39.4699,
+-0.3763
+],
+[
+"Universidad de Alicante",
+"Alicante",
+38.346,
+-0.4907
+],
+[
+"Universidad de Deusto BILBAO",
+"Bilbao",
+43.263,
+-2.935
+],
+[
+"Universidad de Deusto SAN SEBASTIAN",
+"Saint-Sébastien",
+43.3183,
+-1.9812
+],
+[
+"Universidad de Zaragoza",
+"",
+42.1362,
+-0.4082
+],
+[
+"Universidad Rey Juan Carlos",
+"Madrid",
+40.4168,
+-3.7038
+],
+[
+"Universitat de Barcelona",
+"Barcelone",
+41.3851,
+2.1734
+],
+[
+"Universitat de Girona",
+"Gérone",
+41.9794,
+2.8214
+],
+[
+"Universidad de Oviedo",
+"Oviedo",
+43.3619,
+-5.8494
+],
+[
+"Universitat de les Illes Balears",
+"Palma de Majorque",
+39.5696,
+2.6502
+],
+[
+"HAAGA-HELIA Ammattikorkeakoulu HELSINKI",
+"Helsinki",
+60.1699,
+24.9384
+],
+[
+"HAAGA-HELIA Ammattikorkeakoulu PORVOO",
+"Porvoo",
+60.3932,
+25.6653
+],
+[
+"Alexander Technological Educational Institute of Thessaloniki",
+"Thessalonique",
+40.6401,
+22.9444
+],
+[
+"Technological Educational Institute (T.E.I) of Athens",
+"Athènes",
+37.9838,
+23.7275
+],
+[
+"University of the Aegean",
+"Athènes",
+37.9838,
+23.7275
+],
+[
+"Budapesti Gazdasági Fõiskola",
+"Budapest",
+47.4979,
+19.0402
+],
+[
+"Letterkenny Institute of Technology",
+"Killybegs",
+54.6348,
+-8.4547
+],
+[
+"Università degli studi del Piemonte Orientale",
+"Verceil",
+45.3202,
+8.4186
+],
+[
+"Università degli Studi di Roma 'Tor Vergata'",
+"Rome",
+41.9028,
+12.4964
+],
+[
+"Università di Bologna Alma Mater Studiorum",
+"Rimini",
+44.0678,
+12.5695
+],
+[
+"Universita di Milano - Bicocca",
+"Milan",
+45.4642,
+9.19
+],
+[
+"Università di communicazione e lingue",
+"Milan",
+45.4642,
+9.19
+],
+[
+"Vidzemes Augstskola",
+"Valmiera",
+57.5385,
+25.4264
+],
+[
+"Viesoji Istaiga Europos Humanitarinis Universitetas",
+"Vilnius",
+54.6872,
+25.2797
+],
+[
+"Universidad de las Americas",
+"Puebla",
+19.0414,
+-98.2063
+],
+[
+"Universitetet i Stavanger",
+"Stavanger",
+58.97,
+5.7331
+],
+[
+"NHTV Internationale Hogeschool Breda",
+"Bréda",
+51.5719,
+4.7683
+],
+[
+"Saxion University of Applied Sciences (HBS Hospitality Business School)",
+"Deventer",
+52.2661,
+6.1552
+],
+[
+"Stenden Hogeschool",
+"Leeuwarden",
+53.2012,
+5.7999
+],
+[
+"Universidade Do Algarve",
+"Faro",
+37.0194,
+-7.9304
+],
+[
+"Romanian American University",
+"Bucarest",
+44.4268,
+26.1025
+],
+[
+"Bournemouth University",
+"Bournemouth",
+50.7192,
+-1.8808
+],
+[
+"London Metropolitan University",
+"Londres",
+51.5074,
+-0.1278
+],
+[
+"London Metropolitan University",
+"Londres",
+51.5074,
+-0.1278
+],
+[
+"Napier University",
+"Édimbourg",
+55.9533,
+-3.1883
+],
+[
+"University of Sunderland",
+"Sunderland",
+54.9069,
+-1.3838
+],
+[
+"Högskolan Dalarna",
+"Borlänge",
+60.4843,
+15.434
+],
+[
+"HES-SO Haute École Spécialisée de Suisse Occidentale",
+"Sierre",
+46.2941,
+7.5335
+],
+[
+"Dokuz Eylul University",
+"",
+38.4307,
+27.1369
+],
+[
+"Yasar University",
+"",
+38.4307,
+27.1369
+],
+[
+"Yeditepe Universitesi",
+"Istanbul",
+41.0082,
+28.9784
+],
+[
+"Georgia State University",
+"Atlanta",
+33.749,
+-84.388
+],
+[
+"Fachhochschule Kiel",
+"Kiel",
+54.3233,
+10.1228
+],
+[
+"Hochschule Heilbronn",
+"Heilbronn",
+49.1427,
+9.2109
+],
+[
+"Hochschule Reutlingen",
+"Reutlingen",
+48.5069,
+9.2038
+],
+[
+"Technische Hochschule Deggendorf",
+"Deggendorf",
+48.8409,
+12.9575
+],
+[
+"FHWien der WKW",
+"Vienne",
+48.2082,
+16.3738
+],
+[
+"IMC Fachhochschule Krems",
+"Krems an der Donau",
+48.41,
+15.6038
+],
+[
+"Haute Ecole EPHEC",
+"",
+50.826,
+4.3802
+],
+[
+"UFSC",
+"",
+-27.5949,
+-48.5482
+],
+[
+"UNISUL",
+"",
+-27.5949,
+-48.5482
+],
+[
+"Québec",
+"",
+52.9399,
+-73.5491
+],
+[
+"Macau University of Science and Technology",
+"",
+22.1525,
+113.565
+],
+[
+"Universidad del Tolima",
+"Ibagué",
+4.4447,
+-75.2424
+],
+[
+"Missouri Southern State University (MSSU)",
+"Joplin",
+37.0842,
+-94.5133
+],
+[
+"Loughborough University",
+"Loughborough",
+52.7721,
+-1.2062
+],
+[
+"Uniwersytet Ekonomiczny w Poznaniu",
+"Poznań",
+52.4064,
+16.9252
+],
+[
+"Università degli Studi della Valle d'Aosta - Université de la Vallée d'Aoste",
+"Aosta",
+45.7431,
+7.3185
+],
+[
+"Lappeenrannan Teknillinen Yliopisto",
+"Lappeenranta",
+61.055,
+28.1897
+],
+[
+"HAAGA-HELIA Ammattikorkeakoulu",
+"Porvoo",
+60.3932,
+25.6653
+],
+[
+"Universidad del Tolima",
+"Ibagué",
+4.4447,
+-75.2424
+]
+],
+"Strasbourg": [
+[
+"Georgia State University",
+"Atlanta",
+33.7531,
+-84.3853
+],
+[
+"Mercer University",
+"Macon",
+32.8288,
+-83.6498
+],
+[
+"Louisiana State University",
+"Bâton-Rouge",
+30.4133,
+-91.18
+],
+[
+"Montana State University",
+"Billings",
+45.7968,
+-108.522
+],
+[
+"Indiana University - Kelley School of Business",
+"Bloomington",
+39.1724,
+-86.5194
+],
+[
+"Bloomsburg University",
+"Bloomsburg",
+41.0103,
+-76.4454
+],
+[
+"Bowling Green State University",
+"Bowling Green",
+41.3798,
+-83.6301
+],
+[
+"Roger Williams University",
+"Bristol",
+41.6511,
+-71.2595
+],
+[
+"Canisius College",
+"Buffalo",
+42.9248,
+-78.8515
+],
+[
+"College of Charleston",
+"Charleston",
+32.7842,
+-79.9371
+],
+[
+"Queens University of Charlotte",
+"Charlotte",
+35.1887,
+-80.8329
+],
+[
+"DePaul University",
+"Chicago",
+41.9248,
+-87.6566
+],
+[
+"Northern Kentucky University",
+"Highland Heights",
+39.032,
+-84.4646
+],
+[
+"Case Western Reserve University",
+"Cleveland",
+41.5043,
+-81.6084
+],
+[
+"Texas A & M University",
+"College Station",
+30.6166,
+-96.312
+],
+[
+"Ohio State University",
+"Columbus",
+40.0068,
+-83.0306
+],
+[
+"Wright State University",
+"Dayton",
+39.7846,
+-84.0583
+],
+[
+"University of Colorado",
+"Denver",
+39.7464,
+-105.0023
+],
+[
+"George Mason University",
+"Fairfax",
+38.8315,
+-77.3115
+],
+[
+"Northern Arizona University",
+"Flagstaff",
+35.1804,
+-111.654
+],
+[
+"California State University at Fresno",
+"Fresno",
+36.8124,
+-119.7458
+],
+[
+"Stevens Institute of Technology",
+"Hoboken",
+40.7436,
+-74.0263
+],
+[
+"University of St Thomas",
+"Houston",
+29.7367,
+-95.3932
+],
+[
+"University of Wyoming",
+"Laramie",
+41.3149,
+-105.5666
+],
+[
+"Bellarmine University",
+"Louisville",
+38.2185,
+-85.7055
+],
+[
+"Pepperdine University",
+"Malibu",
+34.0414,
+-118.7096
+],
+[
+"University of Memphis",
+"Memphis",
+35.1187,
+-89.9371
+],
+[
+"Marquette University",
+"Milwaukee",
+43.0385,
+-87.9304
+],
+[
+"West Virginia University",
+"Morgantown",
+39.6361,
+-79.9559
+],
+[
+"Tulane University",
+"New Orleans",
+29.9407,
+-90.1203
+],
+[
+"Pace University",
+"New York",
+40.7111,
+-74.0049
+],
+[
+"University of West Florida",
+"Pensacola",
+30.5475,
+-87.2161
+],
+[
+"Clarkson University",
+"Potsdam",
+44.6638,
+-74.9985
+],
+[
+"Dominican University",
+"River Forest",
+41.9024,
+-87.8221
+],
+[
+"Sonoma State University",
+"Rohnert Park",
+38.3409,
+-122.6731
+],
+[
+"California State University at Sacramento",
+"Sacramento",
+38.5613,
+-121.4241
+],
+[
+"Willamette University",
+"Salem",
+44.9355,
+-123.0299
+],
+[
+"Angelo State University",
+"San Angelo",
+31.4383,
+-100.4603
+],
+[
+"University of Texas at San Antonio",
+"San Antonio",
+29.5819,
+-98.6234
+],
+[
+"University of San Diego",
+"San Diego",
+32.7719,
+-117.1882
+],
+[
+"San Jose State University",
+"San Jose",
+37.3352,
+-121.8811
+],
+[
+"University of Missouri-St. Louis",
+"St. Louis",
+38.7092,
+-90.3083
+],
+[
+"Florida State University",
+"Tallahassee",
+30.384,
+-84.2225
+],
+[
+"University of South Florida",
+"Tampa",
+28.0587,
+-82.4139
+],
+[
+"Howard University",
+"Washington",
+38.9212,
+-77.0205
+],
+[
+"Dalhousie University",
+"Halifax",
+44.6366,
+-63.5917
+],
+[
+"Ecole des Hautes Etudes Commerciales (HEC Montréal)",
+"Montréal",
+45.5035,
+-73.6211
+],
+[
+"Université du Québec à Montréal (UQAM)",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Memorial University of Newfoundland",
+"St. John's",
+47.5738,
+-52.7329
+],
+[
+"York University",
+"Toronto",
+43.7735,
+-79.5019
+],
+[
+"University of Windsor",
+"Windsor",
+42.3043,
+-83.066
+],
+[
+"tecnológico de Monterrey (Campus Guadalajara)",
+"Zapopan",
+20.7353,
+-103.4555
+],
+[
+"Tecnológico de Monterrey (Campus León)",
+"León",
+21.1667,
+-101.717
+],
+[
+"Universidad Panamericana",
+"Ciudad de México",
+19.3732,
+-99.1837
+],
+[
+"Universidad Anáhuac Mexico Sur",
+"Ciudad de México",
+19.3339,
+-99.2443
+],
+[
+"Universidad de Monterrey - UDEM",
+"San Pedro Garza García",
+25.6611,
+-100.4204
+],
+[
+"Universidad de las Américas - UDLAP",
+"San Andrés Cholula",
+19.0549,
+-98.2845
+],
+[
+"Universidad Nacional del Sur",
+"Bahía Blanca",
+-38.7018,
+-62.2702
+],
+[
+"Universidad del Salvador",
+"Pilar Centro",
+-34.4351,
+-58.9266
+],
+[
+"Universidad Nacional de Córdoba",
+"Córdoba",
+-31.4355,
+-64.1856
+],
+[
+"Fundação Getulio Vargas (FGV)",
+"",
+-22.9092,
+-43.1772
+],
+[
+"IBMEC",
+"",
+-22.9124,
+-43.174
+],
+[
+"Facultad de Economia y Negocios, Universidad de Chile",
+"Santiago",
+-33.4427,
+-70.637
+],
+[
+"Universidad de los Andes",
+"Bogotá",
+4.6028,
+-74.0649
+],
+[
+"Universidad EAFIT",
+"Medellín",
+6.1995,
+-75.5793
+],
+[
+"Universidad ESAN",
+"Santiago de Surco",
+-12.1046,
+-76.962
+],
+[
+"Universidad Ricardo Palma",
+"Santiago de Surco",
+-12.1318,
+-76.9796
+],
+[
+"Universidad ORT",
+"Montevideo",
+-34.9039,
+-56.1906
+],
+[
+"Stellenbosch University",
+"Stellenbosch",
+-33.9328,
+18.8644
+],
+[
+"ISCAE",
+"Casablanca",
+33.5271,
+-7.6382
+],
+[
+"ESCA Ecole de Management",
+"Casablanca",
+33.5927,
+-7.6275
+],
+[
+"ESLSCA",
+"Rabat",
+33.9705,
+-6.8637
+],
+[
+"University of Adelaide",
+"Adélaïde",
+-34.9206,
+138.6062
+],
+[
+"Bond University",
+"Robina",
+-28.0731,
+153.4166
+],
+[
+"University of Tasmania",
+"Hobart",
+-42.9036,
+147.3258
+],
+[
+"University of Western Australia",
+"Perth",
+-31.979,
+115.8182
+],
+[
+"Curtin University",
+"Perth",
+-31.9543,
+115.8546
+],
+[
+"Macquarie University",
+"Macquarie Park",
+-33.7771,
+151.118
+],
+[
+"University of International Business and Economics",
+"Ultimo",
+39.9794,
+116.4294
+],
+[
+"Beijing Jiaotong University",
+"",
+39.9528,
+116.3475
+],
+[
+"Southwestern University of Finance and Economics",
+"Chengdu Shi",
+30.6628,
+104.0163
+],
+[
+"Lingnan (University) College - Sun Yat Sen University",
+"Guangzhou Shi",
+23.1006,
+113.2995
+],
+[
+"Zhejiang Gongshang University",
+"Hangzhou Shi",
+30.3088,
+120.3885
+],
+[
+"Hong Kong Baptist University",
+"",
+22.3386,
+114.1819
+],
+[
+"Nanjing University",
+"Nanjing Shi",
+32.0568,
+118.779
+],
+[
+"Shanghai University",
+"",
+31.3066,
+121.494
+],
+[
+"Chinese University of Hong Kong",
+"Shenzhen",
+22.6878,
+114.2099
+],
+[
+"Indian Institute of Management Bangalore",
+"Bengaluru",
+12.8956,
+77.6025
+],
+[
+"Institute of Management Technology",
+"Ghaziabad",
+28.6743,
+77.4488
+],
+[
+"Indian Institute of Management Indore",
+"Indore",
+22.6256,
+75.791
+],
+[
+"Indian Institute of Management Kozhikode",
+"Kozhikode",
+11.2934,
+75.8732
+],
+[
+"Indian Institute of Management Lucknow",
+"Lucknow",
+26.9368,
+80.9047
+],
+[
+"International Institute of Foreign Trade",
+"New Delhi",
+28.5144,
+77.2327
+],
+[
+"Universitas Surabaya (Ubaya)",
+"",
+-7.3198,
+112.7681
+],
+[
+"Tel Aviv University",
+"Tel-Aviv",
+32.1133,
+34.8044
+],
+[
+"Ritsumeikan University",
+"Kyoto",
+35.0326,
+135.7233
+],
+[
+"Chuo University",
+"Hachioji",
+35.6402,
+139.4039
+],
+[
+"Toyo University",
+"Bunkyo City",
+35.7234,
+139.7503
+],
+[
+"KIMEP University",
+"Almaty",
+43.2419,
+76.9556
+],
+[
+"Saint Joseph University",
+"Bayrut",
+33.8917,
+35.5088
+],
+[
+"Holy Spirit University of Kaslik",
+"Jounieh",
+33.9819,
+35.6187
+],
+[
+"Yeungnam University",
+"Gyeongsan",
+35.8322,
+128.7576
+],
+[
+"EWHA School of Business",
+"",
+37.5597,
+126.9455
+],
+[
+"Hanyang University Business School",
+"",
+37.5572,
+127.0453
+],
+[
+"Korea University",
+"",
+37.5908,
+127.0278
+],
+[
+"Sogang University",
+"",
+37.5509,
+126.941
+],
+[
+"Ming Chuan University",
+"",
+25.0873,
+121.5269
+],
+[
+"Chulalongkorn University",
+"",
+13.7384,
+100.5321
+],
+[
+"Kasetsart University",
+"",
+13.8476,
+100.5696
+],
+[
+"Thammasat University",
+"Tambon Khlong Nung",
+14.068,
+100.5989
+],
+[
+"National Economics University",
+"",
+20.9999,
+105.8422
+],
+[
+"University of Economics Ho Chi Minh City",
+"",
+10.783,
+106.6948
+],
+[
+"Otto-Friedrich Universität Bamberg",
+"Bamberg",
+49.8938,
+10.8861
+],
+[
+"Berlin School of Economics and Law",
+"Berlin",
+52.4854,
+13.3379
+],
+[
+"University of Applied Sciences and Arts Dortmund",
+"Dortmund",
+51.4935,
+7.4191
+],
+[
+"Technische Universität Dresden*",
+"Dresde",
+51.0293,
+13.729
+],
+[
+"Zeppelin University",
+"Friedrichshafen",
+47.6587,
+9.4338
+],
+[
+"Furtwangen University",
+"Villingen-Schwenningen",
+48.061,
+8.5357
+],
+[
+"Kühne Logistics University",
+"Hamburg",
+53.5405,
+9.9943
+],
+[
+"Universität Hamburg",
+"Hambourg",
+53.5666,
+9.9846
+],
+[
+"Universität Hohenheim",
+"Stuttgart",
+48.7117,
+9.2118
+],
+[
+"Karlsruhe Institute of Technology (KIT)",
+"Karlsruhe",
+49.0119,
+8.417
+],
+[
+"Leipzig Graduate School of Management (HHL)",
+"Leipzig",
+51.3398,
+12.3505
+],
+[
+"University of Mannheim",
+"Mannheim",
+49.4837,
+8.4622
+],
+[
+"Ludwig-Maximilians Universität München",
+"München",
+48.1505,
+11.5802
+],
+[
+"Friedrich-Alexander Universität Erlangen",
+"Erlangen",
+49.5979,
+11.0046
+],
+[
+"Pforzheim University",
+"Pforzheim",
+48.8786,
+8.7174
+],
+[
+"Universität Regensburg",
+"Regensburg",
+48.9992,
+12.0932
+],
+[
+"Reutlingen University - ESB Business School",
+"Reutlingen",
+48.4826,
+9.1862
+],
+[
+"University of Stuttgart",
+"Stuttgart",
+48.7816,
+9.1725
+],
+[
+"University of Trier",
+"Trier",
+49.7458,
+6.6885
+],
+[
+"Eberhard-Karls-Universität Tübingen",
+"Tübingen",
+48.5295,
+9.0438
+],
+[
+"University of Innsbruck",
+"Innsbruck",
+47.2634,
+11.3838
+],
+[
+"Johannes Kepler University of Linz",
+"Linz",
+48.3366,
+14.3193
+]
+],
+"Toulon": [
+[
+"Université de Nankin",
+"Nankin",
+32.0603,
+118.7969
+],
+[
+"Université des 3 gorges de Chine à Yichang",
+"Yichang Shi",
+30.7205,
+111.3181
+],
+[
+"Wuchan Institute of Technology - Wuhan",
+"Wuhan",
+30.5928,
+114.3055
+],
+[
+"La Shanghai Business School",
+"Shanghai",
+30.9412,
+121.4561
+],
+[
+"Academy of Finance",
+"Hanoï",
+21.0278,
+105.8342
+],
+[
+"Université Moulay Ismaïl",
+"Meknes",
+33.8561,
+-5.5744
+],
+[
+"",
+"Paisley",
+55.8473,
+-4.4401
+],
+[
+"",
+"Wrocław",
+51.1079,
+17.0385
+],
+[
+"",
+"Bamberg",
+50.09,
+10.7249
+],
+[
+"",
+"Muskingum",
+39.9478,
+-81.9535
+],
+[
+"",
+"Luxembourg",
+49.8153,
+6.1296
+]
+],
+"Toulouse": [
+[
+"Humboldt-Universität zu Berlin",
+"Berlin",
+52.5179,
+13.3937
+],
+[
+"Katholische Universität Eichstätt-Ingolstadt",
+"Eichstätt",
+48.8889,
+11.1897
+],
+[
+"Johann Wolfgang Goethe Universität",
+"Francfort",
+50.1271,
+8.6678
+],
+[
+"Technische Universität München",
+"München",
+48.1497,
+11.5679
+],
+[
+"University of  Antwerp",
+"Antwerpen",
+51.2228,
+4.4102
+],
+[
+"Université Libre de Bruxelles",
+"Bruxelles",
+50.8132,
+4.3822
+],
+[
+"Universiteit Gent",
+"Gent",
+51.0466,
+3.7279
+],
+[
+"Katholieke Universiteit Leuven",
+"Leuven",
+50.878,
+4.7003
+],
+[
+"Université Catholique de Louvain",
+"Louvain-la-Neuve",
+50.6697,
+4.6156
+],
+[
+"Århus Universitet",
+"Aarhus",
+56.1681,
+10.203
+],
+[
+"Handelshøjskolen i København",
+"Frederiksberg",
+55.6778,
+12.5248
+],
+[
+"Universitat Pompeu Fabra",
+"Barcelona",
+41.379,
+2.1798
+],
+[
+"Universidad de Cádiz",
+"Cádiz",
+36.5339,
+-6.2977
+],
+[
+"Universidad Carlos III de Madrid",
+"Getafe",
+40.3171,
+-3.7275
+],
+[
+"Universidad Complutense de Madrid",
+"Madrid",
+40.4478,
+-3.7286
+],
+[
+"Universidad de Valencia",
+"València",
+39.4793,
+-0.3594
+],
+[
+"Universidad Politécnica de Valencia",
+"València",
+39.4808,
+-0.341
+],
+[
+"Tallinna Tehnikaúlikool",
+"Tallinn",
+59.3959,
+24.6714
+],
+[
+"Hanken Svenska Handelshögskolan",
+"Helsinki",
+60.1707,
+24.9244
+],
+[
+"Ikonomiko Panepistimio Athinon",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"Budapesti Gazdasági Fõiskola (BGF)",
+"Budapest",
+47.5078,
+19.1251
+],
+[
+"Háskólinn Íslands",
+"Reykjavík",
+64.1373,
+-21.9458
+],
+[
+"Universita' Carlo Cattaneo - Liuc",
+"Castellanza",
+45.6107,
+8.9018
+],
+[
+"Vadybos ir ekonomikos universitetas (ISM)",
+"Vilnius",
+54.6749,
+25.2883
+],
+[
+"Norges Handelshøyskole",
+"",
+60.4229,
+5.3024
+],
+[
+"Universiteit Maastricht",
+"Maastricht",
+50.8471,
+5.6864
+],
+[
+"Radboud University",
+"Nijmegen",
+51.8193,
+5.8569
+],
+[
+"Universiteit van Tilburg",
+"Tilburg",
+51.5631,
+5.042
+],
+[
+"Fontys Hogescholen",
+"Eindhoven",
+51.4521,
+5.482
+],
+[
+"Szkola Glowna Handlowa w Warszawie",
+"Warszawa",
+52.2089,
+21.0087
+],
+[
+"Universidade Nova de Lisboa",
+"Lisbonne",
+38.7337,
+-9.1603
+],
+[
+"Glasgow Caledonian University",
+"",
+55.8662,
+-4.2508
+],
+[
+"The University of Reading",
+"",
+51.4414,
+-0.9418
+],
+[
+"Ekonomická Univerzita v Bratislave",
+"Bratislava - Petržalka",
+48.1258,
+17.1332
+],
+[
+"Linköpings Universitet",
+"",
+58.3978,
+15.576
+],
+[
+"Winterthur, Wädenswil - Zürcher Hochschule für Angewandte Wissenschaften",
+"Winterthur",
+47.4999,
+8.7205
+],
+[
+"Università Tomás Bati Ve Zline",
+"Zlín",
+49.2229,
+17.6669
+],
+[
+"Ikonomiko Panepistimio Athinon",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"Budapesti Gazdasági Fõiskola",
+"Budapest",
+47.5081,
+19.1245
+],
+[
+"Háskólinn Íslands",
+"Reykjavík",
+64.1237,
+-21.9254
+],
+[
+"Universita' Carlo Cattaneo - Liuc",
+"Castellanza",
+45.6107,
+8.9018
+],
+[
+"Vadybos ir ekonomikos universitetas",
+"Vilnius",
+54.6749,
+25.2883
+],
+[
+"Norges Handelshøyskole",
+"",
+60.4229,
+5.3024
+],
+[
+"Universiteit Maastricht",
+"Maastricht",
+50.8351,
+5.7119
+],
+[
+"Radboud University",
+"Nijmegen",
+51.8167,
+5.8653
+],
+[
+"Universiteit van Tilburg",
+"Tilburg",
+51.5627,
+5.0434
+],
+[
+"Fontys Hogescholen",
+"Tilburg",
+51.539,
+5.0776
+],
+[
+"Szkola Glowna Handlowa w Warszawie",
+"Warszawa",
+52.2089,
+21.0087
+],
+[
+"Universidade Nova de Lisboa",
+"Lisbonne",
+38.7337,
+-9.1603
+],
+[
+"Glasgow Caledonian University",
+"",
+55.8659,
+-4.2504
+],
+[
+"The University of Reading",
+"",
+51.4497,
+-0.9612
+],
+[
+"Ekonomická Univerzita v Bratislave",
+"",
+48.1258,
+17.1332
+],
+[
+"Linköpings Universitet",
+"",
+58.3978,
+15.576
+],
+[
+"Università Tomás Bati Ve Zline",
+"Zlín",
+49.2226,
+17.6649
+],
+[
+"Winterthur, Wädenswil - Zürcher Hochschule für Angewandte Wissenschaften",
+"Winterthur",
+47.4999,
+8.7203
+],
+[
+"Université du Québec en Outaouais",
+"Gatineau",
+45.4225,
+-75.7384
+],
+[
+"Ecole de technologie supérieure - ETS",
+"Montréal",
+45.4945,
+-73.5622
+],
+[
+"Bishop's University",
+"Sherbrooke",
+45.3645,
+-71.8467
+],
+[
+"Polytechnique Montréal",
+"Montréal",
+45.5044,
+-73.6129
+],
+[
+"Université du Québec en Abitibi-Témisquamingue – UQAT",
+"Mont-Laurier",
+46.5604,
+-75.5081
+],
+[
+"Université Laval",
+"Québec",
+46.7766,
+-71.2707
+],
+[
+"Ecole nationale d'administration publique",
+"Québec",
+46.8138,
+-71.2225
+],
+[
+"Université du Québec à Rismouski",
+"Rivière-du-Loup",
+47.8273,
+-69.5379
+],
+[
+"University of Sherbrooke",
+"Sherbrooke",
+45.378,
+-71.9294
+],
+[
+"Université du Québec A Montréal",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université du Québec à Trois-Rivières",
+"Trois-Rivières",
+46.3487,
+-72.5781
+],
+[
+"Dickinson College",
+"Carlisle",
+40.2027,
+-77.1972
+],
+[
+"ITESM - Tec de Monterrey, Campus Chihuahua",
+"Chihuahua",
+28.6741,
+-106.0776
+],
+[
+"ITESM Tec de Monterrey, Campus Ciudad de Mexico",
+"Monterrey",
+25.6504,
+-100.2897
+],
+[
+"Instituto Tecnológico Autónomo de México",
+"Ciudad de México",
+19.3447,
+-99.1997
+],
+[
+"Universidad Anáhuac - México Sur",
+"Ciudad de México",
+19.3341,
+-99.2443
+],
+[
+"Universidad del Salvador",
+"",
+-34.6009,
+-58.3935
+],
+[
+"Universidade Federal de Santa Catarina",
+"",
+-27.6007,
+-48.5192
+],
+[
+"Universidade do Estado do Rio de Janeiro",
+"",
+-22.9062,
+-43.2445
+],
+[
+"Universidad Diego Portales",
+"Santiago",
+-33.4499,
+-70.6616
+],
+[
+"Universidad de Valparaíso",
+"Valparaíso",
+-33.0438,
+-71.617
+],
+[
+"Universidad del Rosario",
+"Bogotá",
+4.6002,
+-74.0732
+],
+[
+"Universidad del Pacífico",
+"Jesús María",
+-12.0838,
+-77.0482
+],
+[
+"Sun Yat-Sen University",
+"Canton",
+23.1037,
+113.2995
+],
+[
+"Kookmin University",
+"",
+37.6096,
+126.9977
+],
+[
+"Universitas Gadjah Mada",
+"",
+-7.7714,
+110.3775
+],
+[
+"Keio University",
+"Minato-ku",
+35.649,
+139.7429
+],
+[
+"Meiji University",
+"Chiyoda-ku",
+35.6972,
+139.7615
+],
+[
+"Hitotsubashi University",
+"Kunitachi-shi",
+35.6944,
+139.4455
+],
+[
+"State University Higher School of Econmics",
+"Moskva",
+55.7039,
+37.5287
+],
+[
+"Mahidol University",
+"Tambon Salaya",
+13.7946,
+100.3234
+],
+[
+"Galatasaray Universitesi",
+"",
+41.046,
+29.0199
+]
+],
+"Tours Val de Loire": [
+[
+"University of Applied sciences Fachbereich Wisrtschaft - department of Business",
+"Bochum",
+51.4476,
+7.2708
+],
+[
+"Universitad de Cantabria",
+"Santander",
+43.4601,
+-3.8343
+],
+[
+"Athens University of Economics Buisiness",
+"Athina",
+37.9941,
+23.7324
+],
+[
+"Staffordshire University",
+"",
+52.813,
+-2.0801
+],
+[
+"University of Nicosia",
+"Nicosia",
+35.1658,
+33.3144
+],
+[
+"Universita degli Studi Roma Tre",
+"Roma",
+41.8513,
+12.4805
+],
+[
+"Ostfold University College",
+"",
+59.1289,
+11.3532
+]
+],
+"Valenciennes": [
+[
+"Universite Abou Bekr Belkaid Tlemce",
+"Oran",
+35.6952,
+-0.6528
+],
+[
+"Université des Sciences et de la Technologie Houari Boumediene",
+"Bab Ezzouar",
+36.7113,
+3.1817
+],
+[
+"Europa-Universität Viadrina",
+"Frankfurt (Oder)",
+52.3422,
+14.5543
+],
+[
+"Fachhochschule Bielefeld",
+"Bielefeld",
+52.0446,
+8.4936
+],
+[
+"Fachhochschule Würzburg-Schweinfurt",
+"Würzburg",
+49.7777,
+9.9631
+],
+[
+"Hochschule Niederrhein",
+"Krefeld",
+51.3167,
+6.5706
+],
+[
+"Hochschule RheinMain",
+"Wiesbaden",
+50.0806,
+8.2167
+],
+[
+"Hochschule Osnabrück",
+"Osnabrück",
+52.2824,
+8.0249
+],
+[
+"FH Kufstein Tirol",
+"Kufstein",
+47.5838,
+12.1737
+],
+[
+"Universidade Federal do Ceará",
+"",
+-3.7418,
+-38.5387
+],
+[
+"Varna University of Management",
+"Варна",
+43.2119,
+27.9092
+],
+[
+"Bishop's University",
+"Sherbrooke",
+45.3629,
+-71.8457
+],
+[
+"Saint Francis Xavier University",
+"Antigonish",
+45.618,
+-61.9947
+],
+[
+"Université du Québec à Montréal",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université du Québec à Trois-Rivières",
+"Trois-Rivières",
+46.3477,
+-72.5768
+],
+[
+"Université du Québec à Rimouski",
+"Rimouski",
+48.4526,
+-68.5121
+],
+[
+"Université du Québec en Outaouais",
+"Gatineau",
+45.4225,
+-75.7384
+],
+[
+"Université Laval",
+"Québec",
+46.7817,
+-71.2747
+],
+[
+"Université De Sherbrooke",
+"Sherbrooke",
+45.378,
+-71.9294
+],
+[
+"Frederick University",
+"Lefkoşa",
+35.1795,
+33.3804
+],
+[
+"Universidad de Cádiz",
+"Cádiz",
+36.5335,
+-6.3034
+],
+[
+"Universidad de León",
+"León",
+42.6123,
+-5.5604
+],
+[
+"Universidad Pablo de Olavide",
+"Sevilla",
+37.3561,
+-5.9374
+],
+[
+"Angelo State University",
+"San Angelo",
+31.4383,
+-100.4603
+],
+[
+"Coe College",
+"Cedar Rapids",
+41.9884,
+-91.6591
+],
+[
+"South-Eastern Finland University of Applied Sciences",
+"Kouvola",
+60.8732,
+26.6801
+],
+[
+"Politeknik Negeri Batam,",
+"",
+1.1186,
+104.0476
+],
+[
+"Universitas Indonesia",
+"",
+-6.3628,
+106.827
+],
+[
+"Universitas Sumatera Utara",
+"",
+3.5584,
+98.659
+],
+[
+"Università degli Studi di Cagliari",
+"Cagliari",
+39.2174,
+9.1149
+],
+[
+"cole Nationale de Commerce et de Gestion Casablanca",
+"Casablanca",
+33.5928,
+-7.5325
+],
+[
+"Universidad Juárez del Estado de Durango",
+"Gómez Palacio",
+25.5595,
+-103.5115
+],
+[
+"Universitatea din Pitești",
+"Pitești",
+44.8545,
+24.882
+],
+[
+"Högskolan Väst",
+"",
+58.2829,
+12.2938
+],
+[
+"Izmir Ekonomi Üniversitesi",
+"",
+38.3883,
+27.0451
+],
+[
+"Yıldız Teknik Üniversitesi",
+"",
+41.0521,
+29.0107
+],
+[
+"Uniwersytet Ekonomiczny w Katowicach",
+"Katowice",
+50.2584,
+19.0447
+],
+[
+"Politechnika Białostocka",
+"Białystok",
+53.1169,
+23.1461
+]
+],
+"Versailles-St-Quentin": [
+[
+"Universidad Nacional de Côrdoba",
+"Córdoba",
+-31.4355,
+-64.1856
+],
+[
+"Universidad del Salvador",
+"Pilar Centro",
+-34.4371,
+-58.9272
+],
+[
+"Australian National University",
+"Canberra",
+-35.2777,
+149.1185
+],
+[
+"Universidade Positivo Curitiba",
+"Curitibia",
+-25.4289,
+-49.2654
+],
+[
+"Universidade do Estado de Santa Catarina",
+"",
+-27.6087,
+-48.5809
+],
+[
+"Universidade Presbiteriana Mackenzie",
+"",
+-23.5481,
+-46.6504
+],
+[
+"Université du Québec en Outaouais",
+"Gatineau",
+45.4225,
+-75.7384
+],
+[
+"École nationale d'administration publique",
+"Québec",
+46.8138,
+-71.2225
+],
+[
+"Université Laval",
+"Québec",
+46.7817,
+-71.2747
+],
+[
+"Université du Québec Montréal",
+"Montréal",
+45.5126,
+-73.5606
+],
+[
+"Université de Montréal UdeM",
+"Montréal",
+45.5056,
+-73.6138
+],
+[
+"Université du Québec à Rimouski",
+"Rimouski",
+48.4526,
+-68.5121
+],
+[
+"Université du Québec en Abitibi-Témiscamingue",
+"Rouyn-Noranda",
+48.2306,
+-79.0083
+],
+[
+"Bishop's University",
+"Sherbrooke",
+45.3629,
+-71.8457
+],
+[
+"Université de Sherbrooke",
+"Sherbrooke",
+45.3787,
+-71.9294
+],
+[
+"Université du Québec à Trois-Rivières",
+"Trois-Rivières",
+46.3477,
+-72.5768
+],
+[
+"Huron University College",
+"",
+43.009,
+-81.2777
+],
+[
+"University of Chongqing",
+"",
+29.5649,
+106.4681
+],
+[
+"Université de Suzhou",
+"Suzhou Shi",
+31.3032,
+120.6517
+],
+[
+"Ewha Womans University",
+"",
+37.5597,
+126.9455
+],
+[
+"Sogang University",
+"",
+37.5509,
+126.941
+],
+[
+"Albion College",
+"Albion",
+42.244,
+-84.7452
+],
+[
+"James Madison University",
+"Harrisonburg",
+38.4351,
+-78.8698
+],
+[
+"University of Michigan",
+"Dearborn",
+42.3176,
+-83.232
+],
+[
+"University of Georgetown",
+"Washington",
+38.9076,
+-77.0723
+],
+[
+"Centenary college of Louisiana",
+"Shreveport",
+32.4847,
+-93.7322
+],
+[
+"Meiji University",
+"Chiyoda City",
+35.6972,
+139.7615
+],
+[
+"Université Saint-Joseph",
+"Bayrut",
+33.8804,
+35.5143
+],
+[
+"Universili Sains Malaysia",
+"Gelugor",
+5.3559,
+100.3025
+],
+[
+"Universidad Politccnica Metropolitana de Hidalgo",
+"Tolcayuca",
+19.9458,
+-98.89
+],
+[
+"Universidad Popular Autonoma del Estado de Puebla",
+"Heroica Puebla de Zaragoza",
+19.0482,
+-98.2131
+],
+[
+"Pontificia Universidad Católica del Perú",
+"San Miguel",
+-12.0695,
+-77.0794
+],
+[
+"Universidad Ricardo Palma",
+"Santiago de Surco",
+-12.1318,
+-76.9796
+],
+[
+"Blagoveshchensk state pedagogical university",
+"Blagoveshchensk",
+50.2567,
+127.541
+],
+[
+"Ugra state University",
+"Khanty-Mansiysk",
+61.0014,
+69.0287
+],
+[
+"Ivan Franko National University of Lviv",
+"L'viv",
+49.8406,
+24.0225
+],
+[
+"St Petersbourg State University",
+"Sankt-Peterburg",
+59.9419,
+30.2989
+],
+[
+"National Chenk Kung university",
+"",
+22.9988,
+120.2195
+],
+[
+"Wenzao ursuline university",
+"",
+22.6703,
+120.3191
+],
+[
+"T.U Chemnitz",
+"Chemnitz",
+50.8392,
+12.9275
+],
+[
+"Universität Hamburg",
+"Hambourg",
+53.5666,
+9.9846
+],
+[
+"Universitât Potsdam",
+"Potsdam",
+52.401,
+13.0119
+],
+[
+"Duale Hochschule Baden-Württemberg Stuttgart",
+"Stuttgart",
+48.7823,
+9.1762
+],
+[
+"South-West University",
+"Blagoevgrad",
+42.0185,
+23.0774
+],
+[
+"Plovdivski Universitet 'Paisii Hilendarski'",
+"Plovdiv",
+42.1367,
+24.7501
+],
+[
+"Sofiiski Universitet ’Sveti Kliment Ohridski'",
+"Sofia",
+42.6958,
+23.3216
+],
+[
+"Tehnicheski Universitet Sofia",
+"Sofia",
+42.6576,
+23.3593
+],
+[
+"Georgi Rakovski Military Academy",
+"Sofia",
+42.6914,
+23.3472
+],
+[
+"Universidad del Pais Vasco",
+"Leioa",
+43.3309,
+-2.9679
+],
+[
+"Universidad Pùblica de Navarra",
+"Pampelune",
+42.8006,
+-1.6368
+],
+[
+"Universitât de les llles Balears",
+"Palma",
+39.6412,
+2.6456
+],
+[
+"Université degli Studi di Padova",
+"Padova",
+45.399,
+11.8795
+],
+[
+"Latvijas Universitâte",
+"Rīga",
+56.9501,
+24.0592
+],
+[
+"Akademia Ekonomiczna w Krakowie",
+"Kraków",
+50.0686,
+19.9551
+],
+[
+"Univerzita Mateja Bela",
+"Kraków",
+48.7449,
+19.1463
+],
+[
+"Ekonomickâ Univerzita v Bratislave",
+"",
+48.1258,
+17.1332
+],
+[
+"Jan Albrecht Music and Art Academy Banská Štiavnica",
+"Banská Štiavnica",
+48.4496,
+18.9087
+],
+[
+"Hôgskolan i Skovde",
+"",
+58.3941,
+13.8535
+],
+[
+"Haute Ecole de Gestion",
+"Carouge",
+46.1756,
+6.1392
+],
+[
+"Zürcher Hochschule für Angewandte Wissenschaften",
+"Zürich",
+47.3902,
+8.5117
+]
+]
+}
