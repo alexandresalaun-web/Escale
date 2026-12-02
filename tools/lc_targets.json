@@ -1,1 +1,12 @@
-{"macao":"https://livingcost.org/cost/china/macau"}
+{
+"kristiansand": "https://livingcost.org/cost/norway/kristiansand",
+"krems": "https://livingcost.org/cost/austria/krems-an-der-donau",
+"birmingham": "https://livingcost.org/cost/united-kingdom/eng/birmingham",
+"leipzig": "https://livingcost.org/cost/germany/sn/leipzig",
+"lund": "https://livingcost.org/cost/sweden/lund",
+"trondheim": "https://livingcost.org/cost/norway/trondheim",
+"graz": "https://livingcost.org/cost/austria/graz",
+"galway": "https://livingcost.org/cost/ireland/galway",
+"poznan": "https://livingcost.org/cost/poland/poznan",
+"newcastle": "https://livingcost.org/cost/united-kingdom/eng/newcastle-upon-tyne"
+}
