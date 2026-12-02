@@ -1,0 +1,892 @@
+[
+[
+"barcelone",
+"EADA Business School",
+[
+41.39047,
+2.15619,
+"school",
+"Eada business school Barcelona, Carrer de Provença, l'Antiga Esquerra "
+]
+],
+[
+"boston",
+"Bentley University",
+[
+42.38342,
+-71.22259,
+"university",
+"Bentley University, 175, Forest Street, Waltham, Middlesex County, Mas"
+]
+],
+[
+"rio",
+"UERJ",
+[
+-22.91117,
+-43.23578,
+"university",
+"Universidade do Estado do Rio de Janeiro - Campus Maracanã, 524, Rua S"
+]
+],
+[
+"lima",
+"Universidad Nacional Mayor de San Marcos",
+[
+-11.95464,
+-76.98747,
+"university",
+"Universidad Nacional Mayor de San Marcos, Jirón General Orbegoso, Proy"
+]
+],
+[
+"barcelone",
+"Universitat Abat Oliba CEU",
+[
+41.41,
+2.12669,
+"university",
+"Universitat Abat Oliba CEU, Ronda de Dalt, la Bonanova, Sant Gervasi -"
+]
+],
+[
+"madrid",
+"Universidad CEU San Pablo",
+[
+40.39991,
+-3.83592,
+"university",
+"Universidad CEU San Pablo, Paseo de los Ciruelos, Montepríncipe, Urban"
+]
+],
+[
+"prague",
+"Anglo-American University",
+null
+],
+[
+"lisbonne",
+"Universidade Lusíada de Lisboa",
+[
+38.69873,
+-9.19248,
+"university",
+"Universidade Lusíada de Lisboa, Rua Pinto Ferreira, Junqueira, Belém, "
+]
+],
+[
+"tunis",
+"IHET, Institut des Hautes Études de Tunis",
+[
+36.86228,
+10.33781,
+"university",
+"معهد الدراسات العليا التجارية بقرطاج, Rue El Kiddis Siprianis, أميلكار"
+]
+],
+[
+"seoul",
+"Ajou University",
+[
+37.283,
+127.04538,
+"university",
+"Ajou University, 206, World cup-ro, Uman-dong, 팔달구, Suwon-si, Gyeonggi"
+]
+],
+[
+"bangalore",
+"IBMR Business School",
+null
+],
+[
+"osaka",
+"Kansai Gaidai University",
+[
+34.82403,
+135.66483,
+"university",
+"Kansai Gaidai University Nakamiya Campus, Sugitanoguchi Kinya Line, Na"
+]
+],
+[
+"seoul",
+"Soongsil University",
+[
+37.4963,
+126.95672,
+"university",
+"Soongsil University, 369, Sangdo-ro, Sangdo 1(il)-dong, Dongjak-gu, Se"
+]
+],
+[
+"bruxelles",
+"EPHEC",
+[
+50.85001,
+4.44843,
+"college",
+"EPHEC, Avenue Konrad Adenauer - Konrad Adenauerlaan, Kapelleveld, Wolu"
+]
+],
+[
+"budapest",
+"Budapest Business University (BGE)",
+[
+47.50862,
+19.05376,
+"university",
+"Budapest Business School, 29-31, Markó utca, Lipótváros, 5th district,"
+]
+],
+[
+"shanghai",
+"Donghua University",
+[
+31.20622,
+121.41055,
+"university",
+"Donghua University, Xinhua Road, Tianshanlu, Fahua, Changning District"
+]
+],
+[
+"shanghai",
+"Shanghai Normal University",
+[
+31.16317,
+121.41212,
+"university",
+"Shanghai Normal University (Xuhui Campus), 学思西路, Kangjian Xincun, Xuhu"
+]
+],
+[
+"shanghai",
+"SUIBE",
+null
+],
+[
+"copenhague",
+"Roskilde University",
+[
+55.65271,
+12.13933,
+"university",
+"Roskilde Universitet, Universitetsvej, Trekroner, Roskilde, Roskilde M"
+]
+],
+[
+"budapest",
+"Budapest Metropolitan University",
+[
+47.50668,
+19.13477,
+"university",
+"Budapest Metropolitan University, 1-9, Nagy Lajos király útja, Nagy La"
+]
+],
+[
+"bangalore",
+"St Joseph's Institute of Management",
+[
+12.97252,
+77.61306,
+"college",
+"St. Joseph's Institute of Management, Primrose Road, Craig Park Layout"
+]
+],
+[
+"milan",
+"LIUC Università Cattaneo",
+[
+45.61258,
+8.9016,
+"university",
+"LIUC - Università Carlo Cattaneo, 22, Corso Giacomo Matteotti, Castegn"
+]
+],
+[
+"prague",
+"Czech University of Life Sciences",
+null
+],
+[
+"istanbul",
+"Istanbul Commerce University",
+null
+],
+[
+"saopaulo",
+"FIA Business School",
+null
+],
+[
+"saopaulo",
+"Universidade Nove de Julho",
+[
+-23.65331,
+-46.71167,
+"university",
+"Centro Universitário Nove de Julho - Uninove, 389, Rua Amador Bueno, S"
+]
+],
+[
+"shanghai",
+"Shanghai International Studies University",
+[
+31.27892,
+121.47816,
+"university",
+"Shanghai International Studies University, 550, West Dalian Road, Ouya"
+]
+],
+[
+"bangkok",
+"Bangkok University",
+[
+13.7112,
+100.58303,
+"bus_stop",
+"Bangkok University (Gate 2), Kluai Nam Thai Road, Phra Khanong Subdist"
+]
+],
+[
+"quebec",
+"ENAP",
+[
+46.81386,
+-71.22243,
+"university",
+"École nationale d’administration publique, 555, Boulevard Charest Est,"
+]
+],
+[
+"kualalumpur",
+"Universiti Kuala Lumpur (UniKL)",
+[
+3.15933,
+101.70131,
+"university",
+"Universiti Kuala Lumpur, 1016, Jalan Sultan Ismail, Kampung Hujung Pas"
+]
+],
+[
+"bruxelles",
+"UC Leuven-Limburg",
+[
+50.87914,
+4.71508,
+"university",
+"UC Leuven-Limburg Campus Comenius, 60, Tiensevest, Mussenbuurt, Leuven"
+]
+],
+[
+"istanbul",
+"Yıldız Technical University",
+[
+41.05224,
+29.01053,
+"university",
+"Yıldız Technical University, Barbaros Bulvarı, Dikilitaş Mahallesi, Se"
+]
+],
+[
+"sydney",
+"Western Sydney University",
+[
+-34.06543,
+150.79325,
+"board",
+"Western Sydney University, University Drive, Sydney, New South Wales, "
+]
+],
+[
+"casablanca",
+"HEM Business School",
+null
+],
+[
+"kualalumpur",
+"Monash University Malaysia",
+[
+3.06392,
+101.60078,
+"university",
+"Monash University Malaysia, Persiaran Tasik Barat, PJS 11, Sunway City"
+]
+],
+[
+"taipei",
+"Tamkang University",
+[
+25.17498,
+121.45035,
+"university",
+"Tamkang University, 151, 英專路, Zhongxing Village, Tamsui District, 滬尾, "
+]
+],
+[
+"madrid",
+"Universidad de Alcalá",
+[
+40.48233,
+-3.36307,
+"university",
+"Colegio Mayor de San Ildefonso, Calle de San Pedro y San Pablo, Veneci"
+]
+],
+[
+"londres",
+"University of Hertfordshire",
+[
+51.75174,
+-0.23905,
+"university",
+"University of Hertfordshire, Roberts Way, Hilltop, South Hatfield, Hat"
+]
+],
+[
+"buenosaires",
+"Pontificia Universidad Católica Argentina (UCA)",
+null
+],
+[
+"buenosaires",
+"Universidad Nacional de San Martín (UNSAM)",
+[
+-34.58027,
+-58.52386,
+"university",
+"UNSAM - Campus Miguelete, 1405, 79 - 25 de Mayo, Villa Piaggio, Villa "
+]
+],
+[
+"mexico",
+"Universidad Iberoamericana",
+[
+19.36974,
+-99.26379,
+"university",
+"Universidad Iberoamericana, Prolongación Vasco de Quiroga, Santa Fe Cu"
+]
+],
+[
+"bangalore",
+"Acharya Institutes",
+null
+],
+[
+"berlin",
+"HTW Berlin",
+[
+52.45471,
+13.52631,
+"garden",
+"Urban Garden HTW Berlin, Oberschöneweide, Treptow-Köpenick, Berlin, Ge"
+]
+],
+[
+"vienne",
+"BOKU University",
+[
+48.23732,
+16.33271,
+"university",
+"BOKU Vienna, Türkenschanze, Borkowskigasse, Katastralgemeinde Oberdöbl"
+]
+],
+[
+"seoul",
+"Kyonggi University",
+[
+37.30139,
+127.03656,
+"university",
+"Kyonggi University, 154-42, Gwanggyosan-ro, Yeonmu-dong, Jangan-gu, Su"
+]
+],
+[
+"seoul",
+"Inha University",
+[
+37.44944,
+126.65344,
+"university",
+"Inha University, Inha-ro 47beon-gil, Yonghyeon-dong, Yonghyeon 1(il)·4"
+]
+],
+[
+"newyork",
+"Lehman College (CUNY)",
+[
+40.87228,
+-73.89489,
+"university",
+"Lehman College, 250, Bedford Park Boulevard West, Bedford Park, The Br"
+]
+],
+[
+"osaka",
+"Kindai University",
+[
+34.65173,
+135.59132,
+"university",
+"Kindai university, 近大前商店街, Kowakae 4-chome, Higashiōsaka, Osaka Prefec"
+]
+],
+[
+"osaka",
+"Kwansei Gakuin University",
+[
+34.76881,
+135.34691,
+"university",
+"Kwansei Gakuin University, Gakuenhanadori, Kamikotoen 2-chome, Nishino"
+]
+],
+[
+"hsinchu",
+"National Central University",
+[
+24.96844,
+121.19155,
+"university",
+"National Central University, 300, Jhongda Road, Dingsankwaicuo, Wuquan"
+]
+],
+[
+"bangkok",
+"Ramkhamhaeng University",
+[
+13.7562,
+100.61745,
+"university",
+"Ramkhamhaeng University (Hua Mak), Ramkhamhaeng Road, Hua Mak Subdistr"
+]
+],
+[
+"istanbul",
+"Yeditepe University",
+[
+40.97134,
+29.1506,
+"university",
+"Yeditepe Üniversitesi, Karanfil Sokağı, İnönü Mahallesi, Ataşehir, Ist"
+]
+],
+[
+"istanbul",
+"Istanbul Okan University",
+[
+40.95186,
+29.39041,
+"university",
+"Okan Üniversitesi, Ballıca Yolu Caddesi, Tepeören Mahallesi, Tuzla, Is"
+]
+],
+[
+"londres",
+"University of Roehampton",
+[
+51.44853,
+-0.24401,
+"university",
+"Roehampton University, Aubyn Square, Roehampton, London Borough of Wan"
+]
+],
+[
+"saopaulo",
+"FAAP",
+[
+-23.54511,
+-46.66294,
+"university",
+"Fundação Armando Alvares Penteado, 903, Rua Alagoas, Higienópolis, Con"
+]
+],
+[
+"tokyo",
+"Meiji Gakuin University",
+[
+35.63759,
+139.73073,
+"university",
+"Meiji Gakuin University, Sakurada-dori, Takanawa 1, Takanawa, Minato, "
+]
+],
+[
+"berlin",
+"Berliner Hochschule für Technik (BHT)",
+[
+52.54428,
+13.35313,
+"university",
+"Berliner Hochschule für Technik, Limburger Straße, Brüsseler Kiez, Wed"
+]
+],
+[
+"bruxelles",
+"UCLouvain Saint-Louis Bruxelles",
+[
+50.85347,
+4.36113,
+"university",
+"UCLouvain Saint-Louis, Boulevard du Jardin Botanique - Kruidtuinlaan, "
+]
+],
+[
+"madrid",
+"ESERP Business School",
+[
+40.45878,
+-3.67536,
+"school",
+"ESERP Madrid Business School, 9, Calle de Costa Rica, Nueva España, Ch"
+]
+],
+[
+"londres",
+"London Metropolitan University",
+[
+51.51738,
+-0.08835,
+"yes",
+"London Metropolitan University, 74, London Wall, Leadenhall Market, Mo"
+]
+],
+[
+"tunis",
+"Paris Dauphine-PSL Tunis",
+null
+],
+[
+"istanbul",
+"Maltepe University",
+[
+40.95983,
+29.18633,
+"university",
+"T.C. Maltepe Üniversitesi, Süreyya İlmen Paşa Caddesi, Büyükbakkalköy "
+]
+],
+[
+"rio",
+"Universidade Federal Fluminense (UFF)",
+[
+-22.53236,
+-43.20762,
+"university",
+"Universidade Federal Fluminense, Rua Domingos Silverio, Independência,"
+]
+],
+[
+"pekin",
+"Capital University of Economics and Business",
+[
+39.841,
+116.31127,
+"university",
+"Capital University of Economics and Business, 121号, Boyuan Road, Xincu"
+]
+],
+[
+"seoul",
+"University of Seoul",
+[
+37.58304,
+127.05919,
+"university",
+"University of Seoul, 163, Seoulsiripdae-ro, Jeonnong-dong, Jeonnong 2("
+]
+],
+[
+"seoul",
+"Chung-Ang University",
+[
+37.50802,
+126.96127,
+"bus_stop",
+"Chung-Ang University, Heukseok-ro, Heukseok-dong, Dongjak District, Do"
+]
+],
+[
+"tokyo",
+"Soka University",
+[
+35.83969,
+139.79488,
+"university",
+"Dokkyo University, グランド通り, 松原三丁目, 学園町, Soka, Saitama Prefecture, 340-0"
+]
+],
+[
+"lima",
+"Universidad Científica del Sur",
+[
+-12.22269,
+-76.97688,
+"university",
+"Universidad Científica del Sur, Km. 19, Carretera Panamericana Sur, Vi"
+]
+],
+[
+"dublin",
+"Maynooth University",
+[
+53.38206,
+-6.59881,
+"bus_stop",
+"Maynooth University, Kilcock Road, Maynooth ED, The Municipal District"
+]
+],
+[
+"istanbul",
+"Istanbul Aydın University",
+[
+40.99044,
+28.79684,
+"university",
+"Istanbul Aydin University, 38, 1. İnönü Caddesi, Beşyol Mahallesi, Küç"
+]
+],
+[
+"vienne",
+"FHWien der WKW",
+[
+48.22633,
+16.34907,
+"university",
+"FHWien der WKW, 97, Währinger Gürtel, Katastralgemeinde Währing, Währi"
+]
+],
+[
+"helsinki",
+"Haaga-Helia University of Applied Sciences",
+null
+],
+[
+"milan",
+"Università IULM",
+[
+45.44204,
+9.16259,
+"university",
+"IULM, Via Santander, San Cristoforo, Municipio 6, Milan, Lombardy, 201"
+]
+],
+[
+"casablanca",
+"ENCG Casablanca",
+[
+33.59293,
+-7.53269,
+"university",
+"ENCG Casablanca, Route des Chaux et Ciments, Aïn Sebaâ, Préfecture d'a"
+]
+],
+[
+"lima",
+"Universidad Ricardo Palma",
+[
+-12.13228,
+-76.9801,
+"university",
+"Ricardo Palma University, 5540, Alfredo Benavides Avenue, Urb. Las Gar"
+]
+],
+[
+"berlin",
+"Universität Potsdam",
+[
+52.40144,
+13.00879,
+"university",
+"Universität Potsdam: Campus I - Am Neuen Palais, 10, Am Neuen Palais, "
+]
+],
+[
+"newyork",
+"Brooklyn College (CUNY)",
+[
+40.63104,
+-73.95201,
+"university",
+"Brooklyn College, 2900, Bedford Avenue, Brooklyn, Kings County, New Yo"
+]
+],
+[
+"buenosaires",
+"Universidad de Belgrano",
+[
+-34.56387,
+-58.44385,
+"university",
+"Universidad de Belgrano, 1837, Zabala, Belgrano, Buenos Aires, Comuna "
+]
+],
+[
+"lisbonne",
+"Universidade Lusófona",
+[
+38.76,
+-9.15777,
+"subway_entrance",
+"Faculdade de Ciências; Universidade Lusófona, Interface Campo Grande, "
+]
+],
+[
+"prague",
+"University of Chemistry and Technology",
+[
+50.10222,
+14.39063,
+"university",
+"University of Chemistry and Technology in Prague, Technická, Ořechovka"
+]
+],
+[
+"seoul",
+"Myongji University",
+[
+37.23812,
+127.19016,
+"stop",
+"Myongji University, Geumhak-ro, Yeokbuk-dong, Cheoin-gu, Yongin-si, Gy"
+]
+],
+[
+"hochiminh",
+"University of Economics and Finance (UEF)",
+null
+],
+[
+"berlin",
+"SRH Berlin University of Applied Sciences",
+null
+],
+[
+"barcelone",
+"ESERP Business School",
+null
+],
+[
+"madrid",
+"Universidad Villanueva",
+[
+40.49601,
+-3.70194,
+"university",
+"Universidad Villanueva (Edificio A), 2, Calle de la Costa Brava, Miras"
+]
+],
+[
+"prague",
+"Metropolitan University Prague",
+[
+50.06897,
+14.49835,
+"university",
+"Metropolitan University of Prague, 900/10, Dubečská, Strašnice, Praha "
+]
+],
+[
+"santiago",
+"Universidad Mayor",
+[
+-33.44828,
+-70.6674,
+"university",
+"Universidad Mayor, 2240, Avenida Libertador Bernardo O'Higgins, Santia"
+]
+],
+[
+"seoul",
+"The Catholic University of Korea",
+null
+],
+[
+"tokyo",
+"Gakushuin University",
+[
+35.71881,
+139.7096,
+"university",
+"Gakushuin Schools, Meiji Street, Takada 2, Takada, Toshima, Tokyo, 171"
+]
+],
+[
+"cracovie",
+"Józef Tischner European University",
+null
+],
+[
+"tokyo",
+"Rikkyo University",
+[
+35.73008,
+139.70293,
+"university",
+"Saint Paul's University, Rikkyo-dori, Nishi Ikebukuro 3, Nishi-Ikebuku"
+]
+],
+[
+"buenosaires",
+"Universidad de Palermo",
+[
+-34.59724,
+-58.4161,
+"university",
+"Universidad de Palermo, 1050, Mario Bravo, Palermo, Buenos Aires, Comu"
+]
+],
+[
+"seoul",
+"Sookmyung Women's University",
+[
+37.54429,
+126.96523,
+"university",
+"Sookmyung Women's University, Hyochangwon-ro 86-gil, Cheongpa-dong 2-g"
+]
+],
+[
+"boston",
+"Brandeis University",
+[
+42.36651,
+-71.25802,
+"university",
+"Brandeis University, 415, South Street, Angleside, Waltham, Middlesex "
+]
+],
+[
+"boston",
+"University of Massachusetts Boston",
+[
+42.31407,
+-71.03871,
+"university",
+"University of Massachusetts Boston, 150, Mount Vernon Street, Dorchest"
+]
+],
+[
+"dublin",
+"Griffith College Dublin",
+[
+53.33065,
+-6.27824,
+"college",
+"Griffith College Dublin, Greenville Terrace, Merchants Quay E ED, Dubl"
+]
+],
+[
+"londres",
+"University of Westminster",
+[
+51.52091,
+-0.14007,
+"university",
+"University of Westminster, 115, New Cavendish Street, East Marylebone,"
+]
+]
+]
