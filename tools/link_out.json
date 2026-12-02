@@ -1,5351 +1,1213 @@
 {
-"https://sem.tongji.edu.cn/semen/": {
+"https://www.voas.fi/en/": {
 "s": 200,
-"final": "https://sem.tongji.edu.cn/semen/",
+"final": "https://voas.fi/en/",
 "where": [
-"shanghai/uni0"
+"x"
 ]
 },
-"https://www.fudan.edu.cn/en/": {
+"https://www.loas.fi/en/": {
 "s": 200,
-"final": "https://www.fudan.edu.cn/en/",
+"final": "https://www.loas.fi/en",
 "where": [
-"shanghai/uni1"
+"x"
 ]
 },
-"https://en.acem.sjtu.edu.cn/": {
+"https://ingatlan.com": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.thebeijinger.com/classifieds": {
+"s": 200,
+"final": "https://www.thebeijinger.com/classifieds",
+"where": [
+"x"
+]
+},
+"https://www.trademe.co.nz/a/property": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.facebook.com/groups/": {
+"s": 400,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.encuentra24.com/costa-rica-es": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.idealista.com": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.movetia.ch": {
+"s": 200,
+"final": "https://movetia.ch/",
+"where": [
+"x"
+]
+},
+"https://www.portalinmobiliario.com": {
+"s": 200,
+"final": "https://www.portalinmobiliario.com/gz/account-verification?go=https%3A%2F%2Fwww.portalinmobiliario.com%2F&tid=41d4d0f8-c9cd-4874-841f-9f7f356b99ff",
+"where": [
+"x"
+]
+},
+"https://www.idealista.it": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.lunduniversity.lu.se/lucat/group/v1000210": {
+"s": 200,
+"final": "https://www.lunduniversity.lu.se/lucat/group/v1000210",
+"where": [
+"x"
+]
+},
+"https://www.willhaben.at": {
+"s": 200,
+"final": "https://www.willhaben.at/iad",
+"where": [
+"x"
+]
+},
+"https://chicago.craigslist.org": {
+"s": 200,
+"final": "https://www.craigslist.org/area/chicago",
+"where": [
+"x"
+]
+},
+"https://compartodepa.com.mx": {
+"s": 200,
+"final": "https://www.roomgo.com.mx/",
+"where": [
+"x"
+]
+},
+"https://www.dadaroom.com": {
+"s": 404,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://losangeles.craigslist.org": {
+"s": 200,
+"final": "https://www.craigslist.org/area/losangeles",
+"where": [
+"x"
+]
+},
+"https://www.nehnutelnosti.sk": {
+"s": 200,
+"final": "https://www.nehnutelnosti.sk",
+"where": [
+"x"
+]
+},
+"https://www.immoweb.be": {
+"s": 200,
+"final": "https://www.immoweb.be/fr",
+"where": [
+"x"
+]
+},
+"https://sssb.se": {
+"s": 200,
+"final": "https://www.sssb.se/",
+"where": [
+"x"
+]
+},
+"https://www.compartodepto.cl": {
+"s": 200,
+"final": "https://www.compartodepto.net/",
+"where": [
+"x"
+]
+},
+"https://www.spareroom.co.uk": {
+"s": 200,
+"final": "https://www.spareroom.co.uk",
+"where": [
+"x"
+]
+},
+"https://cparis.cancilleria.gob.ar": {
 "s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
 "final": null,
 "where": [
-"shanghai/uni2"
+"x"
 ]
 },
-"https://www.shufe.edu.cn": {
+"https://www.avito.ma": {
 "s": 200,
-"final": "https://www.sufe.edu.cn/",
+"final": "https://www.avito.ma",
 "where": [
-"shanghai/uni3"
+"x"
 ]
 },
-"https://www.ecust.edu.cn": {
+"https://www.boligportal.dk/en/": {
 "s": 200,
-"final": "https://www.ecust.edu.cn",
+"final": "https://www.boligportal.dk/en/",
 "where": [
-"shanghai/uni4"
+"x"
 ]
 },
-"https://www.shu.edu.cn": {
-"s": 200,
-"final": "https://www.shu.edu.cn",
-"where": [
-"shanghai/uni5"
-]
-},
-"https://english.dhu.edu.cn": {
-"s": 200,
-"final": "https://english.dhu.edu.cn",
-"where": [
-"shanghai/uni6"
-]
-},
-"https://www.shnu.edu.cn": {
-"s": 200,
-"final": "https://www.shnu.edu.cn",
-"where": [
-"shanghai/uni7"
-]
-},
-"https://www.suibe.edu.cn": {
-"s": 200,
-"final": "https://www.suibe.edu.cn",
-"where": [
-"shanghai/uni8"
-]
-},
-"https://en.shisu.edu.cn": {
-"s": 200,
-"final": "https://en.shisu.edu.cn",
-"where": [
-"shanghai/uni9"
-]
-},
-"https://www.ceibs.edu": {
-"s": 200,
-"final": "https://www.ceibs.edu",
-"where": [
-"shanghai/uni10"
-]
-},
-"https://www.sbs.edu.cn": {
-"s": 200,
-"final": "https://www.sbs.edu.cn",
-"where": [
-"shanghai/uni11"
-]
-},
-"https://www.sem.tsinghua.edu.cn/en/": {
-"s": 200,
-"final": "https://www.sem.tsinghua.edu.cn/en/",
-"where": [
-"pekin/uni0"
-]
-},
-"https://en.gsm.pku.edu.cn/": {
-"s": "ERR URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail",
+"https://www.daft.ie": {
+"s": 403,
 "final": null,
 "where": [
-"pekin/uni1"
+"x"
 ]
 },
-"https://en.bfsu.edu.cn/": {
+"https://housing.oead.at": {
 "s": 200,
-"final": "https://en.bfsu.edu.cn/",
+"final": "https://www.oeadstudenthousing.at/en/",
 "where": [
-"pekin/uni2"
+"x"
 ]
 },
-"https://www.uibe.edu.cn": {
+"https://www.nepremicnine.net": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://hoas.fi": {
 "s": 200,
-"final": "https://www.uibe.edu.cn",
+"final": "https://hoas.fi",
 "where": [
-"pekin/uni3"
+"x"
 ]
 },
-"https://www.ruc.edu.cn": {
+"https://english.shanghai.gov.cn/en-ApplyforScholarships/index.html": {
 "s": 200,
-"final": "https://www.ruc.edu.cn",
+"final": "https://english.shanghai.gov.cn/en-ApplyforScholarships/index.html",
 "where": [
-"pekin/uni4"
+"x"
 ]
 },
-"https://www.bjtu.edu.cn": {
+"https://www.lamudi.com.ph": {
+"s": 401,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.places4students.com": {
+"s": 429,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.28hse.com/en": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.sit.no/en": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://depart.moe.edu.tw/FR/cp.aspx?n=64E60FC6E79D3AC7": {
+"s": 200,
+"final": "https://depart.moe.edu.tw/FR/cp.aspx?n=64E60FC6E79D3AC7",
+"where": [
+"x"
+]
+},
+"https://www.aruodas.lt": {
+"s": 200,
+"final": "https://www.aruodas.lt",
+"where": [
+"x"
+]
+},
+"https://www.buyrentkenya.com": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.visaforkorea.eu": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://flatmates.com.au": {
+"s": 429,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.boligportal.dk": {
+"s": 200,
+"final": "https://www.boligportal.dk",
+"where": [
+"x"
+]
+},
+"https://www.ss.com": {
+"s": 200,
+"final": "https://www.ss.com",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/philippines/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/philippines/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/nouvelle-zelande/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/nouvelle-zelande/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.storia.ro": {
+"s": 200,
+"final": "https://www.storia.ro",
+"where": [
+"x"
+]
+},
+"https://www.immobiliare.it": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.campuschina.org": {
+"s": 412,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.rightmove.co.uk": {
+"s": 200,
+"final": "https://www.rightmove.co.uk",
+"where": [
+"x"
+]
+},
+"https://www.imot.bg": {
+"s": 200,
+"final": "https://www.imot.bg",
+"where": [
+"x"
+]
+},
+"https://www.woko.ch": {
+"s": 200,
+"final": "https://www.woko.ch/home",
+"where": [
+"x"
+]
+},
+"https://www.visaforchina.cn/PAR2_FR/": {
+"s": 200,
+"final": "https://www.visaforchina.cn/",
+"where": [
+"x"
+]
+},
+"https://www.kangalou.com": {
+"s": 200,
+"final": "https://www.kangalou.com/fr/",
+"where": [
+"x"
+]
+},
+"https://www.propertyguru.com.sg": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://nha.chotot.com": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.fr.emb-japan.go.jp/itpr_fr/education.html": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/chili/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/chili/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.duwo.nl": {
+"s": 200,
+"final": "https://www.duwo.nl",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://sfbay.craigslist.org": {
+"s": 200,
+"final": "https://www.craigslist.org/area/sfbay",
+"where": [
+"x"
+]
+},
+"https://www.compartodepto.com.ar": {
+"s": "ERR URLError <urlopen error [Errno -3] Temporary failure in name resolution>",
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/turquie/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.spacious.hk": {
+"s": 200,
+"final": "https://www.spacious.hk/zh-tw/c/%E9%A6%99%E6%B8%AF",
+"where": [
+"x"
+]
+},
+"https://www.sio.no/en/housing": {
+"s": 200,
+"final": "https://www.sio.no/en/housing",
+"where": [
+"x"
+]
+},
+"https://www.listingsproject.com": {
+"s": 200,
+"final": "https://www.listingsproject.com",
+"where": [
+"x"
+]
+},
+"https://www.studyinjapan.go.jp/en/about/support-program.html": {
+"s": 200,
+"final": "https://www.studyinjapan.go.jp/en/about/support-program.html",
+"where": [
+"x"
+]
+},
+"https://www.studentenwerk-leipzig.de": {
+"s": 200,
+"final": "https://www.studentenwerk-leipzig.de",
+"where": [
+"x"
+]
+},
+"https://www.oakhouse.jp/eng/": {
+"s": 200,
+"final": "https://www.oakhouse.jp/eng",
+"where": [
+"x"
+]
+},
+"https://sammen.no/en": {
+"s": 200,
+"final": "https://sammen.no/en",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/afrique-du-sud/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/qatar/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/qatar/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/malaisie/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/malaisie/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.kotplanet.be": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://boston.craigslist.org": {
+"s": 200,
+"final": "https://www.craigslist.org/area/boston",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/indonesie/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/indonesie/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.quintoandar.com.br": {
+"s": 200,
+"final": "https://www.quintoandar.com.br",
+"where": [
+"x"
+]
+},
+"https://www.idealista.pt": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.stw.berlin": {
+"s": 200,
+"final": "https://www.stw.berlin",
+"where": [
+"x"
+]
+},
+"https://www.zigbang.com": {
+"s": 200,
+"final": "https://www.zigbang.com",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/suisse/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/suisse/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/tunisie/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/costa-rica/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/perou/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/perou/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://urbania.pe": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://agence.erasmusplus.fr": {
+"s": 200,
+"final": "https://agence.erasmusplus.fr",
+"where": [
+"x"
+]
+},
+"https://kamernet.nl/en": {
+"s": 200,
+"final": "https://kamernet.nl/en",
+"where": [
+"x"
+]
+},
+"https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785": {
+"s": 200,
+"final": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/colombie/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://koas.fi/en/": {
+"s": 200,
+"final": "https://www.koas.fi/en/",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/vietnam/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.studyinjapan.go.jp/fr/planning/immigration-procedures": {
+"s": 200,
+"final": "https://www.studyinjapan.go.jp/fr/planning/immigration-procedures/",
+"where": [
+"x"
+]
+},
+"https://www.pararius.com": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.oakhouse.jp/eng": {
+"s": 200,
+"final": "https://www.oakhouse.jp/eng",
+"where": [
+"x"
+]
+},
+"https://www.dabangapp.com": {
+"s": 200,
+"final": "https://www.dabangapp.com",
+"where": [
+"x"
+]
+},
+"https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.zillow.com/rentals": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://fulbright-france.org": {
+"s": 200,
+"final": "https://fulbright-france.org",
+"where": [
+"x"
+]
+},
+"https://www.roc-taiwan.org/fr/": {
+"s": 200,
+"final": "https://www.roc-taiwan.org/Embassy_Error/error-vpn_data_url.html",
+"where": [
+"x"
+]
+},
+"https://www.njuskalo.hr": {
+"s": 200,
+"final": "https://www.njuskalo.hr",
+"where": [
+"x"
+]
+},
+"https://vancouver.housing.ubc.ca": {
 "s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
 "final": null,
 "where": [
-"pekin/uni5"
+"x"
 ]
 },
-"https://www.buaa.edu.cn": {
+"https://www.ziroom.com": {
 "s": 200,
-"final": "https://www.buaa.edu.cn",
+"final": "https://www.ziroom.com",
 "where": [
-"pekin/uni6"
+"x"
 ]
 },
-"https://www.cueb.edu.cn": {
-"s": "ERR RemoteDisconnected Remote end closed connection without response",
-"final": null,
-"where": [
-"pekin/uni7"
-]
-},
-"https://www.cufe.edu.cn": {
+"https://www.tayara.tn": {
 "s": 200,
-"final": "https://www.cufe.edu.cn",
+"final": "https://www.tayara.tn",
 "where": [
-"pekin/uni8"
+"x"
 ]
 },
-"https://www.ckgsb.edu.cn": {
+"https://www.studyinkorea.go.kr/ko/plan/scholarship.do": {
 "s": 200,
-"final": "https://www.ckgsb.edu.cn",
+"final": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
 "where": [
-"pekin/uni9"
+"x"
 ]
 },
-"https://www.bipt.edu.cn": {
+"https://tys.fi/en/": {
 "s": 200,
-"final": "https://www.bipt.edu.cn",
+"final": "https://tys.fi/en/",
 "where": [
-"pekin/uni10"
+"x"
 ]
 },
-"https://www.bjut.edu.cn": {
+"https://dubai.dubizzle.com": {
 "s": 200,
-"final": "https://www.bjut.edu.cn",
+"final": "https://dubai.dubizzle.com",
 "where": [
-"pekin/uni11"
+"x"
 ]
 },
-"https://www.nthu.edu.tw": {
+"https://www.smartshanghai.com/housing/": {
 "s": 200,
-"final": "https://www.nthu.edu.tw",
+"final": "https://www.smartshanghai.com/housing/",
 "where": [
-"hsinchu/uni0"
+"x"
 ]
 },
-"https://www.nycu.edu.tw": {
+"https://english.beijing.gov.cn/studyinginbeijing/scholarshipapplications/": {
 "s": 200,
-"final": "https://www.nycu.edu.tw/nycu/ch/index",
+"final": "https://english.beijing.gov.cn/studyinginbeijing/scholarshipapplications/",
 "where": [
-"hsinchu/uni1"
+"x"
 ]
 },
-"https://www.ncu.edu.tw": {
-"s": 200,
-"final": "https://www.ncu.edu.tw",
-"where": [
-"hsinchu/uni2"
-]
-},
-"https://www.yzu.edu.tw": {
-"s": 200,
-"final": "https://www.yzu.edu.tw",
-"where": [
-"hsinchu/uni3"
-]
-},
-"https://www.cycu.edu.tw": {
-"s": 200,
-"final": "https://www.cycu.edu.tw",
-"where": [
-"hsinchu/uni4"
-]
-},
-"https://www.ntu.edu.tw": {
-"s": 200,
-"final": "https://www.ntu.edu.tw",
-"where": [
-"taipei/uni0"
-]
-},
-"https://www.nccu.edu.tw": {
-"s": 200,
-"final": "https://www.nccu.edu.tw",
-"where": [
-"taipei/uni1"
-]
-},
-"https://www.ntust.edu.tw": {
-"s": 200,
-"final": "https://www.ntust.edu.tw",
-"where": [
-"taipei/uni2"
-]
-},
-"https://www.ntpu.edu.tw": {
-"s": "ERR URLError <urlopen error timed out>",
-"final": null,
-"where": [
-"taipei/uni3"
-]
-},
-"https://www.ntnu.edu.tw": {
-"s": 200,
-"final": "https://www.ntnu.edu.tw",
-"where": [
-"taipei/uni4"
-]
-},
-"https://www.scu.edu.tw": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"taipei/uni5"
-]
-},
-"https://www.ntut.edu.tw": {
-"s": 200,
-"final": "https://www.ntut.edu.tw",
-"where": [
-"taipei/uni6"
-]
-},
-"https://www.tku.edu.tw": {
-"s": 200,
-"final": "https://www.tku.edu.tw",
-"where": [
-"taipei/uni7"
-]
-},
-"https://www.mcu.edu.tw": {
-"s": 200,
-"final": "https://web2.mcu.edu.tw/",
-"where": [
-"taipei/uni8"
-]
-},
-"https://www.cgu.edu.tw": {
-"s": 200,
-"final": "https://www.cgu.edu.tw",
-"where": [
-"taipei/uni9"
-]
-},
-"https://www.fju.edu.tw": {
-"s": 200,
-"final": "https://www.fju.edu.tw",
-"where": [
-"taipei/uni10"
-]
-},
-"https://www.yonsei.ac.kr": {
-"s": 200,
-"final": "https://www.yonsei.ac.kr/error.html",
-"where": [
-"seoul/uni0"
-]
-},
-"https://www.korea.edu": {
-"s": 200,
-"final": "https://www.korea.edu",
-"where": [
-"seoul/uni1"
-]
-},
-"https://en.snu.ac.kr": {
-"s": 200,
-"final": "https://en.snu.ac.kr/index.html",
-"where": [
-"seoul/uni2"
-]
-},
-"https://www.skku.edu": {
-"s": 200,
-"final": "https://www.skku.edu/skku/index.do",
-"where": [
-"seoul/uni3"
-]
-},
-"https://www.hanyang.ac.kr": {
+"https://www.daad-france.fr": {
 "s": 403,
 "final": null,
 "where": [
-"seoul/uni4"
+"x"
 ]
 },
-"https://www.sogang.ac.kr": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"seoul/uni5"
-]
-},
-"https://www.khu.ac.kr": {
+"https://mamikos.com": {
 "s": 200,
-"final": "https://www.khu.ac.kr/kor/user/main/view.do",
+"final": "https://mamikos.com",
 "where": [
-"seoul/uni6"
+"x"
 ]
 },
-"https://www.ewha.ac.kr": {
-"s": 200,
-"final": "https://www.ewha.ac.kr/ewha/index.do",
-"where": [
-"seoul/uni7"
-]
-},
-"https://en.sejong.ac.kr": {
-"s": 200,
-"final": "https://en.sejong.ac.kr/eng/index.do",
-"where": [
-"seoul/uni8"
-]
-},
-"https://www.dongguk.edu": {
-"s": 200,
-"final": "https://www.dongguk.edu/main",
-"where": [
-"seoul/uni9"
-]
-},
-"https://www.konkuk.ac.kr": {
-"s": 302,
-"final": null,
-"where": [
-"seoul/uni10"
-]
-},
-"https://www.ajou.ac.kr": {
-"s": "ERR URLError <urlopen error timed out>",
-"final": null,
-"where": [
-"seoul/uni11"
-]
-},
-"https://www.ssu.ac.kr": {
-"s": 200,
-"final": "https://ssu.ac.kr/",
-"where": [
-"seoul/uni12"
-]
-},
-"https://www.kyonggi.ac.kr": {
-"s": 200,
-"final": "https://www.kyonggi.ac.kr",
-"where": [
-"seoul/uni13"
-]
-},
-"https://www.inha.ac.kr": {
-"s": 200,
-"final": "https://www.inha.ac.kr",
-"where": [
-"seoul/uni14"
-]
-},
-"https://www.uos.ac.kr": {
-"s": 200,
-"final": "https://www.uos.ac.kr",
-"where": [
-"seoul/uni15"
-]
-},
-"https://neweng.cau.ac.kr": {
-"s": 200,
-"final": "https://neweng.cau.ac.kr/index.do",
-"where": [
-"seoul/uni16"
-]
-},
-"https://www.mju.ac.kr": {
-"s": 200,
-"final": "https://www.mju.ac.kr/sites/mjukr/intro/intro.html",
-"where": [
-"seoul/uni17"
-]
-},
-"https://www.catholic.ac.kr": {
-"s": 200,
-"final": "https://www.catholic.ac.kr:443/ko/index.do",
-"where": [
-"seoul/uni18"
-]
-},
-"https://www.sookmyung.ac.kr": {
-"s": 200,
-"final": "https://www.sookmyung.ac.kr:443/kr/index.do",
-"where": [
-"seoul/uni19"
-]
-},
-"https://www.hufs.ac.kr": {
-"s": 200,
-"final": "https://www.hufs.ac.kr/sites/hufs/index.html",
-"where": [
-"seoul/uni20"
-]
-},
-"https://business.kaist.ac.kr": {
-"s": 200,
-"final": "https://business.kaist.ac.kr",
-"where": [
-"seoul/uni21"
-]
-},
-"https://www.dankook.ac.kr": {
-"s": 200,
-"final": "https://www.dankook.ac.kr/web/kor/home",
-"where": [
-"seoul/uni22"
-]
-},
-"https://www.waseda.jp/top/en/": {
-"s": 200,
-"final": "https://www.waseda.jp/top/en/",
-"where": [
-"tokyo/uni0"
-]
-},
-"https://www.keio.ac.jp/en/": {
-"s": 200,
-"final": "https://www.keio.ac.jp/en/",
-"where": [
-"tokyo/uni1"
-]
-},
-"https://www.u-tokyo.ac.jp/en/": {
-"s": 200,
-"final": "https://www.u-tokyo.ac.jp/en/",
-"where": [
-"tokyo/uni2"
-]
-},
-"https://www.meiji.ac.jp": {
-"s": 200,
-"final": "https://www.meiji.ac.jp",
-"where": [
-"tokyo/uni3"
-]
-},
-"https://www.sophia.ac.jp": {
-"s": 200,
-"final": "https://www.sophia.ac.jp",
-"where": [
-"tokyo/uni4"
-]
-},
-"https://www.hit-u.ac.jp": {
-"s": 200,
-"final": "https://www.hit-u.ac.jp",
-"where": [
-"tokyo/uni5"
-]
-},
-"https://www.isct.ac.jp": {
-"s": 200,
-"final": "https://www.isct.ac.jp/en",
-"where": [
-"tokyo/uni6"
-]
-},
-"https://www.meijigakuin.ac.jp": {
-"s": 200,
-"final": "https://www.meijigakuin.ac.jp",
-"where": [
-"tokyo/uni7"
-]
-},
-"https://www.soka.ac.jp": {
+"https://streeteasy.com": {
 "s": 403,
 "final": null,
 "where": [
-"tokyo/uni8"
+"x"
 ]
 },
-"https://www.gakushuin.ac.jp": {
+"https://www.wg-gesucht.de": {
 "s": 200,
-"final": "https://www.gakushuin.ac.jp",
+"final": "https://www.wg-gesucht.de",
 "where": [
-"tokyo/uni9"
+"x"
 ]
 },
-"https://www.rikkyo.ac.jp": {
-"s": 200,
-"final": "https://www.rikkyo.ac.jp",
-"where": [
-"tokyo/uni10"
-]
-},
-"https://www.nihon-u.ac.jp": {
-"s": 200,
-"final": "https://www.nihon-u.ac.jp",
-"where": [
-"tokyo/uni11"
-]
-},
-"https://www.toyo.ac.jp": {
-"s": 200,
-"final": "https://www.toyo.ac.jp",
-"where": [
-"tokyo/uni12"
-]
-},
-"https://www.ynu.ac.jp": {
-"s": 200,
-"final": "https://www.ynu.ac.jp",
-"where": [
-"tokyo/uni13"
-]
-},
-"https://www.jiu.ac.jp": {
+"https://www.hipflat.co.th/en": {
 "s": 403,
 "final": null,
 "where": [
-"tokyo/uni14"
+"x"
 ]
 },
-"https://www.nus.edu.sg": {
+"https://www.blocket.se": {
 "s": 200,
-"final": "https://www.nus.edu.sg",
+"final": "https://www.blocket.se",
 "where": [
-"singapour/uni0"
+"x"
 ]
 },
-"https://www.smu.edu.sg": {
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/bresil/": {
 "s": 200,
-"final": "https://www.smu.edu.sg",
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bresil/dernieres-minutes-et-alertes",
 "where": [
-"singapour/uni1"
+"x"
 ]
 },
-"https://www.ntu.edu.sg": {
+"https://www.studierendenwerk-muenchen-oberbayern.de": {
 "s": 200,
-"final": "https://www.ntu.edu.sg",
+"final": "https://www.studierendenwerk-muenchen-oberbayern.de",
 "where": [
-"singapour/uni2"
+"x"
 ]
 },
-"https://www.sutd.edu.sg": {
+"https://www.591.com.tw": {
 "s": 200,
-"final": "https://www.sutd.edu.sg",
+"final": "https://www.591.com.tw/",
 "where": [
-"singapour/uni3"
+"x"
 ]
 },
-"https://www.jcu.edu.sg": {
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/emirats-arabes-unis/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/emirats-arabes-unis/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://www.olx.pl": {
+"s": 200,
+"final": "https://www.olx.pl",
+"where": [
+"x"
+]
+},
+"https://www.otodom.pl": {
+"s": 200,
+"final": "https://www.otodom.pl",
+"where": [
+"x"
+]
+},
+"https://www.kijiji.ca": {
+"s": 200,
+"final": "https://www.kijiji.ca",
+"where": [
+"x"
+]
+},
+"https://bostad.blocket.se": {
+"s": 429,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://housing.gaijinpot.com": {
+"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/inde/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/inde/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://inmuebles.mercadolibre.com.uy": {
+"s": 200,
+"final": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Finmuebles.mercadolibre.com.uy%2F&tid=9d5cc232-d2c8-4ddf-bdd6-510b31e2d373",
+"where": [
+"x"
+]
+},
+"https://depart.moe.edu.tw/FR/cp.aspx?n=4C5CC922FCBCE664": {
+"s": 200,
+"final": "https://depart.moe.edu.tw/FR/cp.aspx?n=4C5CC922FCBCE664",
+"where": [
+"x"
+]
+},
+"https://www.sahibinden.com": {
 "s": 403,
 "final": null,
 "where": [
-"singapour/uni4"
+"x"
 ]
 },
-"https://www.unimelb.edu.au": {
+"https://www.kv.ee": {
 "s": 403,
 "final": null,
 "where": [
-"melbourne/uni0"
+"x"
 ]
 },
-"https://www.monash.edu": {
+"https://www.domain.com.au/rent/": {
 "s": 403,
 "final": null,
 "where": [
-"melbourne/uni1"
+"x"
 ]
 },
-"https://www.rmit.edu.au": {
+"https://www.finn.no": {
 "s": 200,
-"final": "https://www.rmit.edu.au",
+"final": "https://www.finn.no",
 "where": [
-"melbourne/uni2"
+"x"
 ]
 },
-"https://www.latrobe.edu.au": {
+"https://www.wgzimmer.ch": {
+"s": 200,
+"final": "https://www.wgzimmer.ch/home.html",
+"where": [
+"x"
+]
+},
+"https://www.inmuebles24.com": {
 "s": 403,
 "final": null,
 "where": [
-"melbourne/uni3"
+"x"
 ]
 },
-"https://www.deakin.edu.au": {
+"https://www.ibilik.my": {
+"s": 200,
+"final": "https://www.ibilik.com/",
+"where": [
+"x"
+]
+},
+"https://www.studentbostader.se": {
+"s": 200,
+"final": "https://www.studentbostader.se",
+"where": [
+"x"
+]
+},
+"https://www.ecitizen.go.ke": {
 "s": 403,
 "final": null,
 "where": [
-"melbourne/uni4"
+"x"
 ]
 },
-"https://www.swinburne.edu.au": {
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/uruguay/": {
 "s": 200,
-"final": "https://www.swinburne.edu.au",
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/uruguay/dernieres-minutes-et-alertes",
 "where": [
-"melbourne/uni5"
+"x"
 ]
 },
-"https://www.vu.edu.au": {
-"s": 200,
-"final": "https://www.vu.edu.au",
-"where": [
-"melbourne/uni6"
-]
-},
-"https://www.unsw.edu.au": {
-"s": 200,
-"final": "https://www.unsw.edu.au",
-"where": [
-"sydney/uni0"
-]
-},
-"https://www.sydney.edu.au": {
-"s": 200,
-"final": "https://www.sydney.edu.au",
-"where": [
-"sydney/uni1"
-]
-},
-"https://www.uts.edu.au": {
-"s": 200,
-"final": "https://www.uts.edu.au",
-"where": [
-"sydney/uni2"
-]
-},
-"https://www.mq.edu.au": {
-"s": 200,
-"final": "https://www.mq.edu.au",
-"where": [
-"sydney/uni3"
-]
-},
-"https://www.westernsydney.edu.au": {
-"s": 200,
-"final": "https://www.westernsydney.edu.au",
-"where": [
-"sydney/uni4"
-]
-},
-"https://www.spjain.org": {
-"s": 200,
-"final": "https://www.spjain.org",
-"where": [
-"sydney/uni5"
-]
-},
-"https://www.acu.edu.au": {
+"https://www.zonaprop.com.ar": {
 "s": 403,
 "final": null,
 "where": [
-"sydney/uni6",
-"brisbane/uni3"
+"x"
 ]
 },
-"https://www.mcgill.ca": {
-"s": 200,
-"final": "https://www.mcgill.ca",
-"where": [
-"montreal/uni0"
-]
-},
-"https://www.hec.ca": {
-"s": 200,
-"final": "https://www.hec.ca",
-"where": [
-"montreal/uni1"
-]
-},
-"https://www.concordia.ca": {
-"s": 200,
-"final": "https://www.concordia.ca",
-"where": [
-"montreal/uni2"
-]
-},
-"https://uqam.ca": {
-"s": 200,
-"final": "https://uqam.ca",
-"where": [
-"montreal/uni3"
-]
-},
-"https://www.polymtl.ca": {
-"s": 200,
-"final": "https://www.polymtl.ca",
-"where": [
-"montreal/uni4"
-]
-},
-"https://www.etsmtl.ca": {
-"s": 200,
-"final": "https://www.etsmtl.ca",
-"where": [
-"montreal/uni5"
-]
-},
-"https://www.umontreal.ca": {
-"s": 200,
-"final": "https://www.umontreal.ca",
-"where": [
-"montreal/uni6"
-]
-},
-"https://www.sauder.ubc.ca": {
-"s": 200,
-"final": "https://www.sauder.ubc.ca",
-"where": [
-"vancouver/uni0"
-]
-},
-"https://www.sfu.ca": {
-"s": 200,
-"final": "https://www.sfu.ca",
-"where": [
-"vancouver/uni1"
-]
-},
-"https://www.fdu.edu": {
-"s": 200,
-"final": "https://www.fdu.edu",
-"where": [
-"vancouver/uni2"
-]
-},
-"https://www.columbia.edu": {
+"https://www.bazaraki.com": {
 "s": 403,
 "final": null,
 "where": [
-"newyork/uni0"
+"x"
 ]
 },
-"https://www.stern.nyu.edu": {
+"https://www.compartoapto.com": {
 "s": 200,
-"final": "https://www.stern.nyu.edu",
+"final": "https://www.compartoapto.com",
 "where": [
-"newyork/uni1"
+"x"
 ]
 },
-"https://www.baruch.cuny.edu": {
+"https://www.nobroker.in": {
 "s": 200,
-"final": "https://www.baruch.cuny.edu",
+"final": "https://www.nobroker.in",
 "where": [
-"newyork/uni2"
+"x"
 ]
 },
-"https://www.pace.edu": {
-"s": 200,
-"final": "https://www.pace.edu",
+"https://www.ddproperty.com/en": {
+"s": 403,
+"final": null,
 "where": [
-"newyork/uni3"
+"x"
 ]
 },
-"https://www.fordham.edu": {
+"https://housingfoundation.dk": {
 "s": 200,
-"final": "https://www.fordham.edu",
+"final": "https://housingfoundation.dk",
 "where": [
-"newyork/uni4"
+"x"
 ]
 },
-"https://www.lehman.edu": {
+"https://www.99.co/singapore": {
 "s": 200,
-"final": "https://www.lehman.edu",
+"final": "https://www.99.co/",
 "where": [
-"newyork/uni5"
+"x"
 ]
 },
-"https://www.brooklyn.cuny.edu": {
+"https://embamex.sre.gob.mx/francia/": {
 "s": 200,
-"final": "https://www.brooklyn.edu/",
+"final": "https://embamex.sre.gob.mx/francia/es/",
 "where": [
-"newyork/uni6"
+"x"
 ]
 },
-"https://www.hofstra.edu": {
+"https://www.spotahome.com": {
 "s": 200,
-"final": "https://www.hofstra.edu",
+"final": "https://www.spotahome.com",
 "where": [
-"newyork/uni7"
+"x"
 ]
 },
-"https://www.stevens.edu": {
+"https://housinganywhere.com": {
 "s": 200,
-"final": "https://www.stevens.edu",
+"final": "https://housinganywhere.com",
 "where": [
-"newyork/uni8"
+"x"
 ]
 },
-"https://www.itam.mx": {
-"s": 200,
-"final": "https://www.itam.mx",
+"https://www.rent.ie": {
+"s": 403,
+"final": null,
 "where": [
-"mexico/uni0"
+"x"
 ]
 },
-"https://www.unam.mx": {
+"https://www.uniplaces.com": {
 "s": 200,
-"final": "https://www.unam.mx",
+"final": "https://www.uniplaces.com/fr",
 "where": [
-"mexico/uni1"
+"x"
+]
+},
+"https://www.borderless-house.com": {
+"s": 200,
+"final": "https://www.borderless-house.com",
+"where": [
+"x"
+]
+},
+"https://www.fmel.ch": {
+"s": 200,
+"final": "https://www.fmel.ch",
+"where": [
+"x"
+]
+},
+"https://www.spitogatos.gr": {
+"s": 403,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.qatarliving.com": {
+"s": 200,
+"final": "https://www.qatarliving.com/en",
+"where": [
+"x"
+]
+},
+"https://badi.com": {
+"s": 200,
+"final": "https://badi.com",
+"where": [
+"x"
+]
+},
+"https://www.psoas.fi/en/": {
+"s": 200,
+"final": "https://www.psoas.fi/en/",
+"where": [
+"x"
+]
+},
+"https://www.sakura-house.com/en/": {
+"s": 520,
+"final": null,
+"where": [
+"x"
+]
+},
+"https://www.kotwebantwerpen.be": {
+"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
+"final": null,
+"where": [
+"x"
+]
+},
+"https://kamernet.nl": {
+"s": 200,
+"final": "https://kamernet.nl",
+"where": [
+"x"
+]
+},
+"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/chine/": {
+"s": 200,
+"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/chine/dernieres-minutes-et-alertes",
+"where": [
+"x"
+]
+},
+"https://vancouver.craigslist.org": {
+"s": 200,
+"final": "https://www.craigslist.org/area/vancouver",
+"where": [
+"x"
+]
+},
+"https://dauphine.psl.eu": {
+"s": 200,
+"final": "https://dauphine.psl.eu",
+"where": [
+"fix"
+]
+},
+"https://www.unibo.it/en": {
+"s": 200,
+"final": "https://www.unibo.it/en",
+"where": [
+"fix"
+]
+},
+"https://www.acg.edu": {
+"s": 200,
+"final": "https://www.acg.edu",
+"where": [
+"fix"
+]
+},
+"https://www.ucp.pt": {
+"s": 200,
+"final": "https://www.ucp.pt/pt-pt/homepage",
+"where": [
+"fix"
+]
+},
+"https://www.unavarra.es": {
+"s": 200,
+"final": "https://www.unavarra.es/home",
+"where": [
+"fix"
+]
+},
+"https://www.frankfurt-university.de": {
+"s": 200,
+"final": "https://www.frankfurt-university.de",
+"where": [
+"fix"
+]
+},
+"https://www.eal.dk": {
+"s": 200,
+"final": "https://www.ucl.dk/",
+"where": [
+"fix"
 ]
 },
 "https://tec.mx": {
 "s": 200,
 "final": "https://tec.mx/es",
 "where": [
-"mexico/uni2"
+"fix"
 ]
 },
-"https://www.anahuac.mx": {
+"https://www.pu.edu.tw": {
 "s": 200,
-"final": "https://www.anahuac.mx",
+"final": "https://www.pu.edu.tw",
 "where": [
-"mexico/uni3"
+"fix"
 ]
 },
-"https://lasalle.mx": {
+"https://www.hs-koblenz.de": {
 "s": 200,
-"final": "https://lasalle.mx",
+"final": "https://www.hs-koblenz.de/home",
 "where": [
-"mexico/uni4"
+"fix"
 ]
 },
-"https://www.ipn.mx": {
+"https://www.nkust.edu.tw": {
 "s": 200,
-"final": "https://www.ipn.mx",
+"final": "https://www.nkust.edu.tw",
 "where": [
-"mexico/uni5"
+"fix"
 ]
 },
-"https://ibero.mx": {
-"s": "ERR URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail",
-"final": null,
-"where": [
-"mexico/uni6"
-]
-},
-"https://www.up.edu.mx": {
-"s": 200,
-"final": "https://www.up.edu.mx",
-"where": [
-"mexico/uni7",
-"guadalajara/uni3"
-]
-},
-"https://www.ipade.mx": {
-"s": 200,
-"final": "https://www.ipade.mx",
-"where": [
-"mexico/uni8"
-]
-},
-"https://www.udla.edu.mx": {
-"s": "ERR URLError <urlopen error [Errno -3] Temporary failure in name resolution>",
-"final": null,
-"where": [
-"mexico/uni9"
-]
-},
-"https://www.ebc.mx": {
-"s": 200,
-"final": "https://www.ebc.mx",
-"where": [
-"mexico/uni10"
-]
-},
-"https://www.udesa.edu.ar": {
-"s": 403,
-"final": null,
-"where": [
-"buenosaires/uni0"
-]
-},
-"https://www.utdt.edu": {
-"s": 200,
-"final": "https://www.utdt.edu",
-"where": [
-"buenosaires/uni1"
-]
-},
-"https://www.uba.ar": {
-"s": 403,
-"final": null,
-"where": [
-"buenosaires/uni2"
-]
-},
-"https://ucema.edu.ar": {
-"s": 200,
-"final": "https://ucema.edu.ar",
-"where": [
-"buenosaires/uni3"
-]
-},
-"https://www.usal.edu.ar": {
-"s": 200,
-"final": "https://www.usal.edu.ar",
-"where": [
-"buenosaires/uni4"
-]
-},
-"https://www.itba.edu.ar": {
-"s": 200,
-"final": "https://www.itba.edu.ar",
-"where": [
-"buenosaires/uni5"
-]
-},
-"https://www.austral.edu.ar": {
-"s": 200,
-"final": "https://www.austral.edu.ar",
-"where": [
-"buenosaires/uni6"
-]
-},
-"https://www.uces.edu.ar": {
-"s": 200,
-"final": "https://www.uces.edu.ar",
-"where": [
-"buenosaires/uni7"
-]
-},
-"https://uca.edu.ar": {
-"s": 200,
-"final": "https://uca.edu.ar",
-"where": [
-"buenosaires/uni8"
-]
-},
-"https://www.unsam.edu.ar": {
-"s": 200,
-"final": "https://www.unsam.edu.ar",
-"where": [
-"buenosaires/uni9"
-]
-},
-"https://www.ub.edu.ar": {
-"s": 200,
-"final": "https://www.ub.edu.ar",
-"where": [
-"buenosaires/uni10"
-]
-},
-"https://www.palermo.edu": {
-"s": 200,
-"final": "https://www.palermo.edu",
-"where": [
-"buenosaires/uni11"
-]
-},
-"https://www.uade.edu.ar": {
-"s": "ERR URLError <urlopen error [Errno 104] Connection reset by peer>",
-"final": null,
-"where": [
-"buenosaires/uni12"
-]
-},
-"https://www.eseade.edu.ar": {
-"s": 200,
-"final": "https://www.eseade.edu.ar",
-"where": [
-"buenosaires/uni13"
-]
-},
-"https://www.hku.hk": {
-"s": 200,
-"final": "https://www.hku.hk",
-"where": [
-"hongkong/uni0"
-]
-},
-"https://hkust.edu.hk": {
-"s": 200,
-"final": "https://hkust.edu.hk",
-"where": [
-"hongkong/uni1"
-]
-},
-"https://www.cuhk.edu.hk": {
-"s": 200,
-"final": "https://www.cuhk.edu.hk",
-"where": [
-"hongkong/uni2"
-]
-},
-"https://www.polyu.edu.hk": {
-"s": 200,
-"final": "https://www.polyu.edu.hk",
-"where": [
-"hongkong/uni3"
-]
-},
-"https://www.cityu.edu.hk": {
-"s": 200,
-"final": "https://www.cityu.edu.hk",
-"where": [
-"hongkong/uni4"
-]
-},
-"https://www.hkbu.edu.hk": {
-"s": 200,
-"final": "https://www.hkbu.edu.hk",
-"where": [
-"hongkong/uni5"
-]
-},
-"https://www.ln.edu.hk": {
-"s": 200,
-"final": "https://www.ln.edu.hk",
-"where": [
-"hongkong/uni6"
-]
-},
-"https://www.hsu.edu.hk": {
-"s": 200,
-"final": "https://www.hsu.edu.hk/en/",
-"where": [
-"hongkong/uni7"
-]
-},
-"https://www.chula.ac.th/en/": {
-"s": 200,
-"final": "https://www.chula.ac.th/en/",
-"where": [
-"bangkok/uni0"
-]
-},
-"https://tu.ac.th/en": {
-"s": 200,
-"final": "https://tu.ac.th/en/",
-"where": [
-"bangkok/uni1"
-]
-},
-"https://muic.mahidol.ac.th": {
-"s": 403,
-"final": null,
-"where": [
-"bangkok/uni2"
-]
-},
-"https://www.ku.ac.th": {
-"s": 200,
-"final": "https://www.ku.ac.th/th",
-"where": [
-"bangkok/uni3"
-]
-},
-"https://www.utcc.ac.th": {
-"s": 200,
-"final": "https://www.utcc.ac.th",
-"where": [
-"bangkok/uni4"
-]
-},
-"https://www.kmutt.ac.th": {
-"s": 200,
-"final": "https://www.kmutt.ac.th",
-"where": [
-"bangkok/uni5"
-]
-},
-"https://www.bu.ac.th": {
-"s": 200,
-"final": "https://www.bu.ac.th/th",
-"where": [
-"bangkok/uni6"
-]
-},
-"https://www.ru.ac.th": {
-"s": 200,
-"final": "https://www.ru.ac.th",
-"where": [
-"bangkok/uni7"
-]
-},
-"https://www.ait.ac.th": {
-"s": 403,
-"final": null,
-"where": [
-"bangkok/uni8"
-]
-},
-"https://www.au.edu": {
-"s": 200,
-"final": "https://www.au.edu",
-"where": [
-"bangkok/uni9"
-]
-},
-"https://www.lse.ac.uk": {
-"s": 200,
-"final": "https://www.lse.ac.uk",
-"where": [
-"londres/uni0"
-]
-},
-"https://www.imperial.ac.uk": {
-"s": 200,
-"final": "https://www.imperial.ac.uk",
-"where": [
-"londres/uni1"
-]
-},
-"https://www.kcl.ac.uk": {
-"s": 200,
-"final": "https://www.kcl.ac.uk",
-"where": [
-"londres/uni2"
-]
-},
-"https://www.ucl.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"londres/uni3"
-]
-},
-"https://www.bayes.citystgeorges.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"londres/uni4"
-]
-},
-"https://www.brunel.ac.uk": {
-"s": 200,
-"final": "https://www.brunel.ac.uk",
-"where": [
-"londres/uni5"
-]
-},
-"https://www.kingston.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"londres/uni6"
-]
-},
-"https://www.herts.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"londres/uni7"
-]
-},
-"https://www.roehampton.ac.uk": {
-"s": 200,
-"final": "https://www.roehampton.ac.uk",
-"where": [
-"londres/uni8"
-]
-},
-"https://www.londonmet.ac.uk": {
-"s": 200,
-"final": "https://www.londonmet.ac.uk",
-"where": [
-"londres/uni9"
-]
-},
-"https://www.westminster.ac.uk": {
-"s": 200,
-"final": "https://www.westminster.ac.uk",
-"where": [
-"londres/uni10"
-]
-},
-"https://www.uel.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"londres/uni11"
-]
-},
-"https://www.london.edu": {
-"s": 200,
-"final": "https://www.london.edu",
-"where": [
-"londres/uni12"
-]
-},
-"https://www.regents.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"londres/uni13"
-]
-},
-"https://www.hult.edu": {
-"s": 200,
-"final": "https://www.hult.edu",
-"where": [
-"londres/uni14",
-"boston/uni10"
-]
-},
-"https://www.tcd.ie": {
-"s": 200,
-"final": "https://www.tcd.ie",
-"where": [
-"dublin/uni0"
-]
-},
-"https://www.smurfit.ucd.ie": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"dublin/uni1"
-]
-},
-"https://business.dcu.ie": {
-"s": 200,
-"final": "https://business.dcu.ie",
-"where": [
-"dublin/uni2"
-]
-},
-"https://www.tudublin.ie": {
-"s": 200,
-"final": "https://www.tudublin.ie",
-"where": [
-"dublin/uni3"
-]
-},
-"https://www.maynoothuniversity.ie": {
-"s": 200,
-"final": "https://www.maynoothuniversity.ie",
-"where": [
-"dublin/uni4"
-]
-},
-"https://www.griffith.ie": {
-"s": 200,
-"final": "https://www.griffith.ie",
-"where": [
-"dublin/uni5"
-]
-},
-"https://www.ncad.ie": {
-"s": 200,
-"final": "https://www.ncad.ie",
-"where": [
-"dublin/uni6"
-]
-},
-"https://www.novasbe.unl.pt": {
-"s": 200,
-"final": "https://www.novasbe.unl.pt/en/",
-"where": [
-"lisbonne/uni0"
-]
-},
-"https://www.clsbe.lisboa.ucp.pt": {
-"s": 200,
-"final": "https://www.clsbe.lisboa.ucp.pt",
-"where": [
-"lisbonne/uni1"
-]
-},
-"https://www.iseg.ulisboa.pt": {
-"s": 200,
-"final": "https://www.iseg.ulisboa.pt",
-"where": [
-"lisbonne/uni2"
-]
-},
-"https://www.iscte-iul.pt": {
-"s": 200,
-"final": "https://www.iscte-iul.pt",
-"where": [
-"lisbonne/uni3"
-]
-},
-"https://tecnico.ulisboa.pt": {
-"s": 200,
-"final": "https://tecnico.ulisboa.pt/pt/",
-"where": [
-"lisbonne/uni4"
-]
-},
-"https://www.lis.ulusiada.pt": {
-"s": 200,
-"final": "https://www.lis.ulusiada.pt",
-"where": [
-"lisbonne/uni5"
-]
-},
-"https://www.ulusofona.pt": {
-"s": 200,
-"final": "https://www.ulusofona.pt",
-"where": [
-"lisbonne/uni6"
-]
-},
-"https://esmt.berlin": {
-"s": 200,
-"final": "https://esmt.berlin",
-"where": [
-"berlin/uni0"
-]
-},
-"https://www.hu-berlin.de": {
-"s": 200,
-"final": "https://www.hu-berlin.de",
-"where": [
-"berlin/uni1"
-]
-},
-"https://www.fu-berlin.de": {
-"s": 200,
-"final": "https://www.fu-berlin.de",
-"where": [
-"berlin/uni2"
-]
-},
-"https://www.hwr-berlin.de": {
-"s": 200,
-"final": "https://www.hwr-berlin.de",
-"where": [
-"berlin/uni3"
-]
-},
-"https://www.tu.berlin": {
-"s": 200,
-"final": "https://www.tu.berlin",
-"where": [
-"berlin/uni4"
-]
-},
-"https://www.htw-berlin.de": {
-"s": 200,
-"final": "https://www.htw-berlin.de",
-"where": [
-"berlin/uni5"
-]
-},
-"https://www.bht-berlin.de": {
-"s": 200,
-"final": "https://www.bht-berlin.de",
-"where": [
-"berlin/uni6"
-]
-},
-"https://www.uni-potsdam.de": {
-"s": 200,
-"final": "https://www.uni-potsdam.de/de",
-"where": [
-"berlin/uni7"
-]
-},
-"https://www.srh-berlin.de": {
-"s": 200,
-"final": "https://www.srh-university.de/de/",
-"where": [
-"berlin/uni8"
-]
-},
-"https://www.hertie-school.org": {
-"s": 200,
-"final": "https://www.hertie-school.org/en/",
-"where": [
-"berlin/uni9"
-]
-},
-"https://www.esade.edu": {
-"s": 200,
-"final": "https://www.esade.edu/en",
-"where": [
-"barcelone/uni0"
-]
-},
-"https://www.upf.edu": {
-"s": 200,
-"final": "https://www.upf.edu",
-"where": [
-"barcelone/uni1"
-]
-},
-"https://www.iese.edu": {
-"s": 200,
-"final": "https://www.iese.edu",
-"where": [
-"barcelone/uni2"
-]
-},
-"https://www.iqs.edu": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"barcelone/uni3"
-]
-},
-"https://www.upc.edu": {
-"s": 200,
-"final": "https://www.upc.edu/ca",
-"where": [
-"barcelone/uni4"
-]
-},
-"https://www.uab.cat": {
-"s": 200,
-"final": "https://www.uab.cat",
-"where": [
-"barcelone/uni5"
-]
-},
-"https://www.ub.edu": {
-"s": 403,
-"final": null,
-"where": [
-"barcelone/uni6"
-]
-},
-"https://www.eada.edu": {
-"s": 200,
-"final": "https://www.eada.edu/es",
-"where": [
-"barcelone/uni7"
-]
-},
-"https://www.uaoceu.es": {
-"s": 200,
-"final": "https://www.uaoceu.es",
-"where": [
-"barcelone/uni8"
-]
-},
-"https://es.eserp.com": {
-"s": 200,
-"final": "https://es.eserp.com",
-"where": [
-"barcelone/uni9",
-"madrid/uni10"
-]
-},
-"https://www.salleurl.edu": {
-"s": 200,
-"final": "https://www.salleurl.edu/en",
-"where": [
-"barcelone/uni10"
-]
-},
-"https://www.esic.edu": {
-"s": 200,
-"final": "https://www.esic.edu",
-"where": [
-"barcelone/uni11",
-"madrid/uni6",
-"valence/uni3"
-]
-},
-"https://www.eae.es": {
-"s": 200,
-"final": "https://www.eae.es",
-"where": [
-"barcelone/uni12"
-]
-},
-"https://www.uva.nl": {
-"s": 200,
-"final": "https://www.uva.nl",
-"where": [
-"amsterdam/uni0"
-]
-},
-"https://vu.nl": {
-"s": 200,
-"final": "https://vu.nl/nl",
-"where": [
-"amsterdam/uni1"
-]
-},
-"https://www.hva.nl": {
-"s": 200,
-"final": "https://www.hva.nl",
-"where": [
-"amsterdam/uni2"
-]
-},
-"https://www.nyenrode.nl": {
-"s": 200,
-"final": "https://www.nyenrode.nl",
-"where": [
-"amsterdam/uni3"
-]
-},
-"https://www.cbs.dk": {
-"s": 200,
-"final": "https://www.cbs.dk",
-"where": [
-"copenhague/uni0"
-]
-},
-"https://www.ku.dk": {
-"s": 200,
-"final": "https://www.ku.dk",
-"where": [
-"copenhague/uni1"
-]
-},
-"https://www.dtu.dk": {
-"s": 200,
-"final": "https://www.dtu.dk",
-"where": [
-"copenhague/uni2"
-]
-},
-"https://ruc.dk": {
-"s": 200,
-"final": "https://ruc.dk",
-"where": [
-"copenhague/uni3"
-]
-},
-"https://www.cphbusiness.dk": {
-"s": 200,
-"final": "https://www.ek.dk/",
-"where": [
-"copenhague/uni4"
-]
-},
-"https://en.itu.dk": {
-"s": 200,
-"final": "https://en.itu.dk",
-"where": [
-"copenhague/uni5"
-]
-},
-"https://www.unibocconi.it": {
-"s": 200,
-"final": "https://www.unibocconi.it/it",
-"where": [
-"milan/uni0"
-]
-},
-"https://www.polimi.it": {
-"s": 200,
-"final": "https://www.polimi.it",
-"where": [
-"milan/uni1"
-]
-},
-"https://www.unicatt.it": {
-"s": 200,
-"final": "https://www.unicatt.it",
-"where": [
-"milan/uni2"
-]
-},
-"https://www.unimi.it": {
-"s": 200,
-"final": "https://www.unimi.it/it",
-"where": [
-"milan/uni3"
-]
-},
-"https://www.unimib.it": {
-"s": 200,
-"final": "https://www.unimib.it",
-"where": [
-"milan/uni4"
-]
-},
-"https://www.liuc.it": {
-"s": 200,
-"final": "https://www.liuc.it",
-"where": [
-"milan/uni5"
-]
-},
-"https://www.iulm.it": {
-"s": 200,
-"final": "https://www.iulm.it/it/home",
-"where": [
-"milan/uni6"
-]
-},
-"https://www.rotman.utoronto.ca": {
-"s": 200,
-"final": "https://www.rotman.utoronto.ca",
-"where": [
-"toronto/uni0"
-]
-},
-"https://schulich.yorku.ca": {
-"s": 200,
-"final": "https://schulich.yorku.ca",
-"where": [
-"toronto/uni1"
-]
-},
-"https://www.torontomu.ca": {
-"s": 200,
-"final": "https://www.torontomu.ca",
-"where": [
-"toronto/uni2"
-]
-},
-"https://haas.berkeley.edu": {
-"s": 200,
-"final": "https://haas.berkeley.edu",
-"where": [
-"sanfrancisco/uni0"
-]
-},
-"https://www.sfsu.edu": {
-"s": 403,
-"final": null,
-"where": [
-"sanfrancisco/uni1"
-]
-},
-"https://www.csueastbay.edu": {
-"s": 200,
-"final": "https://www.csueastbay.edu",
-"where": [
-"sanfrancisco/uni2"
-]
-},
-"https://www.anderson.ucla.edu": {
-"s": 200,
-"final": "https://www.anderson.ucla.edu",
-"where": [
-"losangeles/uni0"
-]
-},
-"https://www.marshall.usc.edu": {
-"s": 200,
-"final": "https://www.marshall.usc.edu",
-"where": [
-"losangeles/uni1"
-]
-},
-"https://www.fullerton.edu": {
-"s": 200,
-"final": "https://www.fullerton.edu",
-"where": [
-"losangeles/uni2"
-]
-},
-"https://www.csun.edu": {
-"s": 200,
-"final": "https://www.csun.edu",
-"where": [
-"losangeles/uni3"
-]
-},
-"https://www.csulb.edu": {
-"s": 200,
-"final": "https://www.csulb.edu",
-"where": [
-"losangeles/uni4"
-]
-},
-"https://www.bu.edu/questrom": {
-"s": 200,
-"final": "https://www.bu.edu/questrom/",
-"where": [
-"boston/uni0"
-]
-},
-"https://www.damore-mckim.northeastern.edu": {
-"s": 200,
-"final": "https://damore-mckim.northeastern.edu/",
-"where": [
-"boston/uni1"
-]
-},
-"https://www.bc.edu/carroll": {
-"s": 200,
-"final": "https://www.bc.edu/content/bc-web/schools/carroll-school",
-"where": [
-"boston/uni2"
-]
-},
-"https://www.bentley.edu": {
-"s": 200,
-"final": "https://www.bentley.edu",
-"where": [
-"boston/uni3"
-]
-},
-"https://www.brandeis.edu": {
-"s": 403,
-"final": null,
-"where": [
-"boston/uni4"
-]
-},
-"https://www.umb.edu": {
-"s": 200,
-"final": "https://www.umb.edu",
-"where": [
-"boston/uni5"
-]
-},
-"https://www.harvard.edu": {
-"s": 200,
-"final": "https://www.harvard.edu",
-"where": [
-"boston/uni6"
-]
-},
-"https://mitsloan.mit.edu": {
-"s": 200,
-"final": "https://mitsloan.mit.edu",
-"where": [
-"boston/uni7"
-]
-},
-"https://www.babson.edu": {
-"s": 200,
-"final": "https://www.babson.edu",
-"where": [
-"boston/uni8"
-]
-},
-"https://fletcher.tufts.edu": {
-"s": 200,
-"final": "https://fletcher.tufts.edu",
-"where": [
-"boston/uni9"
-]
-},
-"https://www.chicagobooth.edu": {
-"s": 200,
-"final": "https://www.chicagobooth.edu",
-"where": [
-"chicago/uni0"
-]
-},
-"https://www.kellogg.northwestern.edu": {
-"s": 200,
-"final": "https://www.kellogg.northwestern.edu",
-"where": [
-"chicago/uni1"
-]
-},
-"https://www.depaul.edu": {
-"s": 200,
-"final": "https://www.depaul.edu",
-"where": [
-"chicago/uni2"
-]
-},
-"https://www.dom.edu": {
-"s": 200,
-"final": "https://www.dom.edu",
-"where": [
-"chicago/uni3"
-]
-},
-"https://www.uc.cl": {
-"s": 200,
-"final": "https://www.uc.cl",
-"where": [
-"santiago/uni0"
-]
-},
-"https://www.uchile.cl": {
-"s": 200,
-"final": "https://uchile.cl/",
-"where": [
-"santiago/uni1"
-]
-},
-"https://www.uai.cl": {
-"s": 200,
-"final": "https://www.uai.cl",
-"where": [
-"santiago/uni2",
-"valparaiso/uni1"
-]
-},
-"https://www.udp.cl": {
-"s": 200,
-"final": "https://www.udp.cl",
-"where": [
-"santiago/uni3"
-]
-},
-"https://www.udd.cl": {
-"s": 200,
-"final": "https://www.udd.cl",
-"where": [
-"santiago/uni4"
-]
-},
-"https://www.uandes.cl": {
-"s": 200,
-"final": "https://www.uandes.cl",
-"where": [
-"santiago/uni5"
-]
-},
-"https://uft.cl": {
-"s": 200,
-"final": "https://finis.cl/",
-"where": [
-"santiago/uni6"
-]
-},
-"https://www.umayor.cl": {
-"s": 200,
-"final": "https://www.umayor.cl/santiago",
-"where": [
-"santiago/uni7"
-]
-},
-"https://www.unab.cl": {
-"s": 200,
-"final": "https://www.unab.cl",
-"where": [
-"santiago/uni8"
-]
-},
-"https://www.uahurtado.cl": {
-"s": 200,
-"final": "https://www.uahurtado.cl",
-"where": [
-"santiago/uni9"
-]
-},
-"https://www.uss.cl": {
-"s": 200,
-"final": "https://www.uss.cl",
-"where": [
-"santiago/uni10"
-]
-},
-"https://eaesp.fgv.br": {
-"s": 200,
-"final": "https://eaesp.fgv.br",
-"where": [
-"saopaulo/uni0"
-]
-},
-"https://www.insper.edu.br": {
-"s": 403,
-"final": null,
-"where": [
-"saopaulo/uni1"
-]
-},
-"https://www.usp.br": {
-"s": 200,
-"final": "https://www5.usp.br/",
-"where": [
-"saopaulo/uni2"
-]
-},
-"https://www.espm.br": {
-"s": 200,
-"final": "https://www.espm.br",
-"where": [
-"saopaulo/uni3"
-]
-},
-"https://www.mackenzie.br": {
-"s": 200,
-"final": "https://www.mackenzie.br",
-"where": [
-"saopaulo/uni4"
-]
-},
-"https://fia.com.br": {
-"s": 200,
-"final": "https://fia.com.br",
-"where": [
-"saopaulo/uni5"
-]
-},
-"https://www.uninove.br": {
-"s": 200,
-"final": "https://www.uninove.br",
-"where": [
-"saopaulo/uni6"
-]
-},
-"https://www.faap.br": {
-"s": 403,
-"final": null,
-"where": [
-"saopaulo/uni7"
-]
-},
-"https://www.unesp.br": {
-"s": 200,
-"final": "https://www2.unesp.br/",
-"where": [
-"saopaulo/uni8"
-]
-},
-"https://www.puc-rio.br": {
-"s": 200,
-"final": "https://www.puc-rio.br",
-"where": [
-"rio/uni0"
-]
-},
-"https://ebape.fgv.br": {
-"s": "ERR URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail",
-"final": null,
-"where": [
-"rio/uni1"
-]
-},
-"https://www.coppead.ufrj.br": {
-"s": 200,
-"final": "https://coppead.ufrj.br/",
-"where": [
-"rio/uni2"
-]
-},
-"https://www.ibmec.br": {
-"s": 200,
-"final": "https://www.ibmec.br",
-"where": [
-"rio/uni3"
-]
-},
-"https://www.uerj.br": {
-"s": 200,
-"final": "https://www.uerj.br",
-"where": [
-"rio/uni4"
-]
-},
-"https://www.uff.br": {
-"s": 200,
-"final": "https://www.uff.br",
-"where": [
-"rio/uni5"
-]
-},
-"https://uniandes.edu.co": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"bogota/uni0"
-]
-},
-"https://www.urosario.edu.co": {
-"s": 200,
-"final": "https://urosario.edu.co/",
-"where": [
-"bogota/uni1"
-]
-},
-"https://www.javeriana.edu.co": {
-"s": 200,
-"final": "https://www.javeriana.edu.co/inicio",
-"where": [
-"bogota/uni2"
-]
-},
-"https://unal.edu.co": {
-"s": 200,
-"final": "https://unal.edu.co",
-"where": [
-"bogota/uni3"
-]
-},
-"https://www.uexternado.edu.co": {
-"s": 200,
-"final": "https://www.uexternado.edu.co",
-"where": [
-"bogota/uni4"
-]
-},
-"https://www.lasalle.edu.co": {
-"s": 200,
-"final": "https://lasalle.edu.co/es",
-"where": [
-"bogota/uni5"
-]
-},
-"https://www.unisabana.edu.co": {
-"s": 200,
-"final": "https://www.unisabana.edu.co",
-"where": [
-"bogota/uni6"
-]
-},
-"https://www.cesa.edu.co": {
-"s": 200,
-"final": "https://www.cesa.edu.co",
-"where": [
-"bogota/uni7"
-]
-},
-"https://www.unbosque.edu.co": {
-"s": 200,
-"final": "https://www.unbosque.edu.co",
-"where": [
-"bogota/uni8"
-]
-},
-"https://www.poli.edu.co": {
-"s": 403,
-"final": null,
-"where": [
-"bogota/uni9"
-]
-},
-"https://www.up.edu.pe": {
-"s": 403,
-"final": null,
-"where": [
-"lima/uni0"
-]
-},
-"https://www.esan.edu.pe": {
-"s": 200,
-"final": "https://www.esan.edu.pe",
-"where": [
-"lima/uni1"
-]
-},
-"https://www.pucp.edu.pe": {
-"s": 200,
-"final": "https://www.pucp.edu.pe",
-"where": [
-"lima/uni2"
-]
-},
-"https://www.ulima.edu.pe": {
-"s": 200,
-"final": "https://www.ulima.edu.pe",
-"where": [
-"lima/uni3"
-]
-},
-"https://usil.edu.pe": {
-"s": 200,
-"final": "https://usil.edu.pe",
-"where": [
-"lima/uni4"
-]
-},
-"https://www.upc.edu.pe": {
-"s": 200,
-"final": "https://www.upc.edu.pe",
-"where": [
-"lima/uni5"
-]
-},
-"https://unmsm.edu.pe": {
-"s": 200,
-"final": "https://www.unmsm.edu.pe/",
-"where": [
-"lima/uni6"
-]
-},
-"https://www.cientifica.edu.pe": {
-"s": 200,
-"final": "https://www.cientifica.edu.pe",
-"where": [
-"lima/uni7"
-]
-},
-"https://www.urp.edu.pe": {
-"s": 200,
-"final": "https://www.urp.edu.pe",
-"where": [
-"lima/uni8"
-]
-},
-"https://www.uarm.edu.pe": {
-"s": 200,
-"final": "https://www.uarm.edu.pe",
-"where": [
-"lima/uni9"
-]
-},
-"https://www.ie.edu": {
-"s": 200,
-"final": "https://www.ie.edu",
-"where": [
-"madrid/uni0"
-]
-},
-"https://www.uc3m.es": {
-"s": 200,
-"final": "https://www.uc3m.es",
-"where": [
-"madrid/uni1"
-]
-},
-"https://www.comillas.edu": {
-"s": 200,
-"final": "https://www.comillas.edu",
-"where": [
-"madrid/uni2"
-]
-},
-"https://www.uam.es": {
-"s": 200,
-"final": "https://www.uam.es/uam/inicio",
-"where": [
-"madrid/uni3"
-]
-},
-"https://www.ucm.es": {
-"s": 200,
-"final": "https://www.ucm.es",
-"where": [
-"madrid/uni4"
-]
-},
-"https://www.upm.es": {
-"s": 200,
-"final": "https://www.upm.es",
-"where": [
-"madrid/uni5"
-]
-},
-"https://www.urjc.es": {
-"s": 200,
-"final": "https://www.urjc.es",
-"where": [
-"madrid/uni7"
-]
-},
-"https://www.uspceu.com": {
-"s": 200,
-"final": "https://www.uspceu.com",
-"where": [
-"madrid/uni8"
-]
-},
-"https://www.uah.es": {
-"s": 200,
-"final": "https://www.uah.es/es/",
-"where": [
-"madrid/uni9"
-]
-},
-"https://www.villanueva.edu": {
-"s": 200,
-"final": "https://www.villanueva.edu",
-"where": [
-"madrid/uni11"
-]
-},
-"https://www.uax.com": {
-"s": 200,
-"final": "https://www.uax.com",
-"where": [
-"madrid/uni12"
-]
-},
-"https://www.cunef.edu": {
-"s": 200,
-"final": "https://www.cunef.edu",
-"where": [
-"madrid/uni13"
-]
-},
-"https://www.ufv.es": {
-"s": 200,
-"final": "https://www.ufv.es",
-"where": [
-"madrid/uni14"
-]
-},
-"https://www.us.es": {
-"s": 200,
-"final": "https://www.us.es",
-"where": [
-"seville/uni0"
-]
-},
-"https://www.uloyola.es": {
-"s": 200,
-"final": "https://www.uloyola.es",
-"where": [
-"seville/uni1"
-]
-},
-"https://www.upo.es": {
-"s": 200,
-"final": "https://www.upo.es",
-"where": [
-"seville/uni2"
-]
-},
-"https://www.luiss.edu": {
-"s": 200,
-"final": "https://www.luiss.it/en",
-"where": [
-"rome/uni0"
-]
-},
-"https://www.uniroma1.it": {
-"s": 200,
-"final": "https://www.uniroma1.it/it/",
-"where": [
-"rome/uni1"
-]
-},
-"https://www.uniroma3.it": {
-"s": 200,
-"final": "https://www.uniroma3.it",
-"where": [
-"rome/uni2"
-]
-},
-"https://www.uniroma2.it": {
-"s": "ERR URLError <urlopen error [Errno 111] Connection refused>",
-"final": null,
-"where": [
-"rome/uni3"
-]
-},
-"https://www.unicusano.it": {
-"s": 200,
-"final": "https://www.unicusano.it",
-"where": [
-"rome/uni4"
-]
-},
-"https://www.wu.ac.at": {
-"s": 200,
-"final": "https://www.wu.ac.at",
-"where": [
-"vienne/uni0"
-]
-},
-"https://www.univie.ac.at": {
-"s": 200,
-"final": "https://www.univie.ac.at",
-"where": [
-"vienne/uni1"
-]
-},
-"https://www.tuwien.at": {
-"s": 200,
-"final": "https://www.tuwien.at",
-"where": [
-"vienne/uni2"
-]
-},
-"https://www.fh-vie.ac.at": {
-"s": 200,
-"final": "https://www.fh-vie.ac.at",
-"where": [
-"vienne/uni3"
-]
-},
-"https://boku.ac.at": {
-"s": 200,
-"final": "https://boku.ac.at",
-"where": [
-"vienne/uni4"
-]
-},
-"https://www.fh-wien.ac.at": {
-"s": 200,
-"final": "https://www.fh-wien.ac.at",
-"where": [
-"vienne/uni5"
-]
-},
-"https://www.technikum-wien.at": {
-"s": 200,
-"final": "https://www.technikum-wien.at",
-"where": [
-"vienne/uni6"
-]
-},
-"https://www.vse.cz": {
-"s": 200,
-"final": "https://www.vse.cz",
-"where": [
-"prague/uni0"
-]
-},
-"https://cuni.cz": {
-"s": 200,
-"final": "https://cuni.cz",
-"where": [
-"prague/uni1"
-]
-},
-"https://www.cvut.cz": {
-"s": 200,
-"final": "https://www.cvut.cz",
-"where": [
-"prague/uni2"
-]
-},
-"https://www.aauni.edu": {
-"s": 200,
-"final": "https://www.aauni.edu",
-"where": [
-"prague/uni3"
-]
-},
-"https://www.czu.cz": {
-"s": 200,
-"final": "https://www.czu.cz/cs",
-"where": [
-"prague/uni4"
-]
-},
-"https://www.vscht.cz": {
-"s": 200,
-"final": "https://www.vscht.cz",
-"where": [
-"prague/uni5"
-]
-},
-"https://www.mup.cz": {
-"s": 200,
-"final": "https://www.mup.cz",
-"where": [
-"prague/uni6"
-]
-},
-"https://www.uni-corvinus.hu": {
-"s": 200,
-"final": "https://www.uni-corvinus.hu",
-"where": [
-"budapest/uni0"
-]
-},
-"https://www.elte.hu": {
-"s": 200,
-"final": "https://www.elte.hu",
-"where": [
-"budapest/uni1"
-]
-},
-"https://www.bme.hu": {
-"s": 200,
-"final": "https://www.bme.hu",
-"where": [
-"budapest/uni2"
-]
-},
-"https://www.ibs-b.hu": {
-"s": 200,
-"final": "https://www.ibs-b.hu/en/",
-"where": [
-"budapest/uni3"
-]
-},
-"https://uni-bge.hu": {
-"s": 200,
-"final": "https://uni-bge.hu",
-"where": [
-"budapest/uni4"
-]
-},
-"https://www.metropolitan.hu": {
-"s": 200,
-"final": "https://www.metropolitan.hu/hu",
-"where": [
-"budapest/uni5"
-]
-},
-"https://www.sgh.waw.pl": {
-"s": 200,
-"final": "https://www.sgh.waw.pl",
-"where": [
-"varsovie/uni0"
-]
-},
-"https://www.kozminski.edu.pl": {
-"s": 200,
-"final": "https://www.kozminski.edu.pl/pl",
-"where": [
-"varsovie/uni1"
-]
-},
-"https://en.uw.edu.pl": {
-"s": 200,
-"final": "https://en.uw.edu.pl",
-"where": [
-"varsovie/uni2"
-]
-},
-"https://www.pw.edu.pl": {
-"s": 200,
-"final": "https://www.pw.edu.pl",
-"where": [
-"varsovie/uni3"
-]
-},
-"https://www.uth.edu.pl": {
-"s": 200,
-"final": "https://www.uth.edu.pl/en",
-"where": [
-"varsovie/uni4"
-]
-},
-"https://www.hhs.se": {
-"s": 200,
-"final": "https://www.hhs.se",
-"where": [
-"stockholm/uni0"
-]
-},
-"https://www.su.se": {
-"s": 200,
-"final": "https://www.su.se",
-"where": [
-"stockholm/uni1"
-]
-},
-"https://www.kth.se": {
-"s": 200,
-"final": "https://www.kth.se",
-"where": [
-"stockholm/uni2"
-]
-},
-"https://www.aalto.fi": {
-"s": 200,
-"final": "https://www.aalto.fi/fi",
-"where": [
-"helsinki/uni0"
-]
-},
-"https://www.helsinki.fi": {
-"s": 200,
-"final": "https://www.helsinki.fi/en",
-"where": [
-"helsinki/uni1"
-]
-},
-"https://www.hanken.fi": {
-"s": 200,
-"final": "https://www.hanken.fi/sv",
-"where": [
-"helsinki/uni2"
-]
-},
-"https://www.uniarts.fi": {
-"s": 200,
-"final": "https://www.uniarts.fi",
-"where": [
-"helsinki/uni3"
-]
-},
-"https://www.metropolia.fi": {
-"s": 200,
-"final": "https://www.metropolia.fi/fi",
-"where": [
-"helsinki/uni4"
-]
-},
-"https://www.haaga-helia.fi": {
-"s": 200,
-"final": "https://www.haaga-helia.fi/fi",
-"where": [
-"helsinki/uni5"
-]
-},
-"https://www.arcada.fi": {
-"s": 200,
-"final": "https://www.arcada.fi/sv",
-"where": [
-"helsinki/uni6"
-]
-},
-"https://www.lmu.de": {
-"s": 200,
-"final": "https://www.lmu.de/de/index.html",
-"where": [
-"munich/uni0"
-]
-},
-"https://www.mgt.tum.de": {
-"s": 200,
-"final": "https://www.mgt.tum.de",
-"where": [
-"munich/uni1"
-]
-},
-"https://www.munich-business-school.de": {
-"s": 200,
-"final": "https://www.munich-business-school.de",
-"where": [
-"munich/uni2"
-]
-},
-"https://www.hm.edu": {
-"s": 200,
-"final": "https://hm.edu/",
-"where": [
-"munich/uni3"
-]
-},
-"https://www.uzh.ch": {
-"s": 200,
-"final": "https://www.uzh.ch/de.html",
-"where": [
-"zurich/uni0"
-]
-},
-"https://www.zhaw.ch": {
-"s": 200,
-"final": "https://www.zhaw.ch/de/hochschule",
-"where": [
-"zurich/uni1"
-]
-},
-"https://www.business-school.ed.ac.uk": {
-"s": 200,
-"final": "https://www.business-school.ed.ac.uk",
-"where": [
-"edimbourg/uni0"
-]
-},
-"https://www.hw.ac.uk": {
-"s": 200,
-"final": "https://www.hw.ac.uk",
-"where": [
-"edimbourg/uni1"
-]
-},
-"https://www.napier.ac.uk": {
-"s": 200,
-"final": "https://www.napier.ac.uk",
-"where": [
-"edimbourg/uni2"
-]
-},
-"https://www.gsb.uct.ac.za": {
-"s": 200,
-"final": "https://www.gsb.uct.ac.za",
-"where": [
-"lecap/uni0"
-]
-},
-"https://www.sun.ac.za": {
-"s": 403,
-"final": null,
-"where": [
-"lecap/uni1"
-]
-},
-"https://www.cput.ac.za": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"lecap/uni2"
-]
-},
-"https://www.esca.ma": {
-"s": 200,
-"final": "https://esca.ma/",
-"where": [
-"casablanca/uni0"
-]
-},
-"https://www.univh2c.ma": {
-"s": 200,
-"final": "https://www.univh2c.ma",
-"where": [
-"casablanca/uni1"
-]
-},
-"https://www.mundiapolis.ma": {
-"s": 403,
-"final": null,
-"where": [
-"casablanca/uni2"
-]
-},
-"https://www.groupeiscae.ma": {
-"s": 200,
-"final": "https://groupeiscae.ma/fr/groupe-iscae-grande-ecole-business-school-maroc/",
-"where": [
-"casablanca/uni3"
-]
-},
-"https://www.hem.ac.ma": {
-"s": 429,
-"final": null,
-"where": [
-"casablanca/uni4"
-]
-},
-"https://www.encgcasa.ma": {
-"s": 200,
-"final": "https://www.encgcasa.ma",
-"where": [
-"casablanca/uni5"
-]
-},
-"https://www.emsi.ma": {
-"s": 200,
-"final": "https://emsi.ma/",
-"where": [
-"casablanca/uni6"
-]
-},
-"https://www.uca.ma": {
-"s": 200,
-"final": "https://www.uca.ma/fr",
-"where": [
-"marrakech/uni0"
-]
-},
-"https://www.upm.ac.ma": {
-"s": 200,
-"final": "https://upm.ac.ma/",
-"where": [
-"marrakech/uni1"
-]
-},
-"https://bogazici.edu.tr": {
-"s": 200,
-"final": "https://bogazici.edu.tr",
-"where": [
-"istanbul/uni0"
-]
-},
-"https://www.ku.edu.tr": {
-"s": 403,
-"final": null,
-"where": [
-"istanbul/uni1"
-]
-},
-"https://www.sabanciuniv.edu": {
-"s": 200,
-"final": "https://www.sabanciuniv.edu/tr",
-"where": [
-"istanbul/uni2"
-]
-},
-"https://www.istanbul.edu.tr": {
-"s": 200,
-"final": "https://www.istanbul.edu.tr/tr",
-"where": [
-"istanbul/uni3"
-]
-},
-"https://www.itu.edu.tr": {
-"s": 200,
-"final": "https://www.itu.edu.tr",
-"where": [
-"istanbul/uni4"
-]
-},
-"https://www.bilgi.edu.tr": {
-"s": "ERR URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
-"final": null,
-"where": [
-"istanbul/uni5"
-]
-},
-"https://www.gsu.edu.tr": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"istanbul/uni6"
-]
-},
-"https://www.ozyegin.edu.tr": {
-"s": 200,
-"final": "https://www.ozyegin.edu.tr",
-"where": [
-"istanbul/uni7"
-]
-},
-"https://www.ticaret.edu.tr": {
-"s": 200,
-"final": "https://ticaret.edu.tr/en/",
-"where": [
-"istanbul/uni8"
-]
-},
-"https://www.yildiz.edu.tr": {
-"s": 200,
-"final": "https://www.yildiz.edu.tr",
-"where": [
-"istanbul/uni9"
-]
-},
-"https://www.yeditepe.edu.tr": {
-"s": 403,
-"final": null,
-"where": [
-"istanbul/uni10"
-]
-},
-"https://www.okan.edu.tr": {
-"s": 200,
-"final": "https://www.okan.edu.tr",
-"where": [
-"istanbul/uni11"
-]
-},
-"https://www.maltepe.edu.tr": {
-"s": 200,
-"final": "https://www.maltepe.edu.tr",
-"where": [
-"istanbul/uni12"
-]
-},
-"https://www.aydin.edu.tr": {
-"s": 403,
-"final": null,
-"where": [
-"istanbul/uni13"
-]
-},
-"https://www.ud.ac.ae": {
-"s": 200,
-"final": "https://ud.ac.ae/",
-"where": [
-"dubai/uni0"
-]
-},
-"https://www.aud.edu": {
-"s": 200,
-"final": "https://www.aud.edu",
-"where": [
-"dubai/uni1"
-]
-},
-"https://www.ajman.ac.ae": {
-"s": 200,
-"final": "https://www.ajman.ac.ae/en",
-"where": [
-"dubai/uni2"
-]
-},
-"https://www.imt.ac.ae": {
-"s": 200,
-"final": "https://www.imt.ac.ae",
-"where": [
-"dubai/uni3"
-]
-},
-"https://www.qu.edu.qa": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"doha/uni0"
-]
-},
-"https://strathmore.edu": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"nairobi/uni0"
-]
-},
-"https://www.tbs.rnu.tn": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"tunis/uni0"
-]
-},
-"https://msb.tn": {
-"s": 200,
-"final": "https://www.smu.tn/msb",
-"where": [
-"tunis/uni1"
-]
-},
-"https://www.ihet.ens.tn": {
-"s": 200,
-"final": "https://ihet.ens.tn/",
-"where": [
-"tunis/uni3"
-]
-},
-"https://dauphine.psl.eu/campus/tunis": {
-"s": 404,
-"final": null,
-"where": [
-"tunis/uni4"
-]
-},
-"https://www.universitecentrale.net": {
-"s": 200,
-"final": "https://www.universitecentrale.net",
-"where": [
-"tunis/uni5"
-]
-},
-"https://www.ult-tunisie.com": {
-"s": 200,
-"final": "https://bouebdelli-university.com/",
-"where": [
-"tunis/uni6"
-]
-},
-"https://www.uq.edu.au": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"brisbane/uni0"
-]
-},
-"https://www.qut.edu.au": {
-"s": 403,
-"final": null,
-"where": [
-"brisbane/uni1"
-]
-},
-"https://www.griffith.edu.au": {
-"s": 403,
-"final": null,
-"where": [
-"brisbane/uni2"
-]
-},
-"https://www.auckland.ac.nz": {
-"s": 200,
-"final": "https://www.auckland.ac.nz/en.html",
-"where": [
-"auckland/uni0"
-]
-},
-"https://www.aut.ac.nz": {
-"s": 403,
-"final": null,
-"where": [
-"auckland/uni1"
-]
-},
-"https://www.massey.ac.nz": {
-"s": 200,
-"final": "https://www.massey.ac.nz",
-"where": [
-"auckland/uni2"
-]
-},
-"https://www.um.edu.my": {
-"s": 200,
-"final": "https://www.um.edu.my",
-"where": [
-"kualalumpur/uni0"
-]
-},
-"https://university.taylors.edu.my": {
-"s": 200,
-"final": "https://university.taylors.edu.my/en.html",
-"where": [
-"kualalumpur/uni1"
-]
-},
-"https://sunwayuniversity.edu.my": {
-"s": 200,
-"final": "https://sunwayuniversity.edu.my",
-"where": [
-"kualalumpur/uni2"
-]
-},
-"https://www.ukm.my": {
-"s": 200,
-"final": "https://www.ukm.my/portal/",
-"where": [
-"kualalumpur/uni3"
-]
-},
-"https://www.hw.ac.uk/malaysia": {
-"s": 200,
-"final": "https://www.hw.ac.uk/malaysia",
-"where": [
-"kualalumpur/uni4"
-]
-},
-"https://www.unikl.edu.my": {
-"s": "ERR RemoteDisconnected Remote end closed connection without response",
-"final": null,
-"where": [
-"kualalumpur/uni5"
-]
-},
-"https://www.monash.edu.my": {
-"s": 403,
-"final": null,
-"where": [
-"kualalumpur/uni6"
-]
-},
-"https://www.inceif.edu.my": {
-"s": 200,
-"final": "https://inceif.edu.my/",
-"where": [
-"kualalumpur/uni7"
-]
-},
-"https://www.upm.edu.my": {
-"s": 200,
-"final": "https://upm.edu.my/",
-"where": [
-"kualalumpur/uni8"
-]
-},
-"https://www.apu.edu.my": {
-"s": 200,
-"final": "https://www.apu.edu.my",
-"where": [
-"kualalumpur/uni9"
-]
-},
-"https://www.msu.edu.my": {
-"s": 200,
-"final": "https://www.msu.edu.my",
-"where": [
-"kualalumpur/uni10"
-]
-},
-"https://www.ueh.edu.vn": {
-"s": 200,
-"final": "https://www.ueh.edu.vn",
-"where": [
-"hochiminh/uni0"
-]
-},
-"https://hcmut.edu.vn": {
-"s": 200,
-"final": "https://hcmut.edu.vn",
-"where": [
-"hochiminh/uni1"
-]
-},
-"https://hcmiu.edu.vn": {
-"s": 200,
-"final": "https://hcmiu.edu.vn",
-"where": [
-"hochiminh/uni2"
-]
-},
-"https://www.tdtu.edu.vn": {
-"s": 200,
-"final": "https://www.tdtu.edu.vn",
-"where": [
-"hochiminh/uni3"
-]
-},
-"https://www.hoasen.edu.vn": {
-"s": 200,
-"final": "https://www.hoasen.edu.vn",
-"where": [
-"hochiminh/uni4"
-]
-},
-"https://www.uef.edu.vn": {
-"s": 200,
-"final": "https://www.uef.edu.vn",
-"where": [
-"hochiminh/uni5"
-]
-},
-"https://www.cfvg.org": {
-"s": 200,
-"final": "https://www.cfvg.org",
-"where": [
-"hochiminh/uni6"
-]
-},
-"https://www.osaka-u.ac.jp": {
-"s": 200,
-"final": "https://www.osaka-u.ac.jp/ja",
-"where": [
-"osaka/uni0"
-]
-},
-"https://www.kansaigaidai.ac.jp": {
-"s": 200,
-"final": "https://www.kansaigaidai.ac.jp",
-"where": [
-"osaka/uni1"
-]
-},
-"https://www.kindai.ac.jp": {
-"s": 200,
-"final": "https://www.kindai.ac.jp",
-"where": [
-"osaka/uni2"
-]
-},
-"https://www.kwansei.ac.jp": {
-"s": 200,
-"final": "https://www.kwansei.ac.jp",
-"where": [
-"osaka/uni3"
-]
-},
-"https://www.uottawa.ca": {
-"s": 200,
-"final": "https://www.uottawa.ca/en",
-"where": [
-"ottawa/uni0"
-]
-},
-"https://carleton.ca": {
-"s": 200,
-"final": "https://carleton.ca",
-"where": [
-"ottawa/uni1"
-]
-},
-"https://uqo.ca": {
-"s": 200,
-"final": "https://uqo.ca",
-"where": [
-"ottawa/uni2"
-]
-},
-"https://www.polito.it": {
-"s": 200,
-"final": "https://www.polito.it",
-"where": [
-"turin/uni0"
-]
-},
-"https://www.unito.it": {
-"s": 200,
-"final": "https://www.unito.it",
-"where": [
-"turin/uni1"
-]
-},
-"https://www.uv.es": {
-"s": 200,
-"final": "https://www.uv.es",
-"where": [
-"valence/uni0"
-]
-},
-"https://www.upv.es": {
-"s": 200,
-"final": "https://www.upv.es",
-"where": [
-"valence/uni1"
-]
-},
-"https://edem.eu": {
-"s": 200,
-"final": "https://edem.eu",
-"where": [
-"valence/uni2"
-]
-},
-"https://www.floridauniversitaria.es": {
-"s": 200,
-"final": "https://www.floridauniversitaria.es",
-"where": [
-"valence/uni4"
-]
-},
-"https://www.ulb.be": {
-"s": 200,
-"final": "https://www.ulb.be",
-"where": [
-"bruxelles/uni0"
-]
-},
-"https://www.kuleuven.be": {
-"s": 200,
-"final": "https://www.kuleuven.be/kuleuven/",
-"where": [
-"bruxelles/uni1"
-]
-},
-"https://uclouvain.be": {
-"s": 200,
-"final": "https://uclouvain.be/fr",
-"where": [
-"bruxelles/uni2"
-]
-},
-"https://www.ichec.be": {
-"s": 200,
-"final": "https://www.ichec.be/fr",
-"where": [
-"bruxelles/uni3"
-]
-},
-"https://www.ephec.be": {
-"s": 200,
-"final": "https://www.ephec.be",
-"where": [
-"bruxelles/uni4"
-]
-},
-"https://www.ucll.be": {
-"s": 200,
-"final": "https://www.ucll.be/nl",
-"where": [
-"bruxelles/uni5"
-]
-},
-"https://www.uclouvain.be/fr/sites/saint-louis-bruxelles": {
-"s": 200,
-"final": "https://uclouvain.be/fr/sites/saint-louis-bruxelles",
-"where": [
-"bruxelles/uni6"
-]
-},
-"https://www.epfl.ch": {
-"s": 200,
-"final": "https://www.epfl.ch/fr/",
-"where": [
-"lausanne/uni0"
-]
-},
-"https://www.unil.ch": {
-"s": 200,
-"final": "https://www.unil.ch/unil/fr/home.html",
-"where": [
-"lausanne/uni1"
-]
-},
-"https://www.imd.org": {
-"s": 200,
-"final": "https://www.imd.org",
-"where": [
-"lausanne/uni2"
-]
-},
-"https://www.bi.edu": {
-"s": 200,
-"final": "https://www.bi.no/en/",
-"where": [
-"oslo/uni0"
-]
-},
-"https://www.uio.no": {
-"s": 200,
-"final": "https://www.uio.no",
-"where": [
-"oslo/uni1"
-]
-},
-"https://www.oslomet.no": {
-"s": 200,
-"final": "https://www.oslomet.no",
-"where": [
-"oslo/uni2"
-]
-},
-"https://www.unibo.it": {
-"s": 200,
-"final": "https://www.unibo.it/it",
-"where": [
-"bologne/uni0"
-]
-},
-"https://www.bbs.unibo.it": {
-"s": 200,
-"final": "https://www.bbs.unibo.it",
-"where": [
-"bologne/uni1"
-]
-},
-"https://www.unibo.it/en/campuses-and-structures/forli-campus": {
-"s": 404,
-"final": null,
-"where": [
-"bologne/uni2"
-]
-},
-"https://uek.krakow.pl": {
-"s": 200,
-"final": "https://uek.krakow.pl",
-"where": [
-"cracovie/uni0"
-]
-},
-"https://www.agh.edu.pl": {
-"s": 200,
-"final": "https://www.agh.edu.pl",
-"where": [
-"cracovie/uni1"
-]
-},
-"https://en.uj.edu.pl": {
-"s": 200,
-"final": "https://en.uj.edu.pl",
-"where": [
-"cracovie/uni2"
-]
-},
-"https://wse.krakow.pl": {
-"s": 200,
-"final": "https://wse.krakow.pl",
-"where": [
-"cracovie/uni3"
-]
-},
-"https://www.kyoto-u.ac.jp": {
-"s": 200,
-"final": "https://www.kyoto-u.ac.jp/ja",
-"where": [
-"kyoto/uni0"
-]
-},
-"https://www.doshisha.ac.jp": {
-"s": 200,
-"final": "https://www.doshisha.ac.jp",
-"where": [
-"kyoto/uni1"
-]
-},
-"https://www.ritsumei.ac.jp": {
-"s": 200,
-"final": "https://www.ritsumei.ac.jp",
-"where": [
-"kyoto/uni2"
-]
-},
-"https://www.cuhk.edu.cn": {
-"s": "ERR URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail",
-"final": null,
-"where": [
-"shenzhen/uni0"
-]
-},
-"https://www.phbs.pku.edu.cn": {
-"s": 200,
-"final": "https://www.phbs.pku.edu.cn",
-"where": [
-"shenzhen/uni1"
-]
-},
-"https://www.sustech.edu.cn": {
-"s": 200,
-"final": "https://www.sustech.edu.cn",
-"where": [
-"shenzhen/uni2"
-]
-},
-"https://www.ateneo.edu": {
-"s": 200,
-"final": "https://www.ateneo.edu",
-"where": [
-"manille/uni0"
-]
-},
-"https://www.dlsu.edu.ph": {
-"s": 403,
-"final": null,
-"where": [
-"manille/uni1"
-]
-},
-"https://upd.edu.ph": {
-"s": "ERR URLError <urlopen error timed out>",
-"final": null,
-"where": [
-"manille/uni2"
-]
-},
-"https://aim.edu": {
-"s": 200,
-"final": "https://aim.edu",
-"where": [
-"manille/uni3"
-]
-},
-"https://binus.ac.id": {
-"s": 200,
-"final": "https://binus.ac.id",
-"where": [
-"jakarta/uni0"
-]
-},
-"https://www.ui.ac.id": {
-"s": 200,
-"final": "https://www.ui.ac.id",
-"where": [
-"jakarta/uni1"
-]
-},
-"https://universitaspertamina.ac.id": {
-"s": 200,
-"final": "https://universitaspertamina.ac.id",
-"where": [
-"jakarta/uni2"
-]
-},
-"https://www.iimb.ac.in": {
-"s": 200,
-"final": "https://www.iimb.ac.in",
-"where": [
-"bangalore/uni0"
-]
-},
-"https://christuniversity.in": {
-"s": 200,
-"final": "https://christuniversity.in",
-"where": [
-"bangalore/uni1"
-]
-},
-"https://jagsom.edu.in": {
-"s": 200,
-"final": "https://jagsom.edu.in",
-"where": [
-"bangalore/uni2"
-]
-},
-"https://www.ibmrdbangalore.com": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"bangalore/uni3"
-]
-},
-"https://www.sjim.edu.in": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi",
-"final": null,
-"where": [
-"bangalore/uni4"
-]
-},
-"https://www.acharya.ac.in": {
-"s": 200,
-"final": "https://www.acharya.ac.in",
-"where": [
-"bangalore/uni5"
-]
-},
-"https://presidencyuniversity.in": {
-"s": 200,
-"final": "https://presidencyuniversity.in",
-"where": [
-"bangalore/uni6"
-]
-},
-"https://srishtimanipalinstitute.in": {
-"s": 200,
-"final": "https://srishtimanipalinstitute.in",
-"where": [
-"bangalore/uni7"
-]
-},
-"https://www.ulaval.ca": {
-"s": 200,
-"final": "https://www.ulaval.ca",
-"where": [
-"quebec/uni0"
-]
-},
-"https://enap.ca": {
-"s": 200,
-"final": "https://enap.ca",
-"where": [
-"quebec/uni1"
-]
-},
-"https://www.gatech.edu": {
-"s": 200,
-"final": "https://www.gatech.edu",
-"where": [
-"atlanta/uni0"
-]
-},
-"https://goizueta.emory.edu": {
-"s": 200,
-"final": "https://goizueta.emory.edu",
-"where": [
-"atlanta/uni1"
-]
-},
-"https://www.gsu.edu": {
-"s": 200,
-"final": "https://www.gsu.edu",
-"where": [
-"atlanta/uni2"
-]
-},
-"https://oglethorpe.edu": {
-"s": 200,
-"final": "https://oglethorpe.edu",
-"where": [
-"atlanta/uni3"
-]
-},
-"https://www.vu.lt/en/": {
-"s": 200,
-"final": "https://www.vu.lt/en",
-"where": [
-"vilnius/uni0"
-]
-},
-"https://www.ism.lt/en/": {
-"s": 200,
-"final": "https://www.ism.lt/en/",
-"where": [
-"vilnius/uni1"
-]
-},
-"https://vilniustech.lt": {
-"s": 200,
-"final": "https://vilniustech.lt",
-"where": [
-"vilnius/uni2"
-]
-},
-"https://www.mruni.eu": {
-"s": 200,
-"final": "https://www.mruni.eu",
-"where": [
-"vilnius/uni3"
-]
-},
-"https://www.bmi.lt/en/": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"vilnius/uni4"
-]
-},
-"https://en.ehu.lt": {
-"s": 200,
-"final": "https://en.ehuniversity.lt/",
-"where": [
-"vilnius/uni5"
-]
-},
-"https://www.aueb.gr/en": {
-"s": 200,
-"final": "https://www.aueb.gr/en",
-"where": [
-"athenes/uni0"
-]
-},
-"https://www.unipi.gr/en/": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"athenes/uni1"
-]
-},
-"https://en.uoa.gr": {
-"s": 200,
-"final": "https://en.uoa.gr",
-"where": [
-"athenes/uni2"
-]
-},
-"https://www.ntua.gr/en/": {
-"s": 200,
-"final": "https://www.ntua.gr/en/",
-"where": [
-"athenes/uni3"
-]
-},
-"https://www.uniwa.gr/en/": {
-"s": 200,
-"final": "https://www.uniwa.gr/en/",
-"where": [
-"athenes/uni4"
-]
-},
-"https://www.alba.acg.edu": {
-"s": 404,
-"final": null,
-"where": [
-"athenes/uni5"
-]
-},
-"https://en.neu.edu.vn": {
-"s": 200,
-"final": "https://en.neu.edu.vn",
-"where": [
-"hanoi/uni0"
-]
-},
-"https://cfvg.org": {
-"s": 200,
-"final": "https://www.cfvg.org/",
-"where": [
-"hanoi/uni1"
-]
-},
-"https://ftu.edu.vn": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"hanoi/uni2"
-]
-},
-"https://vnu.edu.vn/eng/": {
-"s": 200,
-"final": "https://vnu.edu.vn/eng",
-"where": [
-"hanoi/uni3"
-]
-},
-"https://hust.edu.vn": {
-"s": 200,
-"final": "https://hust.edu.vn",
-"where": [
-"hanoi/uni4"
-]
-},
-"https://hvtc.edu.vn": {
-"s": 200,
-"final": "https://hvtc.edu.vn",
-"where": [
-"hanoi/uni5"
-]
-},
-"https://tmu.edu.vn": {
-"s": 200,
-"final": "https://tmu.edu.vn",
-"where": [
-"hanoi/uni6"
-]
-},
-"https://fpt.edu.vn": {
-"s": 200,
-"final": "https://fpt.edu.vn",
-"where": [
-"hanoi/uni7"
-]
-},
-"https://www.rmit.edu.vn": {
-"s": 200,
-"final": "https://www.rmit.edu.vn",
-"where": [
-"hanoi/uni8"
-]
-},
-"https://vinuni.edu.vn": {
-"s": 200,
-"final": "https://vinuni.edu.vn",
-"where": [
-"hanoi/uni9"
-]
-},
-"https://www.usherbrooke.ca": {
-"s": 200,
-"final": "https://www.usherbrooke.ca",
-"where": [
-"sherbrooke/uni0"
-]
-},
-"https://www.ubishops.ca": {
-"s": 200,
-"final": "https://www.ubishops.ca",
-"where": [
-"sherbrooke/uni1"
-]
-},
-"https://euba.sk/en/": {
-"s": 200,
-"final": "https://euba.sk/en/",
-"where": [
-"bratislava/uni0"
-]
-},
-"https://uniba.sk/en/": {
-"s": 200,
-"final": "https://uniba.sk/en/",
-"where": [
-"bratislava/uni1"
-]
-},
-"https://www.lu.lv/en/": {
-"s": 200,
-"final": "https://www.lu.lv/en/",
-"where": [
-"riga/uni0"
-]
-},
-"https://www.riseba.lv/en": {
-"s": 200,
-"final": "https://riseba.lv/en/home/",
-"where": [
-"riga/uni1"
-]
-},
-"https://www.rtu.lv/en": {
-"s": 403,
-"final": null,
-"where": [
-"riga/uni2"
-]
-},
-"https://www.sseriga.edu": {
-"s": 200,
-"final": "https://www.sseriga.edu",
-"where": [
-"riga/uni3"
-]
-},
-"https://www.turiba.lv/en": {
-"s": 200,
-"final": "https://www.turiba.lv/en",
-"where": [
-"riga/uni4"
-]
-},
-"https://taltech.ee/en": {
-"s": 200,
-"final": "https://taltech.ee/en",
-"where": [
-"tallinn/uni0"
-]
-},
-"https://ebs.ee/en": {
-"s": 200,
-"final": "https://www.ebs.ee/en",
-"where": [
-"tallinn/uni1"
-]
-},
-"https://www.artun.ee/en/": {
-"s": 200,
-"final": "https://www.artun.ee/en/",
-"where": [
-"tallinn/uni2"
-]
-},
-"https://sigarra.up.pt/fep/en/": {
-"s": 403,
-"final": null,
-"where": [
-"porto/uni0"
-]
-},
-"https://www.catolicabs.porto.ucp.pt/en": {
-"s": 404,
-"final": null,
-"where": [
-"porto/uni1"
-]
-},
-"https://www.pbs.up.pt/en/": {
-"s": 200,
-"final": "https://www.pbs.up.pt/en/",
-"where": [
-"porto/uni2"
-]
-},
-"https://www.ipp.pt": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"porto/uni3"
-]
-},
-"https://www.rsm.nl": {
-"s": 200,
-"final": "https://www.rsm.nl",
-"where": [
-"rotterdam/uni0"
-]
-},
-"https://www.rotterdamuas.com": {
-"s": 200,
-"final": "https://www.rotterdamuas.com",
-"where": [
-"rotterdam/uni1"
-]
-},
-"https://www.inholland.nl": {
-"s": 200,
-"final": "https://www.inholland.nl",
-"where": [
-"rotterdam/uni2"
-]
-},
-"https://www.ugr.es/en": {
-"s": 200,
-"final": "https://www.ugr.es/en",
-"where": [
-"grenade/uni0"
-]
-},
-"https://tec.mx/en": {
-"s": 200,
-"final": "https://tec.mx/en",
-"where": [
-"monterrey/uni0"
-]
-},
-"https://www.udem.edu.mx/en": {
-"s": 200,
-"final": "https://www.udem.edu.mx/en",
-"where": [
-"monterrey/uni1"
-]
-},
-"https://www.u-erre.mx": {
-"s": 200,
-"final": "https://www.u-erre.mx",
-"where": [
-"monterrey/uni2"
-]
-},
-"https://um.edu.uy": {
-"s": 200,
-"final": "https://www.um.edu.uy/",
-"where": [
-"montevideo/uni0"
-]
-},
-"https://www.ucu.edu.uy": {
-"s": 200,
-"final": "https://www.ucu.edu.uy",
-"where": [
-"montevideo/uni1"
-]
-},
-"https://www.ort.edu.uy": {
-"s": 200,
-"final": "https://www.ort.edu.uy",
-"where": [
-"montevideo/uni2"
-]
-},
-"https://www.lut.fi/en": {
-"s": 200,
-"final": "https://www.lut.fi/en",
-"where": [
-"lappeenranta/uni0"
-]
-},
-"https://lab.fi/en": {
-"s": 200,
-"final": "https://lab.fi/en",
-"where": [
-"lappeenranta/uni1"
-]
-},
-"https://www.mdi.ac.in": {
-"s": 200,
-"final": "https://mdi.ac.in/",
-"where": [
-"newdelhi/uni0"
-]
-},
-"https://www.imi.edu": {
-"s": 200,
-"final": "https://www.imi.edu",
-"where": [
-"newdelhi/uni1"
-]
-},
-"https://www.iift.ac.in": {
-"s": 200,
-"final": "https://www.iift.ac.in",
-"where": [
-"newdelhi/uni2"
-]
-},
-"https://fms.edu": {
-"s": 200,
-"final": "https://www.fms.edu/",
-"where": [
-"newdelhi/uni3"
-]
-},
-"https://www.iilm.edu": {
-"s": "ERR TimeoutError The read operation timed out",
-"final": null,
-"where": [
-"newdelhi/uni4"
-]
-},
-"https://www.ashoka.edu.in": {
-"s": 403,
-"final": null,
-"where": [
-"newdelhi/uni5"
-]
-},
-"https://mba.nucba.ac.jp/en/": {
-"s": 200,
-"final": "https://mba.nucba.ac.jp/en/",
-"where": [
-"nagoya/uni0"
-]
-},
-"https://en.nagoya-u.ac.jp": {
-"s": 200,
-"final": "https://en.nagoya-u.ac.jp",
-"where": [
-"nagoya/uni1"
-]
-},
-"https://www.nitech.ac.jp/eng/": {
-"s": 200,
-"final": "https://www.nitech.ac.jp/eng/",
-"where": [
-"nagoya/uni2"
-]
-},
-"https://www.nufs.ac.jp/en/": {
-"s": 200,
-"final": "https://www.nufs.ac.jp/en/",
-"where": [
-"nagoya/uni3"
-]
-},
-"https://www.chukyo-u.ac.jp/english/": {
-"s": 200,
-"final": "https://www.chukyo-u.ac.jp/english/",
-"where": [
-"nagoya/uni4"
-]
-},
-"https://www.ugent.be/en": {
-"s": 200,
-"final": "https://www.ugent.be/en",
-"where": [
-"gand/uni0"
-]
-},
-"https://www.vlerick.com": {
-"s": 200,
-"final": "https://www.vlerick.com/en/",
-"where": [
-"gand/uni1"
-]
-},
-"https://www.hogent.be/en/": {
-"s": 200,
-"final": "https://www.hogent.be/en/",
-"where": [
-"gand/uni2"
-]
-},
-"https://www.arteveldehogeschool.be/en": {
-"s": 200,
-"final": "https://www.arteveldehogeschool.be/en",
-"where": [
-"gand/uni3"
-]
-},
-"https://liu.se/en": {
-"s": 200,
-"final": "https://liu.se/en",
-"where": [
-"linkoping/uni0"
-]
-},
-"https://www.unav.edu/en": {
-"s": 200,
-"final": "https://www.unav.edu/inicio",
-"where": [
-"pampelune/uni0"
-]
-},
-"https://www.unavarra.es/english/": {
-"s": 404,
-"final": null,
-"where": [
-"pampelune/uni1"
-]
-},
-"https://www.uni-koeln.de/en": {
-"s": 200,
-"final": "https://uni-koeln.de/en",
-"where": [
-"cologne/uni0"
-]
-},
-"https://www.cbs.de/en": {
-"s": 200,
-"final": "https://www.cbs.de/en",
-"where": [
-"cologne/uni1"
-]
-},
-"https://en.ism.de": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
-"final": null,
-"where": [
-"cologne/uni2",
-"bochum/uni1"
-]
-},
-"https://www.th-koeln.de/en/": {
-"s": 200,
-"final": "https://www.th-koeln.de/en/",
-"where": [
-"cologne/uni3"
-]
-},
-"https://www.pucv.cl": {
-"s": 200,
-"final": "https://www.pucv.cl",
-"where": [
-"valparaiso/uni0"
-]
-},
-"https://www.uv.cl": {
-"s": 200,
-"final": "https://www.uv.cl",
-"where": [
-"valparaiso/uni2"
-]
-},
-"https://www.uvm.cl": {
-"s": 200,
-"final": "https://www.uvm.cl",
-"where": [
-"valparaiso/uni3"
-]
-},
-"https://www.udlap.mx": {
-"s": 200,
-"final": "https://www.udlap.mx",
-"where": [
-"puebla/uni0"
-]
-},
-"https://www.buap.mx": {
-"s": 200,
-"final": "https://www.buap.mx",
-"where": [
-"puebla/uni1"
-]
-},
-"https://upaep.mx": {
-"s": 200,
-"final": "https://upaep.mx",
-"where": [
-"puebla/uni2"
-]
-},
-"https://www.anahuac.mx/puebla/": {
-"s": 200,
-"final": "https://www.anahuac.mx/puebla/",
-"where": [
-"puebla/uni3"
-]
-},
-"https://www.iberopuebla.mx": {
-"s": 200,
-"final": "https://www.iberopuebla.mx",
-"where": [
-"puebla/uni4"
-]
-},
-"https://www.maastrichtuniversity.nl": {
-"s": 200,
-"final": "https://www.maastrichtuniversity.nl",
-"where": [
-"maastricht/uni0"
-]
-},
-"https://www.zuyd.nl/en": {
-"s": 200,
-"final": "https://www.zuyd.nl/en",
-"where": [
-"maastricht/uni1"
-]
-},
-"https://www.hec.uliege.be": {
-"s": 200,
-"final": "https://www.hec.uliege.be/cms/c_7098604/fr/hec",
-"where": [
-"liege/uni0"
-]
-},
-"https://www.hepl.be": {
-"s": 200,
-"final": "https://www.hepl.be/fr",
-"where": [
-"liege/uni1"
-]
-},
-"https://www.ase.ro": {
-"s": 200,
-"final": "https://ase.ro/",
-"where": [
-"bucarest/uni0"
-]
-},
-"https://upb.ro/en/": {
-"s": 200,
-"final": "https://upb.ro/en/",
-"where": [
-"bucarest/uni1"
-]
-},
-"https://unibuc.ro/?lang=en": {
-"s": 200,
-"final": "https://unibuc.ro/?lang=en",
-"where": [
-"bucarest/uni2"
-]
-},
-"https://www.rau.ro": {
-"s": 200,
-"final": "https://www.rau.ro",
-"where": [
-"bucarest/uni3"
-]
-},
-"https://www.efzg.unizg.hr": {
-"s": 200,
-"final": "https://www.efzg.unizg.hr",
-"where": [
-"zagreb/uni0"
-]
-},
-"https://www.zsem.hr": {
-"s": 200,
-"final": "https://zsem.hr/",
-"where": [
-"zagreb/uni1"
-]
-},
-"https://www.bak.hr": {
-"s": 200,
-"final": "https://www.bak.hr",
-"where": [
-"zagreb/uni2"
-]
-},
-"https://www.uni-mainz.de/en/": {
-"s": 200,
-"final": "https://www.uni-mainz.de/en/",
-"where": [
-"mayence/uni0"
-]
-},
-"https://www.hs-mainz.de/en/": {
-"s": 200,
-"final": "https://www.hs-mainz.de/en/",
-"where": [
-"mayence/uni1"
-]
-},
-"https://www.hs-rm.de/en/": {
-"s": 200,
-"final": "https://www.hs-rm.de/en/",
-"where": [
-"mayence/uni2"
-]
-},
-"https://www.ebs.edu/en": {
-"s": 200,
-"final": "https://www.ebs.edu/en",
-"where": [
-"mayence/uni3"
-]
-},
-"https://www.uni-frankfurt.de/en": {
-"s": 200,
-"final": "https://www.uni-frankfurt.de/en",
-"where": [
-"francfort/uni0"
-]
-},
-"https://www.frankfurt-university.de/en/": {
-"s": 404,
-"final": null,
-"where": [
-"francfort/uni1"
-]
-},
-"https://www.frankfurt-school.de/en": {
-"s": 200,
-"final": "https://www.frankfurt-school.de/en",
-"where": [
-"francfort/uni2"
-]
-},
-"https://www.rug.nl/feb/": {
-"s": 200,
-"final": "https://www.rug.nl/feb/",
-"where": [
-"groningue/uni0"
-]
-},
-"https://www.hanze.nl/en": {
-"s": 200,
-"final": "https://www.hanze.nl/en",
-"where": [
-"groningue/uni1"
-]
-},
-"https://www.sdu.dk/en": {
-"s": 200,
-"final": "https://www.sdu.dk/en",
-"where": [
-"odense/uni0"
-]
-},
-"https://www.eal.dk/en": {
-"s": 404,
-"final": null,
-"where": [
-"odense/uni1"
-]
-},
-"https://www.utu.fi/en": {
-"s": 200,
-"final": "https://www.utu.fi/en",
-"where": [
-"turku/uni0"
-]
-},
-"https://www.abo.fi/en/": {
-"s": 200,
-"final": "https://www.abo.fi/en/",
-"where": [
-"turku/uni1"
-]
-},
-"https://www.unive.it/web/en": {
-"s": 200,
-"final": "https://www.unive.it/web/it/82/404",
-"where": [
-"venise/uni0"
-]
-},
-"https://www.pucpr.br": {
-"s": 520,
-"final": null,
-"where": [
-"curitiba/uni0"
-]
-},
-"https://ufpr.br": {
-"s": 200,
-"final": "https://ufpr.br",
-"where": [
-"curitiba/uni1"
-]
-},
-"https://www.up.edu.br": {
-"s": 403,
-"final": null,
-"where": [
-"curitiba/uni2"
-]
-},
-"https://www.icesi.edu.co": {
-"s": 200,
-"final": "https://www.icesi.edu.co",
-"where": [
-"cali/uni0"
-]
-},
-"https://www.javerianacali.edu.co": {
-"s": 200,
-"final": "https://www.javerianacali.edu.co",
-"where": [
-"cali/uni1"
-]
-},
-"https://www.uni-sofia.bg/index.php/eng": {
-"s": 200,
-"final": "https://www.uni-sofia.bg/index.php/eng",
-"where": [
-"sofia/uni0"
-]
-},
-"https://www.unwe.bg/en": {
-"s": 403,
-"final": null,
-"where": [
-"sofia/uni1"
-]
-},
-"https://tu-sofia.bg/?lang=en": {
-"s": 200,
-"final": "https://tu-sofia.bg/en",
-"where": [
-"sofia/uni2"
-]
-},
-"https://nbu.bg/en": {
-"s": 200,
-"final": "https://nbu.bg/en",
-"where": [
-"sofia/uni3"
-]
-},
-"https://esfam.tu-sofia.bg": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"sofia/uni4"
-]
-},
-"https://www.deusto.es/en": {
-"s": 403,
-"final": null,
-"where": [
-"bilbao/uni0"
-]
-},
-"https://www.ehu.eus/en": {
-"s": 200,
-"final": "https://www.ehu.eus/en/en-home",
-"where": [
-"bilbao/uni1"
-]
-},
-"https://www.ef.uni-lj.si/en": {
-"s": 200,
-"final": "https://www.ef.uni-lj.si/en",
-"where": [
-"ljubljana/uni0"
-]
-},
-"https://www.gea-college.si/en": {
-"s": 200,
-"final": "https://gea-college.si/",
-"where": [
-"ljubljana/uni1"
-]
-},
-"https://www.mci.edu/en": {
-"s": 200,
-"final": "https://www.mci.edu/en",
-"where": [
-"innsbruck/uni0"
-]
-},
-"https://www.uibk.ac.at/en/": {
-"s": 200,
-"final": "https://www.uibk.ac.at/en/",
-"where": [
-"innsbruck/uni1"
-]
-},
-"https://www.hochschule-bochum.de/en/": {
-"s": 200,
-"final": "https://www.hochschule-bochum.de/en/",
-"where": [
-"bochum/uni0"
-]
-},
-"https://www.fh-dortmund.de/en/": {
-"s": 200,
-"final": "https://www.fh-dortmund.de/index.php?loc=en",
-"where": [
-"bochum/uni2"
-]
-},
-"https://www.ucc.ie/en/": {
-"s": 200,
-"final": "https://www.ucc.ie/en/",
-"where": [
-"cork/uni0"
-]
-},
-"https://www.mtu.ie": {
-"s": 200,
-"final": "https://www.mtu.ie",
-"where": [
-"cork/uni1"
-]
-},
-"https://www.uni-muenster.de/en/": {
-"s": 200,
-"final": "https://www.uni-muenster.de/en/",
-"where": [
-"munster/uni0"
-]
-},
-"https://www.fh-muenster.de/en/": {
-"s": 200,
-"final": "https://www.fh-muenster.de/en/",
-"where": [
-"munster/uni1"
-]
-},
-"https://www.strath.ac.uk": {
-"s": 200,
-"final": "https://www.strath.ac.uk",
-"where": [
-"glasgow/uni0"
-]
-},
-"https://www.gla.ac.uk": {
-"s": 200,
-"final": "https://www.gla.ac.uk",
-"where": [
-"glasgow/uni1"
-]
-},
-"https://www.gcu.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"glasgow/uni2"
-]
-},
-"https://www.uws.ac.uk": {
-"s": 200,
-"final": "https://www.uws.ac.uk",
-"where": [
-"glasgow/uni3"
-]
-},
-"https://www.ul.ie": {
-"s": 200,
-"final": "https://www.ul.ie",
-"where": [
-"limerick/uni0"
-]
-},
-"https://tus.ie": {
-"s": 200,
-"final": "https://tus.ie",
-"where": [
-"limerick/uni1"
-]
-},
-"https://www.nhh.no/en/": {
-"s": 200,
-"final": "https://www.nhh.no/en/",
-"where": [
-"bergen/uni0"
-]
-},
-"https://www.oulu.fi/en": {
-"s": 200,
-"final": "https://www.oulu.fi/en",
-"where": [
-"oulu/uni0"
-]
-},
-"https://www.oamk.fi/en": {
-"s": 200,
-"final": "https://oamk.fi/en/",
-"where": [
-"oulu/uni1"
-]
-},
-"https://www.iteso.mx": {
-"s": 200,
-"final": "https://www.iteso.mx",
-"where": [
-"guadalajara/uni0"
-]
-},
-"https://www.udg.mx": {
-"s": 200,
-"final": "https://www.udg.mx",
-"where": [
-"guadalajara/uni1"
-]
-},
-"https://tec.mx/en/guadalajara": {
-"s": 404,
-"final": null,
-"where": [
-"guadalajara/uni2"
-]
-},
-"https://www.thu.edu.tw/web/en/": {
-"s": 400,
-"final": null,
-"where": [
-"taichung/uni0"
-]
-},
-"https://www.fcu.edu.tw/en/": {
-"s": 200,
-"final": "https://www.fcu.edu.tw/en/",
-"where": [
-"taichung/uni1"
-]
-},
-"https://www.nchu.edu.tw/en-index": {
-"s": 200,
-"final": "https://www.nchu.edu.tw/en-index",
-"where": [
-"taichung/uni2"
-]
-},
-"https://www.pu.edu.tw/?Lang=en": {
-"s": 404,
-"final": null,
-"where": [
-"taichung/uni3"
-]
-},
-"https://www.ntcu.edu.tw": {
-"s": 200,
-"final": "https://www.ntcu.edu.tw",
-"where": [
-"taichung/uni4"
-]
-},
-"https://rbs.uir.ac.ma": {
-"s": 200,
-"final": "https://rbs.uir.ac.ma",
-"where": [
-"rabat/uni0"
-]
-},
-"https://um6p.ma/en": {
-"s": 200,
-"final": "https://um6p.ma/en",
-"where": [
-"rabat/uni1"
-]
-},
-"https://www.kaist.ac.kr/en/": {
-"s": 200,
-"final": "https://www.kaist.ac.kr/en/",
-"where": [
-"daejeon/uni0"
-]
-},
-"https://www.solbridge.ac.kr": {
-"s": 200,
-"final": "https://www.solbridge.ac.kr/story/main/index.jsp",
-"where": [
-"daejeon/uni1"
-]
-},
-"https://plus.cnu.ac.kr/html/en/": {
-"s": 200,
-"final": "https://plus.cnu.ac.kr/html/en/",
-"where": [
-"daejeon/uni2"
-]
-},
-"https://www.uma.es": {
-"s": 200,
-"final": "https://www.uma.es",
-"where": [
-"malaga/uni0"
-]
-},
-"https://www.dal.ca": {
-"s": 200,
-"final": "https://www.dal.ca",
-"where": [
-"halifax/uni0"
-]
-},
-"https://www.smu.ca": {
-"s": 200,
-"final": "https://www.smu.ca",
-"where": [
-"halifax/uni1"
-]
-},
-"https://www.uni-hamburg.de/en.html": {
-"s": 200,
-"final": "https://www.uni-hamburg.de/en.html",
-"where": [
-"hambourg/uni0"
-]
-},
-"https://www.the-klu.org": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
-"final": null,
-"where": [
-"hambourg/uni1"
-]
-},
-"https://www.ebc-hochschule.de": {
-"s": 200,
-"final": "https://www.eso.de/marken/unsere-hochschulen/ebc-hochschule",
-"where": [
-"hambourg/uni2"
-]
-},
-"https://www.uantwerpen.be/en/": {
-"s": 200,
-"final": "https://www.uantwerpen.be/en/",
-"where": [
-"anvers/uni0"
-]
-},
-"https://www.kdg.be/en": {
-"s": 200,
-"final": "https://www.kdg.be/en",
-"where": [
-"anvers/uni1"
-]
-},
-"https://www.thomasmore.be/en": {
-"s": 200,
-"final": "https://thomasmore.be/en",
-"where": [
-"anvers/uni2"
-]
-},
-"https://www.ap.be/en": {
-"s": 200,
-"final": "https://www.ap.be/en",
-"where": [
-"anvers/uni3"
-]
-},
-"https://www.unisg.ch/en/": {
-"s": "ERR TimeoutError The read operation timed out",
-"final": null,
-"where": [
-"saintgall/uni0"
-]
-},
-"https://www.ost.ch/en": {
-"s": 200,
-"final": "https://www.ost.ch/en",
-"where": [
-"saintgall/uni1"
-]
-},
-"https://www.fau.eu": {
-"s": 200,
-"final": "https://www.fau.eu",
-"where": [
-"nuremberg/uni0"
-]
-},
-"https://www.th-nuernberg.eu": {
-"s": 200,
-"final": "https://www.th-nuernberg.de/en/",
-"where": [
-"nuremberg/uni1"
-]
-},
-"https://www.tilburguniversity.edu": {
-"s": 200,
-"final": "https://www.tilburguniversity.edu",
-"where": [
-"tilburg/uni0"
-]
-},
-"https://fontys.nl/en": {
-"s": 200,
-"final": "https://www.fontys.nl/en/Home.htm",
-"where": [
-"tilburg/uni1"
-]
-},
-"https://www.avans.nl/international": {
-"s": 200,
-"final": "https://www.avans.nl/en",
-"where": [
-"tilburg/uni2"
-]
-},
-"https://www.buas.nl/en": {
-"s": 403,
-"final": null,
-"where": [
-"tilburg/uni3"
-]
-},
-"https://www.shu.ac.uk": {
-"s": 200,
-"final": "https://www.shu.ac.uk",
-"where": [
-"sheffield/uni0"
-]
-},
-"https://www.sheffield.ac.uk": {
-"s": 200,
-"final": "https://sheffield.ac.uk/",
-"where": [
-"sheffield/uni1"
-]
-},
-"https://www.usal.es": {
-"s": 200,
-"final": "https://usal.es/",
-"where": [
-"salamanque/uni0"
-]
-},
-"https://www.uaic.ro/en/": {
-"s": 200,
-"final": "https://www.uaic.ro/en/",
-"where": [
-"iasi/uni0"
-]
-},
-"https://www.iimk.ac.in": {
-"s": 200,
-"final": "https://www.iimk.ac.in",
-"where": [
-"kozhikode/uni0"
-]
-},
-"https://www.whu.edu/en/": {
-"s": 200,
-"final": "https://www.whu.edu/en/",
-"where": [
-"vallendar/uni0"
-]
-},
-"https://www.hs-koblenz.de/en": {
-"s": 404,
-"final": null,
-"where": [
-"vallendar/uni1"
-]
-},
-"https://www.nsysu.edu.tw/?Lang=en": {
-"s": 200,
-"final": "https://www.nsysu.edu.tw/?Lang=en",
-"where": [
-"kaohsiung/uni0"
-]
-},
-"https://www.nkust.edu.tw/?Lang=en": {
-"s": 404,
-"final": null,
-"where": [
-"kaohsiung/uni1"
-]
-},
-"https://www.isu.edu.tw/?Lang=en": {
-"s": 200,
-"final": "https://www.isu.edu.tw/?Lang=en",
-"where": [
-"kaohsiung/uni2"
-]
-},
-"https://www.wzu.edu.tw": {
-"s": 200,
-"final": "https://www.wzu.edu.tw",
-"where": [
-"kaohsiung/uni3"
-]
-},
-"https://www.sysu.edu.cn/sysuen/": {
-"s": 200,
-"final": "https://www.sysu.edu.cn/sysuen/",
-"where": [
-"canton/uni0"
-]
-},
-"https://www.scut.edu.cn/en/": {
-"s": "ERR URLError <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake fail",
-"final": null,
-"where": [
-"canton/uni1"
-]
-},
-"https://www.gdufs.edu.cn": {
-"s": 200,
-"final": "https://www.gdufs.edu.cn",
-"where": [
-"canton/uni2"
-]
-},
-"https://en.whu.edu.cn": {
-"s": 200,
-"final": "https://en.whu.edu.cn",
-"where": [
-"wuhan/uni0"
-]
-},
-"https://english.hust.edu.cn": {
-"s": 200,
-"final": "https://english.hust.edu.cn",
-"where": [
-"wuhan/uni1"
-]
-},
-"https://english.zuel.edu.cn": {
-"s": 200,
-"final": "https://english.zuel.edu.cn",
-"where": [
-"wuhan/uni2"
-]
-},
-"https://english.whut.edu.cn": {
-"s": "ERR URLError <urlopen error timed out>",
-"final": null,
-"where": [
-"wuhan/uni3"
-]
-},
-"https://www.wit.edu.cn": {
-"s": 200,
-"final": "https://www.wit.edu.cn",
-"where": [
-"wuhan/uni4"
-]
-},
-"https://www.uwa.edu.au": {
-"s": 200,
-"final": "https://www.uwa.edu.au/home",
-"where": [
-"perth/uni0"
-]
-},
-"https://www.curtin.edu.au": {
-"s": 200,
-"final": "https://www.curtin.edu.au",
-"where": [
-"perth/uni1"
-]
-},
-"https://www.ecu.edu.au": {
-"s": 200,
-"final": "https://www.ecu.edu.au",
-"where": [
-"perth/uni2"
-]
-},
-"https://www.anu.edu.au": {
-"s": 200,
-"final": "https://www.anu.edu.au",
-"where": [
-"canberra/uni0"
-]
-},
-"https://www.canberra.edu.au": {
-"s": 200,
-"final": "https://www.canberra.edu.au",
-"where": [
-"canberra/uni1"
-]
-},
-"https://www.jyu.fi/en": {
-"s": 200,
-"final": "https://www.jyu.fi/en",
-"where": [
-"jyvaskyla/uni0"
-]
-},
-"https://www.jamk.fi/en": {
-"s": 200,
-"final": "https://www.jamk.fi/en",
-"where": [
-"jyvaskyla/uni1"
-]
-},
-"https://www.uwasa.fi/en": {
-"s": 200,
-"final": "https://www.uwasa.fi/en",
-"where": [
-"vaasa/uni0"
-]
-},
-"https://www.hanken.fi/en": {
-"s": 200,
-"final": "https://www.hanken.fi/en",
-"where": [
-"vaasa/uni1"
-]
-},
-"https://www.ulacit.ac.cr": {
-"s": 403,
-"final": null,
-"where": [
-"sanjose/uni0"
-]
-},
-"https://www.ucr.ac.cr": {
-"s": 200,
-"final": "https://www.ucr.ac.cr",
-"where": [
-"sanjose/uni1"
-]
-},
-"https://www.ulead.ac.cr": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
-"final": null,
-"where": [
-"sanjose/uni2"
-]
-},
-"https://www.um.edu.mo": {
-"s": 200,
-"final": "https://www.um.edu.mo",
-"where": [
-"macao/uni0"
-]
-},
-"https://www.must.edu.mo/en": {
-"s": 200,
-"final": "https://www.must.edu.mo/index.html?locale=en_US",
-"where": [
-"macao/uni1"
-]
-},
-"https://www.ucy.ac.cy/?lang=en": {
-"s": 403,
-"final": null,
-"where": [
-"nicosie/uni0"
-]
-},
-"https://www.unic.ac.cy": {
-"s": 200,
-"final": "https://www.unic.ac.cy",
-"where": [
-"nicosie/uni1"
-]
-},
-"https://euc.ac.cy/en/": {
-"s": 200,
-"final": "https://euc.ac.cy/en/",
-"where": [
-"nicosie/uni2"
-]
-},
-"https://www.frederick.ac.cy": {
-"s": 503,
-"final": null,
-"where": [
-"nicosie/uni3"
-]
-},
-"https://cdacollege.ac.cy": {
-"s": 200,
-"final": "https://www.cdacollege.ac.cy/",
-"where": [
-"nicosie/uni4"
-]
-},
-"https://www.birmingham.ac.uk": {
-"s": 200,
-"final": "https://www.birmingham.ac.uk",
-"where": [
-"birmingham/uni0"
-]
-},
-"https://www.aston.ac.uk": {
-"s": 403,
-"final": null,
-"where": [
-"birmingham/uni1"
-]
-},
-"https://www.bcu.ac.uk": {
-"s": 200,
-"final": "https://www.bcu.ac.uk",
-"where": [
-"birmingham/uni2"
-]
-},
-"https://www.hhl.de/en/": {
-"s": 404,
-"final": null,
-"where": [
-"leipzig/uni0"
-]
-},
-"https://www.uni-leipzig.de/en": {
-"s": 404,
-"final": null,
-"where": [
-"leipzig/uni1"
-]
-},
-"https://www.lunduniversity.lu.se": {
-"s": 200,
-"final": "https://www.lunduniversity.lu.se",
-"where": [
-"lund/uni0"
-]
-},
-"https://www.ntnu.edu": {
-"s": 200,
-"final": "https://www.ntnu.edu",
-"where": [
-"trondheim/uni0"
-]
-},
-"https://www.uni-graz.at/en/": {
-"s": 200,
-"final": "https://www.uni-graz.at/en/",
-"where": [
-"graz/uni0"
-]
-},
-"https://www.fh-joanneum.at/en/": {
-"s": 200,
-"final": "https://www.fh-joanneum.at/en/",
-"where": [
-"graz/uni1"
-]
-},
-"https://ue.poznan.pl/en/": {
-"s": 200,
-"final": "https://ue.poznan.pl/en/university/",
-"where": [
-"poznan/uni0"
-]
-},
-"https://put.poznan.pl/en": {
-"s": 200,
-"final": "https://put.poznan.pl/en",
-"where": [
-"poznan/uni1"
-]
-},
-"https://www.ncl.ac.uk": {
-"s": 200,
-"final": "https://www.ncl.ac.uk",
-"where": [
-"newcastle/uni0"
-]
-},
-"https://www.northumbria.ac.uk": {
-"s": 200,
-"final": "https://www.northumbria.ac.uk",
-"where": [
-"newcastle/uni1"
-]
-},
-"https://www.immigration.govt.nz/visas/fee-paying-student-visa/": {
-"s": 200,
-"final": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/",
-"where": [
-"ctry:Nouvelle-Zélande"
-]
-},
-"https://educationmalaysia.gov.my": {
-"s": 200,
-"final": "https://educationmalaysia.gov.my",
-"where": [
-"ctry:Malaisie"
-]
-},
-"https://evisa.gov.vn": {
-"s": 200,
-"final": "https://evisa.gov.vn",
-"where": [
-"ctry:Vietnam"
-]
-},
-"https://immigration.gov.ph": {
-"s": "ERR URLError <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of ",
-"final": null,
-"where": [
-"ctry:Philippines"
-]
-},
-"https://evisa.imigrasi.go.id": {
-"s": 403,
-"final": null,
-"where": [
-"ctry:Indonésie"
-]
-},
-"https://indianvisaonline.gov.in": {
-"s": 200,
-"final": "https://indianvisaonline.gov.in",
-"where": [
-"ctry:Inde"
-]
-},
-"https://www.gub.uy/tramites/residencia-legal-temporaria": {
-"s": 200,
-"final": "https://www.gub.uy/tramites/residencia-legal-temporaria",
-"where": [
-"ctry:Uruguay"
-]
-},
-"https://www.migracion.go.cr": {
-"s": 403,
-"final": null,
-"where": [
-"ctry:Costa Rica"
-]
-},
-"https://www.fsm.gov.mo/psp/eng/": {
-"s": 200,
-"final": "https://www.fsm.gov.mo/psp/eng/",
-"where": [
-"ctry:Chine (Macao)"
-]
-},
-"https://www.visaforchina.cn": {
-"s": 200,
-"final": "https://www.visaforchina.cn",
-"where": [
-"ctry:Chine"
-]
-},
-"https://www.boca.gov.tw/cp-166-284-6f5f7-2.html": {
-"s": 200,
-"final": "https://www.boca.gov.tw/cp-166-284-6f5f7-2.html",
-"where": [
-"ctry:Taïwan"
-]
-},
-"https://overseas.mofa.go.kr/fr-fr/index.do": {
-"s": 307,
-"final": null,
-"where": [
-"ctry:Corée du Sud"
-]
-},
-"https://www.studyinjapan.go.jp/fr/planning/immigration-procedures/index.html": {
-"s": 200,
-"final": "https://www.studyinjapan.go.jp/fr/planning/immigration-procedures/",
-"where": [
-"ctry:Japon"
-]
-},
-"https://www.ica.gov.sg/reside/STP/apply/IHL": {
-"s": 200,
-"final": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student's-pass-application-renewal/institutes-of-higher-learning",
-"where": [
-"ctry:Singapour"
-]
-},
-"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500": {
-"s": 200,
-"final": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500",
-"where": [
-"ctry:Australie"
-]
-},
-"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/etudier-canada/permis-etudes.html": {
-"s": "ERR TimeoutError The read operation timed out",
-"final": null,
-"where": [
-"ctry:Canada"
-]
-},
-"https://travel.state.gov/content/travel/en/us-visas/study/exchange.html": {
-"s": 403,
-"final": null,
-"where": [
-"ctry:États-Unis"
-]
-},
-"https://consulmex.sre.gob.mx/francia/": {
-"s": 200,
-"final": "https://consulmex.sre.gob.mx/francia/",
-"where": [
-"ctry:Mexique"
-]
-},
-"https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-estudiante": {
-"s": 200,
-"final": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-estudiante",
-"where": [
-"ctry:Argentine"
-]
-},
-"https://serviciomigraciones.cl/residencia-temporal/subcategorias/estudiantes/": {
-"s": 200,
-"final": "https://serviciomigraciones.cl/residencia-temporal/subcategorias/estudiantes/",
-"where": [
-"ctry:Chili"
-]
-},
-"https://www.gov.br/mre/pt-br/consulado-paris": {
-"s": 200,
-"final": "https://www.gov.br/mre/pt-br/consulado-paris",
-"where": [
-"ctry:Brésil"
-]
-},
-"https://www.cancilleria.gov.co/tramites_servicios/visa": {
-"s": 403,
-"final": null,
-"where": [
-"ctry:Colombie"
-]
-},
-"https://www.gob.pe/12923-cambio-de-calidad-migratoria-temporal-solicitar-cambio-de-calidad-migratoria-por-formacion-temporal": {
-"s": 200,
-"final": "https://www.gob.pe/12923-cambio-de-calidad-migratoria-temporal-solicitar-cambio-de-calidad-migratoria-por-formacion-temporal",
-"where": [
-"ctry:Pérou"
-]
-},
-"https://www.gov.uk/student-visa": {
-"s": 200,
-"final": "https://www.gov.uk/student-visa",
-"where": [
-"ctry:Royaume-Uni"
-]
-},
-"https://www.sem.admin.ch": {
-"s": 200,
-"final": "https://www.sem.admin.ch/fr",
-"where": [
-"ctry:Suisse"
-]
-},
-"https://www.dha.gov.za": {
-"s": 200,
-"final": "https://www.dha.gov.za",
-"where": [
-"ctry:Afrique du Sud"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Maroc"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Tunisie"
-]
-},
-"https://e-ikamet.goc.gov.tr": {
-"s": "ERR URLError <urlopen error _ssl.c:994: The handshake operation timed out>",
-"final": null,
-"where": [
-"ctry:Turquie"
-]
-},
-"https://icp.gov.ae": {
-"s": 200,
-"final": "https://icp.gov.ae",
-"where": [
-"ctry:Émirats arabes unis"
-]
-},
-"https://portal.moi.gov.qa": {
-"s": "ERR URLError <urlopen error [Errno 101] Network is unreachable>",
-"final": null,
-"where": [
-"ctry:Qatar"
-]
-},
-"https://www.immd.gov.hk/eng/services/visas/study.html": {
-"s": 200,
-"final": "https://www.immd.gov.hk/eng/services/visas/study.html",
-"where": [
-"ctry:Hong Kong (Chine)"
-]
-},
-"https://www.thaievisa.go.th": {
-"s": 200,
-"final": "https://www.thaievisa.go.th",
-"where": [
-"ctry:Thaïlande"
-]
-},
-"https://immigration.go.ke": {
-"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
-"final": null,
-"where": [
-"ctry:Kenya"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/lituanie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/lituanie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Lituanie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/lettonie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/lettonie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Lettonie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/estonie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/estonie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Estonie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/grece/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/grece/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Grèce"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/slovaquie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovaquie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Slovaquie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/roumanie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/roumanie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Roumanie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/croatie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/croatie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Croatie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/bulgarie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bulgarie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Bulgarie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/slovenie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/slovenie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Slovénie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/chypre/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/chypre/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Chypre"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/irlande/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/irlande/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Irlande"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/portugal/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/portugal/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Portugal"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/allemagne/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/allemagne/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Allemagne"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/espagne/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/espagne/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Espagne"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/pays-bas/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/pays-bas/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Pays-Bas"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/danemark/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/danemark/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Danemark"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/italie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/italie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Italie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/autriche/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/autriche/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Autriche"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-tcheque/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/republique-tcheque/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Tchéquie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/hongrie/conseils-aux-voyageurs-entree-sejour": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/hongrie/conseils-aux-voyageurs-entree-sejour",
-"where": [
-"ctry:Hongrie"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/pologne/conseils-aux-voyageurs-entree-sejour": {
+"https://www.hhl.de": {
 "s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/pologne/conseils-aux-voyageurs-entree-sejour",
+"final": "https://www.hhl.de",
 "where": [
-"ctry:Pologne"
+"fix"
 ]
 },
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/suede/conseils-aux-voyageurs-entree-sejour": {
+"https://www.uni-leipzig.de": {
 "s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/suede/conseils-aux-voyageurs-entree-sejour",
+"final": "https://www.uni-leipzig.de",
 "where": [
-"ctry:Suède"
+"fix"
 ]
 },
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/finlande/conseils-aux-voyageurs-entree-sejour": {
+"https://www.acem.sjtu.edu.cn": {
 "s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/finlande/conseils-aux-voyageurs-entree-sejour",
+"final": "https://www.acem.sjtu.edu.cn",
 "where": [
-"ctry:Finlande"
+"fix"
 ]
 },
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/belgique/conseils-aux-voyageurs-entree-sejour": {
+"https://www.ucd.ie": {
 "s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/belgique/conseils-aux-voyageurs-entree-sejour",
+"final": "https://www.ucd.ie",
 "where": [
-"ctry:Belgique"
+"fix"
 ]
 },
-"https://www.diplomatie.gouv.fr/fr/information-par-pays/norvege/conseils-aux-voyageurs-entree-sejour": {
+"https://tu-sofia.bg": {
 "s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/norvege/conseils-aux-voyageurs-entree-sejour",
+"final": "https://tu-sofia.bg/bg",
 "where": [
-"ctry:Norvège"
+"fix"
 ]
 }
 }
