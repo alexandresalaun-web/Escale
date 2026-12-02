@@ -1,1 +1,12 @@
-{"vilnius": "https://livingcost.org/cost/lithuania/vilnius", "athenes": "https://livingcost.org/cost/greece/athens", "hanoi": "https://livingcost.org/cost/vietnam/hanoi", "sherbrooke": "https://livingcost.org/cost/canada/qc/sherbrooke", "bratislava": "https://livingcost.org/cost/slovakia/bratislava", "riga": "https://livingcost.org/cost/latvia/riga", "tallinn": "https://livingcost.org/cost/estonia/tallinn", "porto": "https://livingcost.org/cost/portugal/porto", "rotterdam": "https://livingcost.org/cost/netherlands/rotterdam", "grenade": "https://livingcost.org/cost/spain/granada", "bangkok_test": "https://livingcost.org/cost/thailand/bangkok", "monterrey": "https://livingcost.org/cost/mexico/monterrey", "montevideo": "https://livingcost.org/cost/uruguay/montevideo", "newdelhi": "https://livingcost.org/cost/india/delhi", "lappeenranta": "https://livingcost.org/cost/finland/lappeenranta", "nagoya": "https://livingcost.org/cost/japan/nagoya", "pampelune": "https://livingcost.org/cost/spain/pamplona", "maastricht": "https://livingcost.org/cost/netherlands/maastricht", "cologne": "https://livingcost.org/cost/germany/cologne", "gand": "https://livingcost.org/cost/belgium/ghent", "linkoping": "https://livingcost.org/cost/sweden/linkoping", "valparaiso": "https://livingcost.org/cost/chile/valparaiso", "puebla": "https://livingcost.org/cost/mexico/puebla", "liege": "https://livingcost.org/cost/belgium/liege", "bucarest": "https://livingcost.org/cost/romania/bucharest", "zagreb": "https://livingcost.org/cost/croatia/zagreb", "mayence": "https://livingcost.org/cost/germany/mainz", "francfort": "https://livingcost.org/cost/germany/frankfurt", "groningue": "https://livingcost.org/cost/netherlands/groningen", "odense": "https://livingcost.org/cost/denmark/odense", "turku": "https://livingcost.org/cost/finland/turku"}
+{
+"venise": "https://livingcost.org/cost/italy/venice",
+"curitiba": "https://livingcost.org/cost/brazil/curitiba",
+"cali": "https://livingcost.org/cost/colombia/cali",
+"sofia": "https://livingcost.org/cost/bulgaria/sofia",
+"bilbao": "https://livingcost.org/cost/spain/bilbao",
+"ljubljana": "https://livingcost.org/cost/slovenia/ljubljana",
+"innsbruck": "https://livingcost.org/cost/austria/innsbruck",
+"bochum": "https://livingcost.org/cost/germany/bochum",
+"cork": "https://livingcost.org/cost/ireland/cork",
+"munster": "https://livingcost.org/cost/germany/munster"
+}
