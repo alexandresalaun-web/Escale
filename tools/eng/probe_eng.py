@@ -31,12 +31,13 @@ with sync_playwright() as p:
             try:
                 if u.lower().split('?')[0].endswith('.pdf'): pdf(code,i,u);continue
                 pg=CTX.new_page()
-                pg.goto(u,timeout=120000,wait_until='commit');pg.wait_for_load_state('domcontentloaded',timeout=90000);pg.wait_for_timeout(5000)
+                pg.goto(u,timeout=120000,wait_until='commit');pg.wait_for_load_state('domcontentloaded',timeout=90000);pg.wait_for_timeout(15000 if 'moveon' in u else 5000)
                 t=None
                 for _ in range(3):
                     try:t=pg.evaluate(JS);break
                     except Exception:pg.wait_for_timeout(5000)
                 if t is None:t=pg.inner_text('body')
                 open(f'tools/eng/out/{code}_{i}.txt','w').write(u+'\n'+t)
+                open(f'tools/eng/out/{code}_{i}.html','w').write(pg.content())
                 print(code,i,len(t),flush=True);pg.close()
             except Exception as e:print(code,i,'ERR',str(e)[:150],flush=True)
