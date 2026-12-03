@@ -1,26 +1,66 @@
-{"CS":["https://mobility.centralesupelec.fr/sites/mobility/files/inline-files/S8IA%20Etablissements%20ouverts%202025-26.pdf","https://mobility.centralesupelec.fr/sites/mobility/files/inline-files/Mobility%20DD%20ouverts%2024-25_1.pdf","https://mobility.centralesupelec.fr/"],
-"ECLI":["https://centralelille.fr/en/international/partir-a-linternational/nos-partenaires/"],
-"ECM":["https://centrale-mediterranee.fr/en/international/international-partners"],
-"ECN":["https://www.ec-nantes.fr/english-version/international/our-international-networks","https://www.ec-nantes.fr/english-version/partners-and-networks"],
-"ECL":["https://www.ec-lyon.fr/en/international","https://www.ec-lyon.fr/international/partir-a-l-etranger"],
-"X":["https://www.polytechnique.edu/en/school/international/international-partners"],
-"PONTS":["https://ecoledesponts.fr/sites/default/files/pages/documents/Accords%20mobilit%C3%A9%20non%20dipl%C3%B4mante%20-%20Avril%202026.pdf","https://ecoledesponts.fr/sites/default/files/pages/documents/accords_de_double_diplome_mars_2025_0.pdf"],
-"ENSTA":["https://www.ensta-paris.fr/en/partner-universities-and-double-degree-agreements","https://www.ensta.fr/en/node/156"],
-"MINES":["https://www.minesparis.psl.eu/en/international-3/go-abroad/","https://www.minesparis.psl.eu/en/international-3/strategy-and-partnerships/"],
-"IMTA":["https://www.imt-atlantique.fr/en/international?page=0","https://www.imt-atlantique.fr/fr/international"],
-"TPT":["https://www.telecom-paris.fr/en/international/study-abroad/programs","https://www.telecom-paris.fr/en/international/strategy"],
-"INSAR":["https://www.insa-rennes.fr/partnerships-exchange-programs.html"],
-"INSAT":["https://international.insa-toulouse.fr/?p=671","https://www.insa-toulouse.fr/en/international-6/"],
-"N7":["https://www.enseeiht.fr/en/coming-to-n7/exchange-agreement.html"],
-"UTC":["https://www.utc.fr/en/international-relations/international-partnerships/","https://www.utc.fr/en/international/mobilite-internationale/"],
-"UTT":["https://www.utt.fr/international"],
-"UTBM":["https://utbm.fr/english/partner-universities"],
-"EPF":["https://www.epf.fr/en/international"],
-"ESILV":["https://www.esilv.fr/en/international/partner-universities/"],
-"EPITA":["https://www.epita.fr/universites-partenaires/"],
-"ESTP":["https://www.estp.fr/prestigious-university-partners"],
-"ISAE":["https://www.isae-supaero.fr/IMG/pdf/carte_universites_partenaires.pdf","https://isae-supaero.fr/en/international/student-room/studying-at-isae-supaero/our-partner-universities-246/our-partner-universities"],
-"IPSA":["https://www.ipsa.fr/en/?p=9836"],
-"ISEP":["https://www.isep.fr/international/"],
-"ESIEE":["https://www.esiee.fr/en/international/academic-partners"],
-"ENSIMAG":["https://ensimag.grenoble-inp.fr/en/companies/academic-partners"]}
+{
+"X": [
+"https://www.polytechnique.edu/ecole/ouverture-internationale/partenaires-linternational",
+"https://www.polytechnique.edu/en/our-partners-europe",
+"https://www.polytechnique.edu/en/our-partners-asia",
+"https://www.polytechnique.edu/en/our-partners-north-america",
+"https://www.polytechnique.edu/en/our-partners-latin-america",
+"https://www.polytechnique.edu/en/our-partners-middle-east",
+"https://www.polytechnique.edu/en/our-partners-oceania"
+],
+"ECL": [
+"https://www.ec-lyon.fr/international/mobilites-sortantes/mobilites-academiques"
+],
+"IMTA": [
+"https://www.imt-atlantique.fr/en/international/academic-partners"
+],
+"TPT": [
+"https://www.telecom-paris.fr/en/international/strategy/partnerships",
+"https://www.telecom-paris.fr/en/international/students/application-resources"
+],
+"UTBM": [
+"https://www.utbm.fr/en/english/partner-universities"
+],
+"UTT": [
+"https://www.utt.fr/partnerships"
+],
+"N7": [
+"https://www.enseeiht.fr/fr/international/mobilite-entrante/entrant-sous-accord.html"
+],
+"EPF": [
+"https://www.epf.fr/en/exchange-students-0"
+],
+"UTC": [
+"https://www.utc.fr/en/international-relations/our-partnerships/"
+],
+"ENSTA": [
+"https://www.ensta.fr/index.php/en/international/come-study-ensta/international-admission/enstas-partner-universities-dual-degree"
+],
+"ESTP": [
+"https://www.estp.fr/prestigious-university-partners",
+"https://www.estp.fr/en/prestigious-university-partners"
+],
+"ISAE": [
+"https://www.isae-supaero.fr/IMG/pdf/version-definitive-2022-anglais-v2.pdf",
+"https://www.isae-supaero.fr/IMG/pdf/carte_universites_partenaires.pdf"
+],
+"CS": [
+"https://mobility.centralesupelec.fr/sites/mobility/files/inline-files/S8IA%20Etablissements%20ouverts%202025-26.pdf",
+"https://mobility.centralesupelec.fr/sites/mobility/files/inline-files/Mobility%20DD%20ouverts%2024-25_1.pdf"
+],
+"ECAM": [
+"https://www.ecam.fr/en/international-partner-institutions/"
+],
+"JUNIA": [
+"https://www.junia.com/en/junia/certifications-network/international-academic-partnerships/"
+],
+"ESILV": [
+"https://www.esilv.fr/en/international/partner-universities/"
+],
+"INSA": [
+"https://www.insa-lyon.fr/en/map/partners-universities"
+],
+"ECLI": [
+"https://centralelille.fr/en/international/partir-a-linternational/nos-partenaires/"
+]
+}
