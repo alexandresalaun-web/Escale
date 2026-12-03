@@ -1,21 +1,37 @@
 {
-"ECN": [
-"https://ecn.adv-pub.moveonfr.com/home-page-1601/"
+"ECL": [
+"https://www.ec-lyon.fr/international/ouverture-internationale/universites-partenaires-et-campus-internationaux?page=0",
+"https://www.ec-lyon.fr/international/ouverture-internationale/universites-partenaires-et-campus-internationaux?page=1",
+"https://www.ec-lyon.fr/international/ouverture-internationale/universites-partenaires-et-campus-internationaux?page=2",
+"https://www.ec-lyon.fr/international/ouverture-internationale/universites-partenaires-et-campus-internationaux?page=3",
+"https://www.ec-lyon.fr/international/ouverture-internationale/universites-partenaires-et-campus-internationaux?page=4"
 ],
-"UTT": [
-"https://utt.adv-pub.moveonfr.com/home-page-partnership-utt/"
+"ESTACA": [
+"https://www.estaca.fr/en/international/partners/academics/",
+"https://www.estaca.fr/international/partenaires/academiques/"
+],
+"N7": [
+"https://portailmobiliteetudiante.inp-toulouse.fr/"
 ],
 "UTBM": [
-"https://www.utbm.fr/en/english/partner-universities"
+"http://www2.utbm.fr/international/universites-partenaires/amerique-du-nord.html",
+"http://www2.utbm.fr/international/universites-partenaires/europe.html",
+"http://www2.utbm.fr/international/universites-partenaires/asie.html",
+"http://www2.utbm.fr/international/universites-partenaires/amerique-du-sud.html",
+"http://www2.utbm.fr/international/universites-partenaires/amerique-latine.html",
+"http://www2.utbm.fr/international/universites-partenaires/afrique.html",
+"http://www2.utbm.fr/international/universites-partenaires/oceanie.html",
+"http://www2.utbm.fr/international/universites-partenaires/moyen-orient.html"
 ],
-"ISAE": [
-"https://www.isae-supaero.fr/IMG/pdf/carte_universites_partenaires.pdf"
+"ISEP": [
+"https://www.isep.fr/tous-les-partenaires/"
 ],
-"IMTA": [
-"https://www.imt-atlantique.fr/en/international/academic-partners"
+"JUNIA": [
+"https://www.junia.com/double-diplome/",
+"https://www.junia.com/fr/junia/international/erasmus-plus/",
+"https://www.junia.com/notre-reseau/"
 ],
 "EPF": [
-"https://www.epf.fr/en/exchange-students-0",
-"https://www.epf.fr/en/international"
+"https://www.epf.fr/en/international-policy-1"
 ]
 }
