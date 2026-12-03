@@ -1,0 +1,23 @@
+name: Partenaires écoles d'ingénieurs
+on:
+  workflow_dispatch:
+    inputs:
+      only: {description: 'codes', required: false, default: ''}
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install playwright && python -m playwright install --with-deps chromium && sudo apt-get install -y poppler-utils
+      - run: python tools/eng/probe_eng.py ${{ github.event.inputs.only }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/eng/out || true
+          git diff --cached --quiet || git commit -m "Partenaires écoles d'ingénieurs (relevé)"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push && break; sleep 5; done
