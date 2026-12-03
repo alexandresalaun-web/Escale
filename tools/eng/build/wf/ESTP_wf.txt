@@ -1,0 +1,73 @@
+The Polytechnic University of Tirana | Tirana | Albania
+Universiteit Gent | Ghent | Belgium
+The HEI of the Province of Liège | Liège | Belgium
+Czech Technical University in Prague | Prague | Czech Republic
+Tallinn University of Technology - Taltech | Tallinn | Estonia
+U. Bochum | Bochum | Germany
+TU Dresden | Dresden | Germany
+U. Karlsruhe | Karlsruhe | Germany
+TU München | Munich | Germany
+U. Stuttgart | Stuttgart | Germany
+RWTH | Aachen | Germany
+Aristotle U. of Thessaloniki | Thessaloniki | Greece
+Budapest University of Technology and Economics | Budapest | Hungary
+University College Dublin (UCD) | Dublin | Ireland
+Politecnico di Milano | Milan | Italy
+U. Florence | Florence | Italy
+U. Trento | Trento | Italy
+U. Pisa | Pisa | Italy
+NTNU | Trondheim | Norway
+TU Lodz | Lodz | Poland
+Transilvania University of Brasov | Brasov | Romania
+Technical University of Civil Engineering of Bucharest | Bucharest | Romania
+U. Granada | Granada | Spain
+U. P. Valencia | Valencia | Spain
+U. P. Madrid | Madrid | Spain
+U. P. Cataluna | Barcelona | Spain
+Kungliga Tekniska Högskolan - KTH | Stockholm | Sweden
+U. of Birmingham | Birmingham | United Kingdom
+Cranfield U. | United Kingdom
+Imperial College | United Kingdom
+U. of Newcastle upon Tyne | Newcastle upon Tyne | United Kingdom
+U. of Nottingham | Nottingham | United Kingdom
+U. of Glasgow | Glasgow | United Kingdom
+Glasgow Caledonian U. | Glasgow | United Kingdom
+Chongqing University | Chongqing | China
+Southeast University - SEU | Nanjing | China
+Tongji University | Shanghai | China
+Indian Institute of Technology, Bombay | Bombay | India
+Indian Institute of Technology, Roorkee | Roorkee | India
+Nagoya Institute of Technology | Nagoya | Japan
+Yonsei University | Seoul | South Korea
+Hanoi University of Communication and Transport | Hanoi | Vietnam
+National University of Civil Engineering | Hanoi | Vietnam
+Universidad de Buenos Aires - UBA | Buenos Aires | Argentina
+Universidad Nacional de la Plata - UNLP | La Plata | Argentina
+Escola Politecnica da Universidade de São Paulo | São Paulo | Brazil
+Universidade Federal do Espirito Santo | Vitoria | Brazil
+Universidade Estatal de Campinas | Campinas | Brazil
+Universidade Federal Rio de Janeiro (UFRJ) | Rio de Janeiro | Brazil
+Universidade Federal Do Rio Grande Do Norte (UFRN) | Natal | Brazil
+Universidade Federal de Pernambuco (UFPE) | Recife | Brazil
+École de Technologie Supérieure - ETS | Montréal | Canada
+Université Laval | Canada
+Escuela de Ingeniería de Antioquia | Medellín | Colombia
+Tecnológico de Monterrey - ITESM | Mexico | Mexico
+Universidad Tecnologica de Panama | Panama
+Massachusetts Institute of Technology - MIT | Boston | United States
+Northwestern University | Chicago | United States
+Texas A&M University | United States
+University of California, Los Angeles - UCLA | Los Angeles | United States
+University of California, Berkeley | Berkeley | United States
+University of Colorado at Boulder | Boulder | United States
+Kwame Nkrumah University of Science & Technology - KNUST | Kumasi | Ghana
+École Hassania des Travaux Publics | Casablanca | Morocco
+University of Pretoria | Pretoria | South Africa
+University of Witwatersrand | Johannesburg | South Africa
+École Nationale d'Ingénieur de Tunis - ENIT | Tunis | Tunisia
+University of Queensland | Brisbane | Australia
+University of Melbourne | Melbourne | Australia
+Curtin University of Technology | Perth | Australia
+University of New South Wales - UNSW | Australia
+University of Canterbury | New Zealand
+Victoria University of Wellington | Wellington | New Zealand

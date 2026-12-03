@@ -1,0 +1,103 @@
+Technische Universität Berlin | Germany
+Friedrich-Alexander-Universität Erlangen-Nürnberg | Germany
+Rheinisch-Westfälische Technische Hochschule Aachen | Germany
+Ludwig-Maximilians-Universität München | Germany
+Technische Universität Dresden | Germany
+Technische Universität Darmstadt | Germany
+Universität Stuttgart | Germany
+Technische Universität München | Germany
+Instituto Tecnológico de Buenos Aires | Argentina
+Universidad Austral | Argentina
+Universidad de Buenos Aires | Argentina
+Universidad Nacional de Córdoba | Argentina
+Flinders University | Australia
+University of Queensland | Australia
+University of Technology Sydney | Australia
+Technische Universität Wien | Austria
+Université catholique de Louvain | Belgium
+Université de Mons | Belgium
+Université de Liège | Belgium
+Université libre de Bruxelles | Belgium
+Pontifícia Universidade Católica do Rio de Janeiro | Brazil
+Universidade de São Paulo | Brazil
+Universidade Estadual de Campinas | Brazil
+Universidade Federal do Ceará | Brazil
+Universidade Federal do Rio de Janeiro | Brazil
+Universidade Federal do Rio Grande do Sul | Brazil
+École de Technologie Supérieure | Canada
+McGill University | Canada
+Polytechnique Montréal | Canada
+University of Toronto | Canada
+University of British Columbia | Canada
+Pontificia Universidad Católica de Chile | Chile
+Universidad de Chile | Chile
+Universidad Técnica Federico Santa María | Chile
+Shanghai Jiao Tong University | China
+Tsinghua University | China
+Tongji University | China
+Xi'an Jiaotong University | China
+Zhejiang University | China
+Universidad de Los Andes | Colombia
+Universidad del Norte | Colombia
+Hanyang University | South Korea
+Korea Advanced Institute of Science and Technology | South Korea
+Syddansk Universitet | Denmark
+Universidad de Alcalá | Spain
+Universidad Pontificia Comillas | Spain
+Universidad Carlos III de Madrid | Spain
+Universidad de Sevilla | Spain
+Universitat Politècnica de Catalunya | Spain
+Universidad Politécnica de Madrid | Spain
+Universitat Politècnica de València | Spain
+University of Central Florida | United States
+Tufts University | United States
+University of Texas at Austin | United States
+Aalto University | Finland
+Kwame Nkrumah University of Science and Technology | Ghana
+National Technical University of Athens | Greece
+Aristotle University of Thessaloniki | Greece
+Hong Kong University of Science and Technology | Hong Kong
+The University of Hong Kong | Hong Kong
+University of Szeged | Hungary
+Budapest University of Technology and Economics | Hungary
+Politecnico di Milano | Italy
+Politecnico di Torino | Italy
+Università degli Studi di Padova | Italy
+Università degli Studi di Roma 'La Sapienza' | Italy
+Università degli Studi di Trento | Italy
+Doshisha University | Japan
+Keio University | Japan
+Kyushu University | Japan
+Okayama University | Japan
+Tohoku University | Japan
+University of Tokyo | Japan
+Riga Technical University | Latvia
+Kaunas University of Technology | Lithuania
+Université du Luxembourg | Luxembourg
+Norwegian University of Science and Technology | Norway
+Oslo Metropolitan University | Norway
+University of Agder | Norway
+University of Stavanger | Norway
+Delft University of Technology | Netherlands
+Lodz University of Technology | Poland
+Warsaw University of Technology | Poland
+Wroclaw University of Technology | Poland
+Universidade do Porto | Portugal
+Universidade de Lisboa | Portugal
+Universitatea Politehnica din București | Romania
+Nanyang Technological University | Singapore
+National University of Singapore | Singapore
+Czech Technical University in Prague | Czech Republic
+Chalmers University of Technology | Sweden
+KTH Royal Institute of Technology | Sweden
+Linköping University | Sweden
+Lund University | Sweden
+École polytechnique fédérale de Lausanne | Switzerland
+ETH Zurich | Switzerland
+National Taiwan University | Taiwan
+National Tsing Hua University | Taiwan
+National Yang Ming Chiao Tung University | Taiwan
+Hanoi University of Science and Technology | Vietnam
+Ho Chi Minh City University of Technology | Vietnam
+Boğaziçi University | Turkey
+Istanbul Technical University | Turkey

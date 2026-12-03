@@ -1,0 +1,118 @@
+EMI - Ecole Mohammadia d'Ingénieurs | Rabat | Morocco
+INPT - Institut National des Postes et Télécommunications | Rabat | Morocco
+ENSEM - Ecole Nationale Supérieure d'Electricité et de Mécanique | Casablanca | Morocco
+INSAT - Institut National des Sciences Appliquées et de Technologie de l'Université de Carthage | Tunisia
+University of Sherbrooke | Canada
+Université Laval | Québec | Canada
+PolyMTL - Polytechnique de Montréal | Montreal | Canada
+ETS - Ecole de Technologie Supérieure | Montreal | Canada
+IIT - Illinois Institute of Technology | Chicago | United States
+Georgia Institute of Technology | Atlanta | United States
+ITBA - Instituto Tecnológico de Buenos Aires | Buenos Aires | Argentina
+UTFPR - Universidade Tecnológica Federal do Paraná | Curitiba | Brazil
+UNIRIO - Universidade Federal do Estado do Rio de Janeiro | Rio de Janeiro | Brazil
+UFPR - Universidade Federal do Paraná | Curitiba | Brazil
+PUC-Rio - Pontifícia Universidade Católica do Rio de Janeiro | Rio de Janeiro | Brazil
+Poli USP - Universidade de São Paulo | São Paulo | Brazil
+Poli UFRJ - Universidade Federal do Rio de Janeiro | Rio de Janeiro | Brazil
+UTFSM - Universidad Técnica Federico Santa María | Valparaíso | Chile
+USACH - Universidad de Santiago de Chile | Santiago | Chile
+UCHILE - Universidad de Chile | Santiago | Chile
+UC - Pontificia Universidad Católica de Chile | Santiago | Chile
+PUCV - Pontificia Universidad Católica de Valparaíso | Valparaíso | Chile
+UNIANDES - Universidad de Los Andes | Bogotá | Colombia
+UNAL - Universidad Nacional de Colombia | Bogotá | Colombia
+PUJ - Pontificia Universidad Javeriana | Bogotá | Colombia
+UNAM - Universidad Nacional Autónoma de México | Mexico City | Mexico
+UDG - Universidad de Guadalajara | Guadalajara | Mexico
+UANL - Universidad Autónoma de Nuevo León | Monterrey | Mexico
+UAM - Universidad Autónoma Metropolitana | Mexico City | Mexico
+IPN - Instituto Politécnico Nacional | Mexico City | Mexico
+BUAP - Benemérita Universidad Autónoma de Puebla | Mexico
+USIL - Universidad San Ignacio de Loyola | Lima | Peru
+Universidad Peruana Cayetano Heredia | Lima | Peru
+Universidad de Lima | Lima | Peru
+UDELAR - Universidad de la República | Montevideo | Uruguay
+Tsinghua University | Beijing | China
+Tongji University | Shanghai | China
+The Hong Kong University of Science and Technology (HKUST) | Hong Kong | China
+SJTU - Shanghai Jiao Tong University | Shanghai | China
+PolyU - The Hong Kong Polytechnic University | Hong Kong | China
+CityU - City University of Hong Kong | Hong Kong | China
+BJTU - Beijing Jiaotong University | Beijing | China
+Beihang University | Beijing | China
+Yonsei University | Seoul | South Korea
+Sogang University | Seoul | South Korea
+Seoul National University | Seoul | South Korea
+Korea University | Seoul | South Korea
+KAIST - Korea Advanced Institute of Science and Technology | Daejeon | South Korea
+Ewha Womans University | Seoul | South Korea
+IITD - Indian Institute of Technology Delhi | Delhi | India
+The University of Tokyo | Tokyo | Japan
+Keio University, Tokyo | Tokyo | Japan
+Singapore University of Technology and Design (SUTD) | Singapore
+National University of Singapore (NUS) | Singapore
+Nanyang Technological University (NTU) | Singapore
+National Tsing Hua University (NTHU) | Hsinchu | Taiwan
+King Mongkut's University of Technology Thonburi (KMUTT) | Bangkok | Thailand
+Université des Sciences et des Technologies de Hanoï (USTH) | Hanoi | Vietnam
+Ecole Nationale Supérieure de Génie Civil d'Hanoi | Hanoi | Vietnam
+TUM - Technische Universität München | Munich | Germany
+TUHH - Technische Universität Hamburg-Harburg | Hamburg | Germany
+TUB - Technische Universität Berlin | Berlin | Germany
+TU Darmstadt - Technische Universität Darmstadt | Darmstadt | Germany
+LMU - Ludwig-Maximilians-Universität München | Munich | Germany
+TU Wien - Technische Universität Wien | Vienna | Austria
+TU Graz - Technische Universität Graz | Graz | Austria
+ULB - Université Libre de Bruxelles | Brussels | Belgium
+UGent - Universiteit Gent | Ghent | Belgium
+KU Leuven - Katholieke Universiteit Leuven | Leuven | Belgium
+SDU - Syddansk Universitet | Odense | Denmark
+DTU - Technical University of Denmark | Lyngby | Denmark
+US - Universidad de Sevilla | Seville | Spain
+UPV - Universidad Politécnica de Valencia | Valencia | Spain
+UPM - Universidad Politécnica de Madrid | Madrid | Spain
+UPC - Universitat Politècnica de Catalunya | Barcelona | Spain
+UP Comillas - Universidad Pontificia Comillas | Madrid | Spain
+UC3M - Universidad Carlos III de Madrid | Madrid | Spain
+UAB - Universidad Autónoma de Barcelona | Barcelona | Spain
+EHU - Universidad del País Vasco | Bilbao | Spain
+TTU - Tallinn University of Technology | Tallinn | Estonia
+LUT - Lappeenranta University of Technology | Lappeenranta | Finland
+JYU - University of Jyväskylä | Jyväskylä | Finland
+ABO - Åbo Akademi University | Turku | Finland
+Aalto University | Finland
+BME - Budapest University of Technology and Economics | Hungary
+UL - University of Limerick | Limerick | Ireland
+UCD - University College Dublin | Dublin | Ireland
+TCD - Trinity College Dublin | Dublin | Ireland
+DCU - Dublin City University | Dublin | Ireland
+Sapienza Università di Roma | Rome | Italy
+UNIMI - Università degli Studi di Milano | Milan | Italy
+POLITO - Politecnico di Torino | Turin | Italy
+POLIMI - Politecnico di Milano | Milan | Italy
+VGTU - Vilnius Gediminas Technical University | Vilnius | Lithuania
+NTNU - Norwegian University of Science and Technology | Trondheim | Norway
+TU Delft - Delft University of Technology | Delft | Netherlands
+WUT - Warsaw University of Technology | Warsaw | Poland
+AGH University of Science and Technology | Kraków | Poland
+IST Lisboa - Instituto Superior Técnico | Lisbon | Portugal
+FEUP - Faculdade de Engenharia da Universidade do Porto | Porto | Portugal
+CTU - Czech Technical University in Prague | Prague | Czech Republic
+UTCB - Universitatea Tehnică de Construcții București | Bucharest | Romania
+UPB - University Politehnica of Bucharest | Bucharest | Romania
+IASI - Gheorghe Asachi Technical University of Iași | Iași | Romania
+University of Strathclyde | Glasgow | United Kingdom
+University of Sheffield | Sheffield | United Kingdom
+University of Birmingham | Birmingham | United Kingdom
+STU - Slovak University of Technology | Bratislava | Slovakia
+UNILJ - University of Ljubljana | Ljubljana | Slovenia
+SU - Stockholm University | Stockholm | Sweden
+LU - Lund University | Lund | Sweden
+Linköping University | Linköping | Sweden
+KTH - Royal Institute of Technology | Stockholm | Sweden
+ZHAW - Zürcher Hochschule für Angewandte Wissenschaften | Zurich | Switzerland
+OST - Eastern Switzerland University of Applied Sciences | St. Gallen | Switzerland
+GSU - Galatasaray University | Turkey
+BOUN - Boğaziçi University | Turkey
+UNSW - University of New South Wales | Sydney | Australia
