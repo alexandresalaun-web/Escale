@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5ihkgvVI0IORqhOzYSMSk8HNzWNxQiXeSCRbLvt5e5Q='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qRQ1roqy53Pk/VwiBMZt+63p8Jvm3iuK3qtRdvIX4lQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -976,7 +976,7 @@ html{scroll-padding-top:76px}
 .yr{padding-top:clamp(96px,11vw,150px)}
 .yr::before{inset:0 0 auto 0;height:clamp(300px,34vw,440px);background:linear-gradient(180deg,rgba(10,12,40,.25) 0%,rgba(10,12,40,.6) 55%,#0f1335 100%),var(--yrimg) center 40%/cover no-repeat}
 @media(max-width:720px){.yr{padding-top:84px}.yr::before{height:300px}}
-</style>
+@media(max-width:600px){.mo .t small{font-size:9.5px}}</style>
 </head>
 <body class="m">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2582,7 +2582,7 @@ function renderFiche(c){
  $("fTags").innerHTML=tags.map(t=>`<span class="tag ${t[1]||""}">${esc(t[0])}</span>`).join("");
  const CH=costH(c,HT),T=CH.reduce((s,v)=>s+v,0),lab=["Loyer","Nourriture","Transports","Sorties"],RH=rangeH(c,HT);
  $("fTotal").innerHTML=`${esc(RH[0].toLocaleString("fr-FR")+" à "+RH[1].toLocaleString("fr-FR")+" €")}<br><small>par mois, de économe à confortable</small>`;
- $("fBars").innerHTML=`<div class="note2" style="margin:0 0 4px">Détail pour un budget moyen (${esc(eur(T))})</div>`+CH.map((v,i)=>`<div class="bar"><span>${lab[i]}</span><span><i style="--k:${i};width:${(v/CH[0]*100).toFixed(1)}%;${i?"background:color-mix(in srgb,var(--blue) 42%,transparent)":""}"></i></span><span>${esc(eur(v))}</span></div>`).join("");
+ $("fBars").innerHTML=`<div class="note2" style="margin:0 0 4px">Détail pour un budget moyen (${esc(eur(T))})</div>`+CH.map((v,i)=>`<div class="bar"><span>${lab[i]}</span><span><i style="--k:${i};width:${(v/Math.max(...CH)*100).toFixed(1)}%;${i?"background:color-mix(in srgb,var(--blue) 42%,transparent)":""}"></i></span><span>${esc(eur(v))}</span></div>`).join("");
  const fi=C.indexOf(c)%6,ph=(f,cr,alt)=>`<img src="img/${f}" alt="${esc(alt)}" loading="lazy" decoding="async">`;$("fFlyIll").innerHTML=ph(`fly${fi}.jpg`,FLYC[fi],"Vue d'avion");$("fFoodIll").innerHTML=ph(`${c.id}-food.jpg`,PH2[c.id][0],"Cuisine à "+c.city);$("fHouseIll").innerHTML=ph(`${c.id}-home.jpg`,PH2[c.id][1],"Logement");$("fNight").innerHTML=`<img src="img/${c.id}-v.jpg" alt="Ambiance à ${esc(c.city)}" loading="lazy" decoding="async">`;
  {T2=costH(c,HT).reduce((s,v)=>s+v,0),ts=c.temps,hot=Math.max(...ts),cold=Math.min(...ts),nu=c.unis.length;
   $("glK").innerHTML=[["Budget moyen",eur(T2),"par mois, loyer compris"],(/en train/.test(c.time)?["Depuis Paris",c.time.replace("env. ","").replace(" en train",""),"en train, sans avion"]:["Vol depuis Paris",c.time.replace("env. ",""),c.direct?"vol direct possible":"avec escale"]),c.tx?["Températures",Math.min(...c.tn)+"° à "+Math.max(...c.tx)+"°","nuits d'hiver, après-midi d'été"]:["Températures",cold+"° à "+hot+"°","de l'hiver à l'été"],["Universités",String(nu),"détaillées dans la fiche"]].map(k=>`<div class="gk"><span>${esc(k[0])}</span><b class="num">${esc(k[1])}</b><small>${esc(k[2])}</small></div>`).join("");
