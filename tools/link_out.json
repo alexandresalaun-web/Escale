@@ -1,1213 +1,327 @@
 {
-"https://www.voas.fi/en/": {
+"http://www.emi.ac.ma": {
 "s": 200,
-"final": "https://voas.fi/en/",
-"where": [
-"x"
-]
+"final": "https://www.emi.ac.ma:443/",
+"where": "http://www.emi.ac.ma"
 },
-"https://www.loas.fi/en/": {
+"https://en.seoultech.ac.kr": {
 "s": 200,
-"final": "https://www.loas.fi/en",
-"where": [
-"x"
-]
+"final": "https://en.seoultech.ac.kr",
+"where": "https://en.seoultech.ac.kr"
 },
-"https://ingatlan.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.thebeijinger.com/classifieds": {
-"s": 200,
-"final": "https://www.thebeijinger.com/classifieds",
-"where": [
-"x"
-]
-},
-"https://www.trademe.co.nz/a/property": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.facebook.com/groups/": {
-"s": 400,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.encuentra24.com/costa-rica-es": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.idealista.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.movetia.ch": {
-"s": 200,
-"final": "https://movetia.ch/",
-"where": [
-"x"
-]
-},
-"https://www.portalinmobiliario.com": {
-"s": 200,
-"final": "https://www.portalinmobiliario.com/gz/account-verification?go=https%3A%2F%2Fwww.portalinmobiliario.com%2F&tid=41d4d0f8-c9cd-4874-841f-9f7f356b99ff",
-"where": [
-"x"
-]
-},
-"https://www.idealista.it": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.lunduniversity.lu.se/lucat/group/v1000210": {
-"s": 200,
-"final": "https://www.lunduniversity.lu.se/lucat/group/v1000210",
-"where": [
-"x"
-]
-},
-"https://www.willhaben.at": {
-"s": 200,
-"final": "https://www.willhaben.at/iad",
-"where": [
-"x"
-]
-},
-"https://chicago.craigslist.org": {
-"s": 200,
-"final": "https://www.craigslist.org/area/chicago",
-"where": [
-"x"
-]
-},
-"https://compartodepa.com.mx": {
-"s": 200,
-"final": "https://www.roomgo.com.mx/",
-"where": [
-"x"
-]
-},
-"https://www.dadaroom.com": {
-"s": 404,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://losangeles.craigslist.org": {
-"s": 200,
-"final": "https://www.craigslist.org/area/losangeles",
-"where": [
-"x"
-]
-},
-"https://www.nehnutelnosti.sk": {
-"s": 200,
-"final": "https://www.nehnutelnosti.sk",
-"where": [
-"x"
-]
-},
-"https://www.immoweb.be": {
-"s": 200,
-"final": "https://www.immoweb.be/fr",
-"where": [
-"x"
-]
-},
-"https://sssb.se": {
-"s": 200,
-"final": "https://www.sssb.se/",
-"where": [
-"x"
-]
-},
-"https://www.compartodepto.cl": {
-"s": 200,
-"final": "https://www.compartodepto.net/",
-"where": [
-"x"
-]
-},
-"https://www.spareroom.co.uk": {
-"s": 200,
-"final": "https://www.spareroom.co.uk",
-"where": [
-"x"
-]
-},
-"https://cparis.cancilleria.gob.ar": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.avito.ma": {
-"s": 200,
-"final": "https://www.avito.ma",
-"where": [
-"x"
-]
-},
-"https://www.boligportal.dk/en/": {
-"s": 200,
-"final": "https://www.boligportal.dk/en/",
-"where": [
-"x"
-]
-},
-"https://www.daft.ie": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://housing.oead.at": {
-"s": 200,
-"final": "https://www.oeadstudenthousing.at/en/",
-"where": [
-"x"
-]
-},
-"https://www.nepremicnine.net": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://hoas.fi": {
-"s": 200,
-"final": "https://hoas.fi",
-"where": [
-"x"
-]
-},
-"https://english.shanghai.gov.cn/en-ApplyforScholarships/index.html": {
-"s": 200,
-"final": "https://english.shanghai.gov.cn/en-ApplyforScholarships/index.html",
-"where": [
-"x"
-]
-},
-"https://www.lamudi.com.ph": {
-"s": 401,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.places4students.com": {
-"s": 429,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.28hse.com/en": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.sit.no/en": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://depart.moe.edu.tw/FR/cp.aspx?n=64E60FC6E79D3AC7": {
-"s": 200,
-"final": "https://depart.moe.edu.tw/FR/cp.aspx?n=64E60FC6E79D3AC7",
-"where": [
-"x"
-]
-},
-"https://www.aruodas.lt": {
-"s": 200,
-"final": "https://www.aruodas.lt",
-"where": [
-"x"
-]
-},
-"https://www.buyrentkenya.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.visaforkorea.eu": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://flatmates.com.au": {
-"s": 429,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.boligportal.dk": {
-"s": 200,
-"final": "https://www.boligportal.dk",
-"where": [
-"x"
-]
-},
-"https://www.ss.com": {
-"s": 200,
-"final": "https://www.ss.com",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/philippines/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/philippines/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/nouvelle-zelande/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/nouvelle-zelande/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.storia.ro": {
-"s": 200,
-"final": "https://www.storia.ro",
-"where": [
-"x"
-]
-},
-"https://www.immobiliare.it": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.campuschina.org": {
-"s": 412,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.rightmove.co.uk": {
-"s": 200,
-"final": "https://www.rightmove.co.uk",
-"where": [
-"x"
-]
-},
-"https://www.imot.bg": {
-"s": 200,
-"final": "https://www.imot.bg",
-"where": [
-"x"
-]
-},
-"https://www.woko.ch": {
-"s": 200,
-"final": "https://www.woko.ch/home",
-"where": [
-"x"
-]
-},
-"https://www.visaforchina.cn/PAR2_FR/": {
-"s": 200,
-"final": "https://www.visaforchina.cn/",
-"where": [
-"x"
-]
-},
-"https://www.kangalou.com": {
-"s": 200,
-"final": "https://www.kangalou.com/fr/",
-"where": [
-"x"
-]
-},
-"https://www.propertyguru.com.sg": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://nha.chotot.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.fr.emb-japan.go.jp/itpr_fr/education.html": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/chili/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/chili/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.duwo.nl": {
-"s": 200,
-"final": "https://www.duwo.nl",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://sfbay.craigslist.org": {
-"s": 200,
-"final": "https://www.craigslist.org/area/sfbay",
-"where": [
-"x"
-]
-},
-"https://www.compartodepto.com.ar": {
-"s": "ERR URLError <urlopen error [Errno -3] Temporary failure in name resolution>",
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/turquie/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/turquie/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.spacious.hk": {
-"s": 200,
-"final": "https://www.spacious.hk/zh-tw/c/%E9%A6%99%E6%B8%AF",
-"where": [
-"x"
-]
-},
-"https://www.sio.no/en/housing": {
-"s": 200,
-"final": "https://www.sio.no/en/housing",
-"where": [
-"x"
-]
-},
-"https://www.listingsproject.com": {
-"s": 200,
-"final": "https://www.listingsproject.com",
-"where": [
-"x"
-]
-},
-"https://www.studyinjapan.go.jp/en/about/support-program.html": {
-"s": 200,
-"final": "https://www.studyinjapan.go.jp/en/about/support-program.html",
-"where": [
-"x"
-]
-},
-"https://www.studentenwerk-leipzig.de": {
-"s": 200,
-"final": "https://www.studentenwerk-leipzig.de",
-"where": [
-"x"
-]
-},
-"https://www.oakhouse.jp/eng/": {
-"s": 200,
-"final": "https://www.oakhouse.jp/eng",
-"where": [
-"x"
-]
-},
-"https://sammen.no/en": {
-"s": 200,
-"final": "https://sammen.no/en",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/afrique-du-sud/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/qatar/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/qatar/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/malaisie/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/malaisie/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.kotplanet.be": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://boston.craigslist.org": {
-"s": 200,
-"final": "https://www.craigslist.org/area/boston",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/indonesie/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/indonesie/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.quintoandar.com.br": {
-"s": 200,
-"final": "https://www.quintoandar.com.br",
-"where": [
-"x"
-]
-},
-"https://www.idealista.pt": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.stw.berlin": {
-"s": 200,
-"final": "https://www.stw.berlin",
-"where": [
-"x"
-]
-},
-"https://www.zigbang.com": {
-"s": 200,
-"final": "https://www.zigbang.com",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/suisse/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/suisse/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/tunisie/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/costa-rica/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/perou/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/perou/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://urbania.pe": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://agence.erasmusplus.fr": {
-"s": 200,
-"final": "https://agence.erasmusplus.fr",
-"where": [
-"x"
-]
-},
-"https://kamernet.nl/en": {
-"s": 200,
-"final": "https://kamernet.nl/en",
-"where": [
-"x"
-]
-},
-"https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785": {
-"s": 200,
-"final": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/colombie/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/colombie/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://koas.fi/en/": {
-"s": 200,
-"final": "https://www.koas.fi/en/",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/vietnam/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/vietnam/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.studyinjapan.go.jp/fr/planning/immigration-procedures": {
-"s": 200,
-"final": "https://www.studyinjapan.go.jp/fr/planning/immigration-procedures/",
-"where": [
-"x"
-]
-},
-"https://www.pararius.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.oakhouse.jp/eng": {
-"s": 200,
-"final": "https://www.oakhouse.jp/eng",
-"where": [
-"x"
-]
-},
-"https://www.dabangapp.com": {
-"s": 200,
-"final": "https://www.dabangapp.com",
-"where": [
-"x"
-]
-},
-"https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.zillow.com/rentals": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://fulbright-france.org": {
+"https://en.sjtu.edu.cn": {
 "s": 200,
-"final": "https://fulbright-france.org",
-"where": [
-"x"
-]
+"final": "https://en.sjtu.edu.cn",
+"where": "https://en.sjtu.edu.cn"
 },
-"https://www.roc-taiwan.org/fr/": {
+"https://english.bit.edu.cn": {
 "s": 200,
-"final": "https://www.roc-taiwan.org/Embassy_Error/error-vpn_data_url.html",
-"where": [
-"x"
-]
+"final": "https://english.bit.edu.cn",
+"where": "https://english.bit.edu.cn"
 },
-"https://www.njuskalo.hr": {
+"https://english.pku.edu.cn": {
 "s": 200,
-"final": "https://www.njuskalo.hr",
-"where": [
-"x"
-]
+"final": "https://english.pku.edu.cn",
+"where": "https://english.pku.edu.cn"
 },
-"https://vancouver.housing.ubc.ca": {
+"https://enit.rnu.tn": {
 "s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
 "final": null,
-"where": [
-"x"
-]
+"where": "https://enit.rnu.tn"
 },
-"https://www.ziroom.com": {
+"https://ethz.ch": {
 "s": 200,
-"final": "https://www.ziroom.com",
-"where": [
-"x"
-]
+"final": "https://ethz.ch/de.html",
+"where": "https://ethz.ch"
 },
-"https://www.tayara.tn": {
+"https://home.iitd.ac.in": {
 "s": 200,
-"final": "https://www.tayara.tn",
-"where": [
-"x"
-]
+"final": "https://home.iitd.ac.in",
+"where": "https://home.iitd.ac.in"
 },
-"https://www.studyinkorea.go.kr/ko/plan/scholarship.do": {
+"https://huce.edu.vn": {
 "s": 200,
-"final": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
-"where": [
-"x"
-]
+"final": "https://huce.edu.vn",
+"where": "https://huce.edu.vn"
 },
-"https://tys.fi/en/": {
+"https://polytech.ulb.be": {
 "s": 200,
-"final": "https://tys.fi/en/",
-"where": [
-"x"
-]
+"final": "https://polytech.ulb.be",
+"where": "https://polytech.ulb.be"
 },
-"https://dubai.dubizzle.com": {
-"s": 200,
-"final": "https://dubai.dubizzle.com",
-"where": [
-"x"
-]
-},
-"https://www.smartshanghai.com/housing/": {
-"s": 200,
-"final": "https://www.smartshanghai.com/housing/",
-"where": [
-"x"
-]
-},
-"https://english.beijing.gov.cn/studyinginbeijing/scholarshipapplications/": {
-"s": 200,
-"final": "https://english.beijing.gov.cn/studyinginbeijing/scholarshipapplications/",
-"where": [
-"x"
-]
-},
-"https://www.daad-france.fr": {
+"https://sigarra.up.pt/feup": {
 "s": 403,
 "final": null,
-"where": [
-"x"
-]
-},
-"https://mamikos.com": {
-"s": 200,
-"final": "https://mamikos.com",
-"where": [
-"x"
-]
-},
-"https://streeteasy.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.wg-gesucht.de": {
-"s": 200,
-"final": "https://www.wg-gesucht.de",
-"where": [
-"x"
-]
-},
-"https://www.hipflat.co.th/en": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.blocket.se": {
-"s": 200,
-"final": "https://www.blocket.se",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/bresil/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/bresil/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.studierendenwerk-muenchen-oberbayern.de": {
-"s": 200,
-"final": "https://www.studierendenwerk-muenchen-oberbayern.de",
-"where": [
-"x"
-]
-},
-"https://www.591.com.tw": {
-"s": 200,
-"final": "https://www.591.com.tw/",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/emirats-arabes-unis/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/emirats-arabes-unis/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.olx.pl": {
-"s": 200,
-"final": "https://www.olx.pl",
-"where": [
-"x"
-]
-},
-"https://www.otodom.pl": {
-"s": 200,
-"final": "https://www.otodom.pl",
-"where": [
-"x"
-]
-},
-"https://www.kijiji.ca": {
-"s": 200,
-"final": "https://www.kijiji.ca",
-"where": [
-"x"
-]
-},
-"https://bostad.blocket.se": {
-"s": 429,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://housing.gaijinpot.com": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/inde/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/inde/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://inmuebles.mercadolibre.com.uy": {
-"s": 200,
-"final": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Finmuebles.mercadolibre.com.uy%2F&tid=9d5cc232-d2c8-4ddf-bdd6-510b31e2d373",
-"where": [
-"x"
-]
-},
-"https://depart.moe.edu.tw/FR/cp.aspx?n=4C5CC922FCBCE664": {
-"s": 200,
-"final": "https://depart.moe.edu.tw/FR/cp.aspx?n=4C5CC922FCBCE664",
-"where": [
-"x"
-]
-},
-"https://www.sahibinden.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.kv.ee": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.domain.com.au/rent/": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.finn.no": {
-"s": 200,
-"final": "https://www.finn.no",
-"where": [
-"x"
-]
-},
-"https://www.wgzimmer.ch": {
-"s": 200,
-"final": "https://www.wgzimmer.ch/home.html",
-"where": [
-"x"
-]
-},
-"https://www.inmuebles24.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.ibilik.my": {
-"s": 200,
-"final": "https://www.ibilik.com/",
-"where": [
-"x"
-]
-},
-"https://www.studentbostader.se": {
-"s": 200,
-"final": "https://www.studentbostader.se",
-"where": [
-"x"
-]
-},
-"https://www.ecitizen.go.ke": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/uruguay/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/uruguay/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://www.zonaprop.com.ar": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.bazaraki.com": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.compartoapto.com": {
-"s": 200,
-"final": "https://www.compartoapto.com",
-"where": [
-"x"
-]
-},
-"https://www.nobroker.in": {
-"s": 200,
-"final": "https://www.nobroker.in",
-"where": [
-"x"
-]
-},
-"https://www.ddproperty.com/en": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://housingfoundation.dk": {
-"s": 200,
-"final": "https://housingfoundation.dk",
-"where": [
-"x"
-]
-},
-"https://www.99.co/singapore": {
-"s": 200,
-"final": "https://www.99.co/",
-"where": [
-"x"
-]
-},
-"https://embamex.sre.gob.mx/francia/": {
-"s": 200,
-"final": "https://embamex.sre.gob.mx/francia/es/",
-"where": [
-"x"
-]
-},
-"https://www.spotahome.com": {
-"s": 200,
-"final": "https://www.spotahome.com",
-"where": [
-"x"
-]
-},
-"https://housinganywhere.com": {
-"s": 200,
-"final": "https://housinganywhere.com",
-"where": [
-"x"
-]
-},
-"https://www.rent.ie": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.uniplaces.com": {
-"s": 200,
-"final": "https://www.uniplaces.com/fr",
-"where": [
-"x"
-]
-},
-"https://www.borderless-house.com": {
-"s": 200,
-"final": "https://www.borderless-house.com",
-"where": [
-"x"
-]
-},
-"https://www.fmel.ch": {
-"s": 200,
-"final": "https://www.fmel.ch",
-"where": [
-"x"
-]
-},
-"https://www.spitogatos.gr": {
-"s": 403,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.qatarliving.com": {
-"s": 200,
-"final": "https://www.qatarliving.com/en",
-"where": [
-"x"
-]
-},
-"https://badi.com": {
-"s": 200,
-"final": "https://badi.com",
-"where": [
-"x"
-]
-},
-"https://www.psoas.fi/en/": {
-"s": 200,
-"final": "https://www.psoas.fi/en/",
-"where": [
-"x"
-]
-},
-"https://www.sakura-house.com/en/": {
-"s": 520,
-"final": null,
-"where": [
-"x"
-]
-},
-"https://www.kotwebantwerpen.be": {
-"s": "ERR URLError <urlopen error [Errno -2] Name or service not known>",
-"final": null,
-"where": [
-"x"
-]
-},
-"https://kamernet.nl": {
-"s": 200,
-"final": "https://kamernet.nl",
-"where": [
-"x"
-]
-},
-"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/chine/": {
-"s": 200,
-"final": "https://www.diplomatie.gouv.fr/fr/information-par-pays/chine/dernieres-minutes-et-alertes",
-"where": [
-"x"
-]
-},
-"https://vancouver.craigslist.org": {
-"s": 200,
-"final": "https://www.craigslist.org/area/vancouver",
-"where": [
-"x"
-]
-},
-"https://dauphine.psl.eu": {
-"s": 200,
-"final": "https://dauphine.psl.eu",
-"where": [
-"fix"
-]
-},
-"https://www.unibo.it/en": {
-"s": 200,
-"final": "https://www.unibo.it/en",
-"where": [
-"fix"
-]
-},
-"https://www.acg.edu": {
-"s": 200,
-"final": "https://www.acg.edu",
-"where": [
-"fix"
-]
-},
-"https://www.ucp.pt": {
-"s": 200,
-"final": "https://www.ucp.pt/pt-pt/homepage",
-"where": [
-"fix"
-]
-},
-"https://www.unavarra.es": {
-"s": 200,
-"final": "https://www.unavarra.es/home",
-"where": [
-"fix"
-]
-},
-"https://www.frankfurt-university.de": {
-"s": 200,
-"final": "https://www.frankfurt-university.de",
-"where": [
-"fix"
-]
-},
-"https://www.eal.dk": {
-"s": 200,
-"final": "https://www.ucl.dk/",
-"where": [
-"fix"
-]
+"where": "https://sigarra.up.pt/feup"
 },
 "https://tec.mx": {
 "s": 200,
 "final": "https://tec.mx/es",
-"where": [
-"fix"
-]
+"where": "https://tec.mx"
 },
-"https://www.pu.edu.tw": {
+"https://uclouvain.be/fr/facultes/epl": {
 "s": 200,
-"final": "https://www.pu.edu.tw",
-"where": [
-"fix"
-]
+"final": "https://uclouvain.be/fr/facultes/epl",
+"where": "https://uclouvain.be/fr/facultes/epl"
 },
-"https://www.hs-koblenz.de": {
+"https://udelar.edu.uy": {
 "s": 200,
-"final": "https://www.hs-koblenz.de/home",
-"where": [
-"fix"
-]
+"final": "https://udelar.edu.uy",
+"where": "https://udelar.edu.uy"
 },
-"https://www.nkust.edu.tw": {
+"https://ufrj.br": {
 "s": 200,
-"final": "https://www.nkust.edu.tw",
-"where": [
-"fix"
-]
+"final": "https://ufrj.br/fr/",
+"where": "https://ufrj.br"
 },
-"https://www.hhl.de": {
+"https://usm.cl": {
 "s": 200,
-"final": "https://www.hhl.de",
-"where": [
-"fix"
-]
+"final": "https://usm.cl",
+"where": "https://usm.cl"
 },
-"https://www.uni-leipzig.de": {
+"https://usth.edu.vn": {
 "s": 200,
-"final": "https://www.uni-leipzig.de",
-"where": [
-"fix"
-]
+"final": "https://usth.edu.vn",
+"where": "https://usth.edu.vn"
 },
-"https://www.acem.sjtu.edu.cn": {
+"https://utc.edu.vn": {
 "s": 200,
-"final": "https://www.acem.sjtu.edu.cn",
-"where": [
-"fix"
-]
+"final": "https://utc.edu.vn",
+"where": "https://utc.edu.vn"
+},
+"https://www.aalto.fi": {
+"s": 200,
+"final": "https://www.aalto.fi/fi",
+"where": "https://www.aalto.fi"
+},
+"https://www.berkeley.edu": {
+"s": 200,
+"final": "https://www.berkeley.edu",
+"where": "https://www.berkeley.edu"
+},
+"https://www.birmingham.ac.uk": {
+"s": 200,
+"final": "https://www.birmingham.ac.uk",
+"where": "https://www.birmingham.ac.uk"
+},
+"https://www.bu.edu": {
+"s": 200,
+"final": "https://www.bu.edu",
+"where": "https://www.bu.edu"
+},
+"https://www.caltech.edu": {
+"s": 200,
+"final": "https://www.caltech.edu",
+"where": "https://www.caltech.edu"
+},
+"https://www.curtin.edu.au": {
+"s": 200,
+"final": "https://www.curtin.edu.au",
+"where": "https://www.curtin.edu.au"
+},
+"https://www.dcu.ie": {
+"s": 200,
+"final": "https://www.dcu.ie",
+"where": "https://www.dcu.ie"
+},
+"https://www.ed.ac.uk": {
+"s": 200,
+"final": "https://www.ed.ac.uk",
+"where": "https://www.ed.ac.uk"
+},
+"https://www.ehtp.ac.ma": {
+"s": 200,
+"final": "https://www.ehtp.ac.ma",
+"where": "https://www.ehtp.ac.ma"
+},
+"https://www.fau.eu": {
+"s": 200,
+"final": "https://www.fau.eu",
+"where": "https://www.fau.eu"
+},
+"https://www.insat.rnu.tn": {
+"s": "ERR URLError <urlopen error timed out>",
+"final": null,
+"where": "https://www.insat.rnu.tn"
+},
+"https://www.jyu.fi": {
+"s": 200,
+"final": "https://www.jyu.fi/fi",
+"where": "https://www.jyu.fi"
+},
+"https://www.kmitl.ac.th": {
+"s": 200,
+"final": "https://www.kmitl.ac.th",
+"where": "https://www.kmitl.ac.th"
+},
+"https://www.lth.se": {
+"s": 200,
+"final": "https://www.lth.se",
+"where": "https://www.lth.se"
+},
+"https://www.maastrichtuniversity.nl": {
+"s": 200,
+"final": "https://www.maastrichtuniversity.nl",
+"where": "https://www.maastrichtuniversity.nl"
+},
+"https://www.mit.edu": {
+"s": 200,
+"final": "https://www.mit.edu",
+"where": "https://www.mit.edu"
+},
+"https://www.northeastern.edu": {
+"s": 200,
+"final": "https://www.northeastern.edu",
+"where": "https://www.northeastern.edu"
+},
+"https://www.northwestern.edu": {
+"s": 200,
+"final": "https://www.northwestern.edu",
+"where": "https://www.northwestern.edu"
+},
+"https://www.puc-rio.br": {
+"s": 200,
+"final": "https://www.puc-rio.br",
+"where": "https://www.puc-rio.br"
+},
+"https://www.rug.nl": {
+"s": 200,
+"final": "https://www.rug.nl",
+"where": "https://www.rug.nl"
+},
+"https://www.shibaura-it.ac.jp/en/": {
+"s": 200,
+"final": "https://www.shibaura-it.ac.jp/en/",
+"where": "https://www.shibaura-it.ac.jp/en/"
+},
+"https://www.strath.ac.uk": {
+"s": 200,
+"final": "https://www.strath.ac.uk",
+"where": "https://www.strath.ac.uk"
+},
+"https://www.tongji.edu.cn": {
+"s": 200,
+"final": "https://www.tongji.edu.cn",
+"where": "https://www.tongji.edu.cn"
+},
+"https://www.tsinghua.edu.cn": {
+"s": 200,
+"final": "https://www.tsinghua.edu.cn",
+"where": "https://www.tsinghua.edu.cn"
+},
+"https://www.tu-darmstadt.de": {
+"s": 200,
+"final": "https://www.tu-darmstadt.de",
+"where": "https://www.tu-darmstadt.de"
+},
+"https://www.tudelft.nl": {
+"s": 200,
+"final": "https://www.tudelft.nl",
+"where": "https://www.tudelft.nl"
+},
+"https://www.tufts.edu": {
+"s": 200,
+"final": "https://www.tufts.edu",
+"where": "https://www.tufts.edu"
+},
+"https://www.tugraz.at": {
+"s": "ERR RemoteDisconnected Remote end closed connection without response",
+"final": null,
+"where": "https://www.tugraz.at"
+},
+"https://www.tuhh.de": {
+"s": 200,
+"final": "https://www.tuhh.de/tuhh/startseite",
+"where": "https://www.tuhh.de"
+},
+"https://www.tum.de": {
+"s": 200,
+"final": "https://www.tum.de",
+"where": "https://www.tum.de"
+},
+"https://www.uam.mx": {
+"s": 403,
+"final": null,
+"where": "https://www.uam.mx"
+},
+"https://www.uanl.mx": {
+"s": 200,
+"final": "https://www.uanl.mx",
+"where": "https://www.uanl.mx"
+},
+"https://www.ubc.ca": {
+"s": 200,
+"final": "https://www.ubc.ca",
+"where": "https://www.ubc.ca"
 },
 "https://www.ucd.ie": {
 "s": 200,
 "final": "https://www.ucd.ie",
-"where": [
-"fix"
-]
+"where": "https://www.ucd.ie"
 },
-"https://tu-sofia.bg": {
+"https://www.ucla.edu": {
 "s": 200,
-"final": "https://tu-sofia.bg/bg",
-"where": [
-"fix"
-]
+"final": "https://www.ucla.edu",
+"where": "https://www.ucla.edu"
+},
+"https://www.ul.ie": {
+"s": 200,
+"final": "https://www.ul.ie",
+"where": "https://www.ul.ie"
+},
+"https://www.uliege.be": {
+"s": 200,
+"final": "https://www.uliege.be/cms/c_8699436/fr/uliege",
+"where": "https://www.uliege.be"
+},
+"https://www.uni-lj.si": {
+"s": 200,
+"final": "https://www.uni-lj.si",
+"where": "https://www.uni-lj.si"
+},
+"https://www.unito.it": {
+"s": 200,
+"final": "https://www.unito.it",
+"where": "https://www.unito.it"
+},
+"https://www.unizg.hr": {
+"s": 200,
+"final": "https://www.unizg.hr",
+"where": "https://www.unizg.hr"
+},
+"https://www.uonbi.ac.ke": {
+"s": "ERR URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+"final": null,
+"where": "https://www.uonbi.ac.ke"
+},
+"https://www.usach.cl": {
+"s": 200,
+"final": "https://www.usach.cl",
+"where": "https://www.usach.cl"
+},
+"https://www.utfpr.edu.br": {
+"s": 200,
+"final": "https://www.utfpr.edu.br",
+"where": "https://www.utfpr.edu.br"
+},
+"https://www.utm.my": {
+"s": 200,
+"final": "https://www.utm.my",
+"where": "https://www.utm.my"
+},
+"https://www.utoronto.ca": {
+"s": 200,
+"final": "https://www.utoronto.ca",
+"where": "https://www.utoronto.ca"
+},
+"https://www.vub.be": {
+"s": 200,
+"final": "https://www.vub.be/en",
+"where": "https://www.vub.be"
+},
+"https://www.zhaw.ch": {
+"s": 200,
+"final": "https://www.zhaw.ch/de/hochschule",
+"where": "https://www.zhaw.ch"
 }
 }
