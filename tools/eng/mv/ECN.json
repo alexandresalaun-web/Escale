@@ -1,0 +1,859 @@
+{
+"url": "https://ecn.adv-pub.moveonfr.com/home-page-1601/",
+"title": "Publique – International network Page d’accueil – 3 – Development Site",
+"pub": "3",
+"countries": [
+[
+"2",
+"Albania"
+],
+[
+"3",
+"Algeria"
+],
+[
+"10",
+"Argentina"
+],
+[
+"13",
+"Australia"
+],
+[
+"14",
+"Austria"
+],
+[
+"21",
+"Belgium"
+],
+[
+"27",
+"Bosnia and Herzegovina"
+],
+[
+"30",
+"Brazil"
+],
+[
+"33",
+"Bulgaria"
+],
+[
+"38",
+"Canada"
+],
+[
+"43",
+"Chile"
+],
+[
+"44",
+"China"
+],
+[
+"47",
+"Colombia"
+],
+[
+"57",
+"Czech Republic"
+],
+[
+"58",
+"Denmark"
+],
+[
+"67",
+"Estonia"
+],
+[
+"72",
+"Finland"
+],
+[
+"80",
+"Germany"
+],
+[
+"81",
+"Ghana"
+],
+[
+"83",
+"Greece"
+],
+[
+"97",
+"Hungary"
+],
+[
+"99",
+"India"
+],
+[
+"100",
+"Indonesia"
+],
+[
+"103",
+"Ireland"
+],
+[
+"105",
+"Israel"
+],
+[
+"106",
+"Italy"
+],
+[
+"108",
+"Japan"
+],
+[
+"120",
+"Latvia"
+],
+[
+"121",
+"Lebanon"
+],
+[
+"132",
+"Malaysia"
+],
+[
+"141",
+"Mexico"
+],
+[
+"148",
+"Morocco"
+],
+[
+"154",
+"Netherlands"
+],
+[
+"157",
+"New Zealand"
+],
+[
+"160",
+"Nigeria"
+],
+[
+"164",
+"Norway"
+],
+[
+"167",
+"Pakistan"
+],
+[
+"176",
+"Poland"
+],
+[
+"177",
+"Portugal"
+],
+[
+"180",
+"Romania"
+],
+[
+"199",
+"Slovenia"
+],
+[
+"202",
+"South Africa"
+],
+[
+"204",
+"Spain"
+],
+[
+"208",
+"Sudan"
+],
+[
+"212",
+"Sweden"
+],
+[
+"213",
+"Switzerland"
+],
+[
+"215",
+"Taiwan"
+],
+[
+"218",
+"Thailand"
+],
+[
+"224",
+"Tunisia"
+],
+[
+"225",
+"Türkiye"
+],
+[
+"230",
+"Ukraine"
+],
+[
+"232",
+"United Kingdom"
+],
+[
+"233",
+"United States"
+],
+[
+"240",
+"Vietnam"
+]
+],
+"inst": {
+"Albania": [
+"Universiteti Politeknik i Tiranës"
+],
+"Algeria": [
+"L’ecole Nationale Polytechnique d´Oran Maurice Audin",
+"Université Abou Bekr Belkaid Tlemcen",
+"Université Mohamed Sedik Ben Yahia de Jijel",
+"Université Mouloud Mammeri de Tizi Ouzou"
+],
+"Argentina": [
+"Universidad de Buenos Aires"
+],
+"Australia": [
+"The University of Queensland",
+"University of Melbourne",
+"University of New South Wales",
+"University of Sydney"
+],
+"Austria": [
+"Technische Universität Wien"
+],
+"Belgium": [
+"Université Catholique de Louvain",
+"Université de Liège",
+"Université de Mons",
+"Université Libre de Bruxelles"
+],
+"Bosnia and Herzegovina": [
+"Univerzitet u Sarajevu"
+],
+"Brazil": [
+"Instituto Tecnológico de Aeronáutica",
+"Pontificia Universidade Católica do Rio de Janeiro",
+"Universidade de Brasilia (UnB)",
+"Universidade de São Paulo (USP)",
+"Universidade Estadual de Campinas (UNICAMP)",
+"Universidade Estadual Paulista ‘Júlio de Mesquita Filho’ (UNESP)",
+"Universidade Federal de Santa Catarina",
+"Universidade Federal do Ceará",
+"Universidade Federal do Rio de Janeiro (UFRJ)",
+"Universidade Federal do Rio Grande do Norte",
+"Universidade Federal do Rio Grande do Sul (UFRGS)"
+],
+"Bulgaria": [
+"Tehnicheski Universitet Sofia"
+],
+"Canada": [
+"Concordia University",
+"École de Technologie Supérieure (ETS)",
+"École Polytechnique de Montréal",
+"McGill University",
+"Université de Montréal",
+"University of British Columbia",
+"University of Sherbrooke",
+"University of Toronto"
+],
+"Chile": [
+"Pontificia Universidad Católica de Chile",
+"Universidad de Chile"
+],
+"China": [
+"Beijing Jiaotong University",
+"Beijing University of Chemical Technology",
+"Central South University",
+"Dalian University of Technology",
+"Harbin Institute of Technology, Weihai",
+"Huazhong University of Science and Technology",
+"Jilin University (JLU)",
+"Nankai University",
+"Shanghai Jiao Tong University",
+"Shenzhen University",
+"Southwest Jiaotong University",
+"Tongji University",
+"Tsinghua University",
+"University of Electronic Science and Technology of China",
+"Wuhan University",
+"Xi'an Jiaotong University",
+"Zhejiang University"
+],
+"Colombia": [
+"Pontificia Universidad Javeriana",
+"Universidad de Los Andes",
+"Universidad EAFIT",
+"Universidad EIA (Escuela de Ingenieria de Antioquia)",
+"Universidad Manuela Beltrán",
+"Universidad Nacional de Colombia"
+],
+"Czech Republic": [
+"Ceské Vysoké Uceni Technické v Praze"
+],
+"Denmark": [
+"Aalborg Universitet",
+"Aarhus Universitet",
+"Danmarks Tekniske Universitet",
+"Syddansk Universitet"
+],
+"Estonia": [
+"Tallinna Tehnikaúlikool"
+],
+"Finland": [
+"Aalto-yliopisto",
+"Tampereen Teknillinen Yliopisto"
+],
+"Germany": [
+"Brandenburgische Technische Universität Cottbus-Senftenberg",
+"Christian-Albrechts-Universität zu Kiel",
+"Hochschule Bremen",
+"Hochschule für Technik und Wirtschaft Berlin",
+"Karlsruher Institut für Technologie",
+"Otto-Von-Guericke-Universität Magdeburg",
+"Rheinisch-Westfälische Technische Hochschule Aachen",
+"Ruhr-Universität Bochum",
+"Ruprecht-Karls-Universität Heidelberg",
+"Technische Universität Berlin",
+"Technische Universität Braunschweig",
+"Technische Universität Darmstadt",
+"Technische Universität Dortmund",
+"Technische Universität Dresden",
+"Technische Universität Hamburg-Harburg",
+"Technische Universität München (TUM)",
+"Universität Rostock"
+],
+"Ghana": [
+"Ashesi University"
+],
+"Greece": [
+"Aristoteleio Panepistimio Thessalonikis"
+],
+"Hungary": [
+"Budapesti Műszaki és Gazdaságtudományi Egyetem"
+],
+"India": [
+"Amrita Vishwa Vidyapeetham - Amrita University",
+"Anna University",
+"CSIR-Central Scientific Instruments Organisation",
+"IIT Bhilai",
+"Indian Institute of Technology Bombay (IIT Bombay)",
+"Indian Institute of Technology Guwahati (IIT Guwahati)",
+"Indian Institute of Technology Kanpur (IIT Kanpur)",
+"Indian Institute of Technology Madras (IIT Madras)",
+"Indian Institute of Technology Roorkee (IIT Roorkee)",
+"Indian School of Mines (ISM Dhanbad)",
+"Vellore Institute of Technology"
+],
+"Indonesia": [
+"Universitas Gadjah Mada"
+],
+"Ireland": [
+"Maynooth University",
+"Trinity College Dublin",
+"University College Cork",
+"University College Dublin"
+],
+"Israel": [
+"Technion – Israel Institute of Technology"
+],
+"Italy": [
+"Politecnico di Milano",
+"Politecnico di Torino",
+"Università Bocconi",
+"Università degli Studi dell'Aquila",
+"Università degli Studi di Bologna 'Alma Mater Studiorum'",
+"UNIVERSITA DEGLI STUDI DI CASSINO E DEL LAZIO MERIDIONALE",
+"Università degli Studi di Ferrara",
+"Università degli Studi di Firenze",
+"Università degli Studi di Genova",
+"Università degli Studi di Napoli Federico II",
+"Università degli Studi di Padova",
+"Università degli Studi di Perugia",
+"UNIVERSITA DEGLI STUDI DI ROMA LA SAPIENZA",
+"Università degli Studi di Trento",
+"Università della Calabria",
+"Università Politecnica delle Marche"
+],
+"Japan": [
+"Doshisha University",
+"Keio University",
+"Osaka Metropolitan University",
+"SOKENDAI, The Graduate University for Advanced Studies",
+"The University of Osaka",
+"Tohoku University",
+"Yokohama National University"
+],
+"Latvia": [
+"Rigas Tehniska Universitate"
+],
+"Lebanon": [
+"Université Libanaise"
+],
+"Malaysia": [
+"Universiti Malaya (UM)"
+],
+"Mexico": [
+"Instituto Politecnico Nacional",
+"Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM)",
+"Universidad Autónoma de Nuevo León",
+"Universidad Autónoma de San Luis Potosí",
+"Universidad Autónoma de Yucatán"
+],
+"Morocco": [
+"Ecole Hassania des Travaux Publics (EHTP)",
+"Ecole Mohammadia d\\'Ingénieurs",
+"Ecole Nationale des Arts et Métiers-Méknes"
+],
+"Netherlands": [
+"Technische Universiteit Delft",
+"Universiteit Utrecht"
+],
+"New Zealand": [
+"Auckland University of Technology",
+"The University of Auckland",
+"University of Canterbury"
+],
+"Nigeria": [
+"Covenant University"
+],
+"Norway": [
+"Norges Miljo-Og Biovitenskaplige Universitet",
+"Norges Teknisk-Naturvitenskapelige Universitet",
+"Universitetet i Stavanger",
+"Universitetet i Tromsø – Norges arktiske universitet"
+],
+"Pakistan": [
+"FAST-National University of Computer and Emerging Sciences",
+"National University of Sciences and Technology"
+],
+"Poland": [
+"Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie",
+"Politechnika Gdanska",
+"Politechnika Lodzka",
+"Politechnika Warszawska",
+"Politechnika Wroclawska"
+],
+"Portugal": [
+"Instituto Superior Tecnico",
+"Universidade de Lisboa",
+"Universidade do Porto"
+],
+"Romania": [
+"Universitatea 'Dunarea de Jos' din Galati",
+"Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti"
+],
+"Slovenia": [
+"Univerza v Mariboru"
+],
+"South Africa": [
+"University of Pretoria"
+],
+"Spain": [
+"Mondragon Unibertsitatea",
+"Universidad CEU Cardenal Herrera",
+"Universidad de Almería",
+"Universidad de Castilla-La Mancha",
+"Universidad de Las Palmas de Gran Canaria",
+"Universidad de Oviedo",
+"Universidad de Sevilla",
+"Universidad de Vigo",
+"Universidad del País Vasco / Euskal Herriko Unibertsitatea",
+"Universidad Politécnica de Madrid",
+"Universidad Pontificia Comillas, Madrid",
+"Universitat de Girona",
+"Universitat Jaume I",
+"Universitat Politècnica de Catalunya",
+"Universitat Politècnica de València"
+],
+"Sudan": [
+"University of Khartoum"
+],
+"Sweden": [
+"Chalmers tekniska högskola",
+"Kungliga Tekniska högskolan (KTH)",
+"Lund Tekniska Högskola (LTH)"
+],
+"Switzerland": [
+"École Polytechnique Fédérale (EPF) Lausanne",
+"Eidgenössische Technische Hochschule (ETH) Zürich",
+"Université de Genève"
+],
+"Taiwan": [
+"National Kaohsiung University of Science and Technology"
+],
+"Thailand": [
+"King Mongkut's Institute of Technology Ladkrabang"
+],
+"Tunisia": [
+"Institut International de Technologie"
+],
+"Türkiye": [
+"Erzincan Üniversitesi",
+"Istanbul Kemerburgaz University",
+"Istanbul Teknik Üniversitesi",
+"Yildiz Teknik Üniversitesi"
+],
+"Ukraine": [
+"National Technical University of Ukraine ‘Kyiv Polytechnic Institute’"
+],
+"United Kingdom": [
+"City St George’s University of London",
+"Cranfield University",
+"Imperial College London",
+"King's College London",
+"The London School of Economics and Political Science, University of London",
+"The University of Manchester",
+"University College London",
+"University of Birmingham",
+"University of Bristol",
+"University of Cambridge",
+"University of Exeter",
+"University of Sheffield",
+"University of Southampton"
+],
+"United States": [
+"Baruch College, City University of New York",
+"Columbia University in the City of New York",
+"Cornell University",
+"Georgia Institute of Technology (Georgia Tech)",
+"Princeton University",
+"Purdue University",
+"Stanford University",
+"Texas Tech University",
+"The City University of New York",
+"University of California, Berkeley",
+"University of Michigan",
+"University of Missouri-Rolla (UMR)",
+"University of Pennsylvania"
+],
+"Vietnam": [
+"Ho Chi Minh City University of Technology"
+]
+},
+"all": [
+"Aalborg Universitet",
+"Aalto-yliopisto",
+"Aarhus Universitet",
+"Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie",
+"Amrita Vishwa Vidyapeetham - Amrita University",
+"Anna University",
+"Aristoteleio Panepistimio Thessalonikis",
+"Ashesi University",
+"Auckland University of Technology",
+"Baruch College, City University of New York",
+"Beijing Jiaotong University",
+"Beijing University of Chemical Technology",
+"Brandenburgische Technische Universität Cottbus-Senftenberg",
+"Budapesti Műszaki és Gazdaságtudományi Egyetem",
+"Central South University",
+"Ceské Vysoké Uceni Technické v Praze",
+"Chalmers tekniska högskola",
+"Christian-Albrechts-Universität zu Kiel",
+"City St George’s University of London",
+"Columbia University in the City of New York",
+"Concordia University",
+"Cornell University",
+"Covenant University",
+"Cranfield University",
+"CSIR-Central Scientific Instruments Organisation",
+"Dalian University of Technology",
+"Danmarks Tekniske Universitet",
+"Doshisha University",
+"École de Technologie Supérieure (ETS)",
+"Ecole Hassania des Travaux Publics (EHTP)",
+"Ecole Mohammadia d\\'Ingénieurs",
+"Ecole Nationale des Arts et Métiers-Méknes",
+"École Polytechnique de Montréal",
+"École Polytechnique Fédérale (EPF) Lausanne",
+"Eidgenössische Technische Hochschule (ETH) Zürich",
+"Erzincan Üniversitesi",
+"FAST-National University of Computer and Emerging Sciences",
+"Georgia Institute of Technology (Georgia Tech)",
+"Harbin Institute of Technology, Weihai",
+"Ho Chi Minh City University of Technology",
+"Hochschule Bremen",
+"Hochschule für Technik und Wirtschaft Berlin",
+"Huazhong University of Science and Technology",
+"IIT Bhilai",
+"Imperial College London",
+"Indian Institute of Technology Bombay (IIT Bombay)",
+"Indian Institute of Technology Guwahati (IIT Guwahati)",
+"Indian Institute of Technology Kanpur (IIT Kanpur)",
+"Indian Institute of Technology Madras (IIT Madras)",
+"Indian Institute of Technology Roorkee (IIT Roorkee)",
+"Indian School of Mines (ISM Dhanbad)",
+"Institut International de Technologie",
+"Instituto Politecnico Nacional",
+"Instituto Superior Tecnico",
+"Instituto Tecnológico de Aeronáutica",
+"Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM)",
+"Istanbul Kemerburgaz University",
+"Istanbul Teknik Üniversitesi",
+"Jilin University (JLU)",
+"Karlsruher Institut für Technologie",
+"Keio University",
+"King Mongkut's Institute of Technology Ladkrabang",
+"King's College London",
+"Kungliga Tekniska högskolan (KTH)",
+"L’ecole Nationale Polytechnique d´Oran Maurice Audin",
+"Lund Tekniska Högskola (LTH)",
+"Maynooth University",
+"McGill University",
+"Mondragon Unibertsitatea",
+"Nankai University",
+"National Kaohsiung University of Science and Technology",
+"National Technical University of Ukraine ‘Kyiv Polytechnic Institute’",
+"National University of Sciences and Technology",
+"Norges Miljo-Og Biovitenskaplige Universitet",
+"Norges Teknisk-Naturvitenskapelige Universitet",
+"Osaka Metropolitan University",
+"Otto-Von-Guericke-Universität Magdeburg",
+"Politechnika Gdanska",
+"Politechnika Lodzka",
+"Politechnika Warszawska",
+"Politechnika Wroclawska",
+"Politecnico di Milano",
+"Politecnico di Torino",
+"Pontificia Universidad Católica de Chile",
+"Pontificia Universidad Javeriana",
+"Pontificia Universidade Católica do Rio de Janeiro",
+"Princeton University",
+"Purdue University",
+"Rheinisch-Westfälische Technische Hochschule Aachen",
+"Rigas Tehniska Universitate",
+"Ruhr-Universität Bochum",
+"Ruprecht-Karls-Universität Heidelberg",
+"Shanghai Jiao Tong University",
+"Shenzhen University",
+"SOKENDAI, The Graduate University for Advanced Studies",
+"Southwest Jiaotong University",
+"Stanford University",
+"Syddansk Universitet",
+"Tallinna Tehnikaúlikool",
+"Tampereen Teknillinen Yliopisto",
+"Technion – Israel Institute of Technology",
+"Technische Universität Berlin",
+"Technische Universität Braunschweig",
+"Technische Universität Darmstadt",
+"Technische Universität Dortmund",
+"Technische Universität Dresden",
+"Technische Universität Hamburg-Harburg",
+"Technische Universität München (TUM)",
+"Technische Universität Wien",
+"Technische Universiteit Delft",
+"Tehnicheski Universitet Sofia",
+"Texas Tech University",
+"The City University of New York",
+"The London School of Economics and Political Science, University of London",
+"The University of Auckland",
+"The University of Manchester",
+"The University of Osaka",
+"The University of Queensland",
+"Tohoku University",
+"Tongji University",
+"Trinity College Dublin",
+"Tsinghua University",
+"Universidad Autónoma de Nuevo León",
+"Universidad Autónoma de San Luis Potosí",
+"Universidad Autónoma de Yucatán",
+"Universidad CEU Cardenal Herrera",
+"Universidad de Almería",
+"Universidad de Buenos Aires",
+"Universidad de Castilla-La Mancha",
+"Universidad de Chile",
+"Universidad de Las Palmas de Gran Canaria",
+"Universidad de Los Andes",
+"Universidad de Oviedo",
+"Universidad de Sevilla",
+"Universidad de Vigo",
+"Universidad del País Vasco / Euskal Herriko Unibertsitatea",
+"Universidad EAFIT",
+"Universidad EIA (Escuela de Ingenieria de Antioquia)",
+"Universidad Manuela Beltrán",
+"Universidad Nacional de Colombia",
+"Universidad Politécnica de Madrid",
+"Universidad Pontificia Comillas, Madrid",
+"Universidade de Brasilia (UnB)",
+"Universidade de Lisboa",
+"Universidade de São Paulo (USP)",
+"Universidade do Porto",
+"Universidade Estadual de Campinas (UNICAMP)",
+"Universidade Estadual Paulista ‘Júlio de Mesquita Filho’ (UNESP)",
+"Universidade Federal de Santa Catarina",
+"Universidade Federal do Ceará",
+"Universidade Federal do Rio de Janeiro (UFRJ)",
+"Universidade Federal do Rio Grande do Norte",
+"Universidade Federal do Rio Grande do Sul (UFRGS)",
+"Università Bocconi",
+"Università degli Studi dell'Aquila",
+"Università degli Studi di Bologna 'Alma Mater Studiorum'",
+"UNIVERSITA DEGLI STUDI DI CASSINO E DEL LAZIO MERIDIONALE",
+"Università degli Studi di Ferrara",
+"Università degli Studi di Firenze",
+"Università degli Studi di Genova",
+"Università degli Studi di Napoli Federico II",
+"Università degli Studi di Padova",
+"Università degli Studi di Perugia",
+"UNIVERSITA DEGLI STUDI DI ROMA LA SAPIENZA",
+"Università degli Studi di Trento",
+"Università della Calabria",
+"Università Politecnica delle Marche",
+"Universitas Gadjah Mada",
+"Universitat de Girona",
+"Universitat Jaume I",
+"Universitat Politècnica de Catalunya",
+"Universitat Politècnica de València",
+"Universität Rostock",
+"Universitatea 'Dunarea de Jos' din Galati",
+"Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti",
+"Université Abou Bekr Belkaid Tlemcen",
+"Université Catholique de Louvain",
+"Université de Genève",
+"Université de Liège",
+"Université de Mons",
+"Université de Montréal",
+"Université Libanaise",
+"Université Libre de Bruxelles",
+"Université Mohamed Sedik Ben Yahia de Jijel",
+"Université Mouloud Mammeri de Tizi Ouzou",
+"Universiteit Utrecht",
+"Universitetet i Stavanger",
+"Universitetet i Tromsø – Norges arktiske universitet",
+"Universiteti Politeknik i Tiranës",
+"Universiti Malaya (UM)",
+"University College Cork",
+"University College Dublin",
+"University College London",
+"University of Birmingham",
+"University of Bristol",
+"University of British Columbia",
+"University of California, Berkeley",
+"University of Cambridge",
+"University of Canterbury",
+"University of Electronic Science and Technology of China",
+"University of Exeter",
+"University of Khartoum",
+"University of Melbourne",
+"University of Michigan",
+"University of Missouri-Rolla (UMR)",
+"University of New South Wales",
+"University of Pennsylvania",
+"University of Pretoria",
+"University of Sheffield",
+"University of Sherbrooke",
+"University of Southampton",
+"University of Sydney",
+"University of Toronto",
+"Univerza v Mariboru",
+"Univerzitet u Sarajevu",
+"Vellore Institute of Technology",
+"Wuhan University",
+"Xi'an Jiaotong University",
+"Yildiz Teknik Üniversitesi",
+"Yokohama National University",
+"Zhejiang University"
+],
+"selects": {
+"country_id": [
+"Albania",
+"Algeria",
+"Argentina",
+"Australia",
+"Austria",
+"Belgium",
+"Bosnia and Herzegovina",
+"Brazil",
+"Bulgaria",
+"Canada",
+"Chile",
+"China",
+"Colombia",
+"Czech Republic",
+"Denmark",
+"Estonia",
+"Finland",
+"Germany",
+"Ghana",
+"Greece",
+"Hungary",
+"India",
+"Indonesia",
+"Ireland",
+"Israel",
+"Italy",
+"Japan",
+"Latvia",
+"Lebanon",
+"Malaysia",
+"Mexico",
+"Morocco",
+"Netherlands",
+"New Zealand",
+"Nigeria",
+"Norway",
+"Pakistan",
+"Poland",
+"Portugal",
+"Romania",
+"Slovenia",
+"South Africa",
+"Spain",
+"Sudan",
+"Sweden",
+"Switzerland",
+"Taiwan",
+"Thailand",
+"Tunisia",
+"Türkiye",
+"Ukraine",
+"United Kingdom",
+"United States",
+"Vietnam"
+],
+"relation_external_institution_ids": [],
+"framework_name_ids": [
+"DD - Engineer - OUT",
+"DD - Free Movers - OUT",
+"DD - Master Mundus - OUT",
+"Exchange - Engineer - OUT"
+]
+},
+"text": "Skip to content\nInternational Academic Mobility Options\n\n\nType of Mobilities:\n\nDD = Double degree (usually 4 semesters at the partner institution including the Master thesis/Travail de fin d'études; departure during the last (third) year). At the end, the students receive two degrees (one from Centrale Nantes and one from the host institution)\n\n\nExchange = Credit exchange mobility (degree only from Centrale Nantes with recognition of ECTS from the partner institution)\n\n1 semester => 30 ECTS (during the second semester of the second year)\n2 semesters => 60 ECTS (departure during the last (third) year; including the Master thesis)\n\n\n\n\nFramework explanation:\n\nDD - Engineer OUT = Double degree mobility for Engineering students\n\n\nDD Master Mundus OUT = Engineering students can participate in Erasmus Mundus Joint Master Degrees proposed by Centrale Nantes\n\nDD FreeMover OUT = Double degree mobility without partnership (fees to be paid at the host institution; other institutions may be considered upon request)\n\nExchange Engineer OUT = Credit mobility for Engineering students\n\nText search\nCountry\nPartner institution\nFramework\n Search\nHome\nMaps & Directions\nSearch\nEmergency Info\nTerms Of Use\nPrivacy\nCopyright\nTrademarks\nNon-discrimination\nAccessibility\n\nCopyright ©2026 All Rights Reserved",
+"links": [
+"https://ecn.adv-pub.moveonfr.com/home-page-1601/#content",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/home-page-1601/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/",
+"https://ecn.adv-pub.moveonfr.com/"
+],
+"status": 200
+}

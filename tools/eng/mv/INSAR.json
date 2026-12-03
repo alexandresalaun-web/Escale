@@ -1,0 +1,589 @@
+{
+"url": "https://insarennes.adv-pub.moveonfr.com/destinationsinsarennes/",
+"title": "Mobilités internationales – sortants Page d’accueil – 1 – Development Site",
+"pub": "1",
+"countries": [
+[
+"80",
+"Allemagne"
+],
+[
+"10",
+"Argentine"
+],
+[
+"14",
+"Autriche"
+],
+[
+"21",
+"Belgique"
+],
+[
+"30",
+"Brésil"
+],
+[
+"33",
+"Bulgarie"
+],
+[
+"36",
+"Cambodge"
+],
+[
+"38",
+"Canada"
+],
+[
+"43",
+"Chili"
+],
+[
+"44",
+"Chine"
+],
+[
+"56",
+"Chypre"
+],
+[
+"47",
+"Colombie"
+],
+[
+"115",
+"Corée, République de"
+],
+[
+"58",
+"Danemark"
+],
+[
+"204",
+"Espagne"
+],
+[
+"233",
+"États-Unis"
+],
+[
+"72",
+"Finlande"
+],
+[
+"83",
+"Grèce"
+],
+[
+"97",
+"Hongrie"
+],
+[
+"100",
+"Indonésie"
+],
+[
+"103",
+"Irlande"
+],
+[
+"106",
+"Italie"
+],
+[
+"108",
+"Japon"
+],
+[
+"126",
+"Lituanie"
+],
+[
+"127",
+"Luxembourg"
+],
+[
+"129",
+"Macédoine du Nord"
+],
+[
+"141",
+"Mexique"
+],
+[
+"164",
+"Norvège"
+],
+[
+"154",
+"Pays-Bas"
+],
+[
+"176",
+"Pologne"
+],
+[
+"177",
+"Portugal"
+],
+[
+"180",
+"Roumanie"
+],
+[
+"232",
+"Royaume-Uni"
+],
+[
+"199",
+"Slovénie"
+],
+[
+"212",
+"Suède"
+],
+[
+"213",
+"Suisse"
+],
+[
+"57",
+"Tchèque, République"
+],
+[
+"224",
+"Tunisie"
+],
+[
+"225",
+"Turquie"
+],
+[
+"240",
+"Viet Nam"
+]
+],
+"inst": {
+"Allemagne": [
+"Berliner Hochschule für Technik",
+"Friedrich-Alexander-Universität Erlangen-Nürnberg",
+"Hochschule Trier",
+"Rheinisch-Westfälische Technische Hochschule Aachen",
+"Technische Universität Chemnitz",
+"Technische Universität Clausthal",
+"Technische Universität Darmstadt",
+"Technische Universität Dresden",
+"Technische Universität Hamburg-Harburg",
+"Universität Münster",
+"Universität Passau"
+],
+"Argentine": [
+"Instituto Tecnológico de Buenos Aires",
+"Universidad Nacional de Córdoba",
+"Universidad Nacional de Cuyo",
+"Universidad Nacional de Río Cuarto",
+"Universidad Nacional de Rosario",
+"Universidad Nacional de Tucumán",
+"Universidad Nacional del Litoral",
+"Universidad Nacional del Sur",
+"Universidad Tecnológica Nacional"
+],
+"Autriche": [
+"Technische Universität Wien",
+"Universität Klagenfurt"
+],
+"Belgique": [
+"Haute École ICHEC - ECAM - ISFSC",
+"Province de Liège",
+"Université Libre de Bruxelles"
+],
+"Brésil": [
+"Pontificia Universidade Católica do Rio de Janeiro",
+"Universidade de São Paulo (USP)",
+"Universidade Estadual de Campinas (UNICAMP)",
+"Universidade Federal da Paraiba (UFPB)",
+"Universidade Federal de Santa Catarina",
+"Universidade Federal de Uberlândia (UFU)",
+"Universidade Federal do Ceará",
+"Universidade Federal do Paraná (UFPR)",
+"Universidade Federal do Rio de Janeiro (UFRJ)",
+"Universidade Tecnológica Federal do Paraná (UTFPR)"
+],
+"Bulgarie": [
+"Rusenski Universitet Angel Kunchev",
+"Tehnicheski Universitet Sofia"
+],
+"Cambodge": [
+"Institut de Technologie du Cambodge"
+],
+"Canada": [
+"École de Technologie Supérieure (ETS)",
+"Université Laval",
+"University of Sherbrooke"
+],
+"Chili": [
+"Universidad de Concepción",
+"Universidad Técnica Federico Santa María"
+],
+"Chine": [
+"Beijing Jiaotong University",
+"Northwestern Polytechnical University Xi'an"
+],
+"Chypre": [
+"Panepistimio Kyprou"
+],
+"Colombie": [
+"Pontificia Universidad Javeriana",
+"Universidad de Antioquia",
+"Universidad de Los Andes",
+"Universidad Nacional de Colombia"
+],
+"Corée, République de": [
+"Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+"Gwangju Institute of Science and Technology (GIST)",
+"Korea Advanced Institute of Science and Technology",
+"Pohang University of Science and Technology",
+"Ulsan National Institute of Science and Technology (UNIST)"
+],
+"Danemark": [
+"Aalborg Universitet"
+],
+"Espagne": [
+"Universidad CEU San Pablo",
+"Universidad Complutense de Madrid",
+"Universidad de Granada",
+"Universidad de Zaragoza",
+"Universidad Politecnica de Cartagena",
+"Universidad Politécnica de Madrid",
+"Universitat Autónoma de Barcelona",
+"Universitat Jaume I",
+"Universitat Politècnica de Catalunya",
+"Universitat Politècnica de València"
+],
+"États-Unis": [
+"Rochester Institute of Technology"
+],
+"Finlande": [
+"Aalto-yliopisto",
+"Åbo Akademi",
+"Oulun Yliopisto",
+"Tampere University"
+],
+"Grèce": [
+"Aristoteleio Panepistimio Thessalonikis",
+"Ethnicon Metsovion Polytechnion",
+"Panepistimio Ioanninon",
+"Panepistimio Patron"
+],
+"Hongrie": [
+"Budapesti Műszaki és Gazdaságtudományi Egyetem"
+],
+"Indonésie": [
+"Institut Teknologi Bandung",
+"Institut Teknologi Sepuluh Nopember (ITS)"
+],
+"Irlande": [
+"Munster Technological University"
+],
+"Italie": [
+"Politecnico di Milano",
+"Politecnico di Torino",
+"Università degli Studi di Cagliari",
+"Università degli Studi di Napoli Federico II",
+"UNIVERSITA DEGLI STUDI DI ROMA TOR VERGATA",
+"Università degli Studi di Salerno",
+"Università degli Studi di Trento"
+],
+"Japon": [
+"Keio University",
+"Tohoku University"
+],
+"Lituanie": [
+"Kauno Technologijos Universitetas"
+],
+"Luxembourg": [
+"Université du Luxembourg"
+],
+"Macédoine du Nord": [
+"Goce Delcev University Stip"
+],
+"Mexique": [
+"Benemérita Universidad Autónoma de Puebla",
+"Universidad Autónoma de Yucatán",
+"Universidad Autónoma Metropolitana",
+"Universidad de Guadalajara"
+],
+"Norvège": [
+"Universitetet i Stavanger"
+],
+"Pays-Bas": [
+"Technische Universiteit Eindhoven"
+],
+"Pologne": [
+"Politechnika Gdanska",
+"Politechnika Lodzka"
+],
+"Portugal": [
+"Universidade de Aveiro",
+"Universidade de Coimbra",
+"Universidade de Lisboa",
+"Universidade do Porto"
+],
+"Roumanie": [
+"Academia Tehnica Militara din Bucuresti",
+"Alliance Roumaine des Universités Techniques de Roumanie",
+"Universitatea 'Lucian Blaga' din Sibiu",
+"Universitatea de Medicina si Farmacie 'Grigore T. Popa' din Iasi",
+"Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti",
+"Universitatea Tehnica din Cluj-Napoca"
+],
+"Royaume-Uni": [
+"Newcastle University",
+"Queen's University Belfast"
+],
+"Slovénie": [
+"Univerza v Ljubljani"
+],
+"Suède": [
+"Blekinge tekniska högskola",
+"Linköpings universitet",
+"Luleå tekniska universitet",
+"Mittuniversitetet"
+],
+"Suisse": [
+"HES-SO Haute École Spécialisée de Suisse Occidentale"
+],
+"Tchèque, République": [
+"Česká Zemědělská Univerzita v Praze",
+"Technicka Univerzita v Liberci",
+"Vysoké Ucení Technické v Brne"
+],
+"Tunisie": [
+"Ecole Nationale d'Ingénieurs de Sfax"
+],
+"Turquie": [
+"Bursa Uludağ Üniversitesi",
+"Galatasaray Universitesi",
+"Istanbul Teknik Üniversitesi"
+],
+"Viet Nam": [
+"Hanoi University of Civil Engineering",
+"University of Transport and Communications"
+]
+},
+"all": [
+"Aalborg Universitet",
+"Aalto-yliopisto",
+"Åbo Akademi",
+"Academia Tehnica Militara din Bucuresti",
+"Alliance Roumaine des Universités Techniques de Roumanie",
+"Aristoteleio Panepistimio Thessalonikis",
+"Beijing Jiaotong University",
+"Benemérita Universidad Autónoma de Puebla",
+"Berliner Hochschule für Technik",
+"Blekinge tekniska högskola",
+"Budapesti Műszaki és Gazdaságtudományi Egyetem",
+"Bursa Uludağ Üniversitesi",
+"Česká Zemědělská Univerzita v Praze",
+"Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+"École de Technologie Supérieure (ETS)",
+"Ecole Nationale d'Ingénieurs de Sfax",
+"Ethnicon Metsovion Polytechnion",
+"Friedrich-Alexander-Universität Erlangen-Nürnberg",
+"Galatasaray Universitesi",
+"Goce Delcev University Stip",
+"Gwangju Institute of Science and Technology (GIST)",
+"Hanoi University of Civil Engineering",
+"Haute École ICHEC - ECAM - ISFSC",
+"HES-SO Haute École Spécialisée de Suisse Occidentale",
+"Hochschule Trier",
+"Institut de Technologie du Cambodge",
+"Institut Teknologi Bandung",
+"Institut Teknologi Sepuluh Nopember (ITS)",
+"Instituto Tecnológico de Buenos Aires",
+"Istanbul Teknik Üniversitesi",
+"Kauno Technologijos Universitetas",
+"Keio University",
+"Korea Advanced Institute of Science and Technology",
+"Linköpings universitet",
+"Luleå tekniska universitet",
+"Mittuniversitetet",
+"Munster Technological University",
+"Newcastle University",
+"Northwestern Polytechnical University Xi'an",
+"Oulun Yliopisto",
+"Panepistimio Ioanninon",
+"Panepistimio Kyprou",
+"Panepistimio Patron",
+"Pohang University of Science and Technology",
+"Politechnika Gdanska",
+"Politechnika Lodzka",
+"Politecnico di Milano",
+"Politecnico di Torino",
+"Pontificia Universidad Javeriana",
+"Pontificia Universidade Católica do Rio de Janeiro",
+"Province de Liège",
+"Queen's University Belfast",
+"Rheinisch-Westfälische Technische Hochschule Aachen",
+"Rochester Institute of Technology",
+"Rusenski Universitet Angel Kunchev",
+"Tampere University",
+"Technicka Univerzita v Liberci",
+"Technische Universität Chemnitz",
+"Technische Universität Clausthal",
+"Technische Universität Darmstadt",
+"Technische Universität Dresden",
+"Technische Universität Hamburg-Harburg",
+"Technische Universität Wien",
+"Technische Universiteit Eindhoven",
+"Tehnicheski Universitet Sofia",
+"Tohoku University",
+"Ulsan National Institute of Science and Technology (UNIST)",
+"Universidad Autónoma de Yucatán",
+"Universidad Autónoma Metropolitana",
+"Universidad CEU San Pablo",
+"Universidad Complutense de Madrid",
+"Universidad de Antioquia",
+"Universidad de Concepción",
+"Universidad de Granada",
+"Universidad de Guadalajara",
+"Universidad de Los Andes",
+"Universidad de Zaragoza",
+"Universidad Nacional de Colombia",
+"Universidad Nacional de Córdoba",
+"Universidad Nacional de Cuyo",
+"Universidad Nacional de Río Cuarto",
+"Universidad Nacional de Rosario",
+"Universidad Nacional de Tucumán",
+"Universidad Nacional del Litoral",
+"Universidad Nacional del Sur",
+"Universidad Politecnica de Cartagena",
+"Universidad Politécnica de Madrid",
+"Universidad Técnica Federico Santa María",
+"Universidad Tecnológica Nacional",
+"Universidade de Aveiro",
+"Universidade de Coimbra",
+"Universidade de Lisboa",
+"Universidade de São Paulo (USP)",
+"Universidade do Porto",
+"Universidade Estadual de Campinas (UNICAMP)",
+"Universidade Federal da Paraiba (UFPB)",
+"Universidade Federal de Santa Catarina",
+"Universidade Federal de Uberlândia (UFU)",
+"Universidade Federal do Ceará",
+"Universidade Federal do Paraná (UFPR)",
+"Universidade Federal do Rio de Janeiro (UFRJ)",
+"Universidade Tecnológica Federal do Paraná (UTFPR)",
+"Università degli Studi di Cagliari",
+"Università degli Studi di Napoli Federico II",
+"UNIVERSITA DEGLI STUDI DI ROMA TOR VERGATA",
+"Università degli Studi di Salerno",
+"Università degli Studi di Trento",
+"Universitat Autónoma de Barcelona",
+"Universitat Jaume I",
+"Universität Klagenfurt",
+"Universität Münster",
+"Universität Passau",
+"Universitat Politècnica de Catalunya",
+"Universitat Politècnica de València",
+"Universitatea 'Lucian Blaga' din Sibiu",
+"Universitatea de Medicina si Farmacie 'Grigore T. Popa' din Iasi",
+"Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti",
+"Universitatea Tehnica din Cluj-Napoca",
+"Université du Luxembourg",
+"Université Laval",
+"Université Libre de Bruxelles",
+"Universitetet i Stavanger",
+"University of Sherbrooke",
+"University of Transport and Communications",
+"Univerza v Ljubljani",
+"Vysoké Ucení Technické v Brne"
+],
+"selects": {
+"subject_area_names_ids": [
+"2ème année",
+"3 EII",
+"3 ET",
+"3 GCU",
+"3 GMA",
+"3 GPM",
+"3 INFO",
+"3 MA",
+"4 EII",
+"4 ET",
+"4 GCU",
+"4 GMA",
+"4 GPM",
+"4 INFO",
+"4 MA",
+"5 EII",
+"5 ET",
+"5 GCU",
+"5 GMA",
+"5 GPM",
+"5 INFO",
+"5 MA"
+],
+"country_id": [
+"Allemagne",
+"Argentine",
+"Autriche",
+"Belgique",
+"Brésil",
+"Bulgarie",
+"Cambodge",
+"Canada",
+"Chili",
+"Chine",
+"Chypre",
+"Colombie",
+"Corée, République de",
+"Danemark",
+"Espagne",
+"États-Unis",
+"Finlande",
+"Grèce",
+"Hongrie",
+"Indonésie",
+"Irlande",
+"Italie",
+"Japon",
+"Lituanie",
+"Luxembourg",
+"Macédoine du Nord",
+"Mexique",
+"Norvège",
+"Pays-Bas",
+"Pologne",
+"Portugal",
+"Roumanie",
+"Royaume-Uni",
+"Slovénie",
+"Suède",
+"Suisse",
+"Tchèque, République",
+"Tunisie",
+"Turquie",
+"Viet Nam"
+],
+"relation_external_institution_ids": []
+},
+"text": "Skip to content\n\nMobilités internationales\n\nVous trouverez sur ce moteur de recherche des informations sur les partenaires de l'INSA Rennes et les destinations possibles par département de spécialité afin de préparer une mobilité d'études à l'international. \n\nListe des partenariats de l'INSA Rennes\nRecherche textuelle\nAnnée d'études lors de la mobilité\nPays\nEtablissement Partenaire\n Recherche\nAccueil\nCartes et directions\nRecherche\nInformations en cas d'urgence\nConditions d'utilisation\nConfidentialité\nCopyright\nTrademarks\nnon-discrimination\nAccessibilité\n\nCopyright ©2026 Tous Droits Réservés",
+"links": [
+"https://insarennes.adv-pub.moveonfr.com/destinationsinsarennes/#content",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/destinationsinsarennes/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/",
+"https://insarennes.adv-pub.moveonfr.com/"
+],
+"status": 200
+}
