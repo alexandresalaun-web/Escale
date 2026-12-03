@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-uTS6k9SL+S8vDtQe5aageLEya4WOch10kxrbbbx/bKU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5ihkgvVI0IORqhOzYSMSk8HNzWNxQiXeSCRbLvt5e5Q='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -2357,6 +2357,8 @@ Object.assign(PH,{"glasgow": ["Michael D Beckwith", "Adam Marikar"], "limerick":
 Object.assign(PH,{"hambourg": ["Wolfgang Weiser", "Meduana"], "anvers": ["Bart Ros", "Bente Hagens"], "saintgall": ["Claudio Schwarz", "Claudio Schwarz"], "nuremberg": ["Ram Lanka", "Luis Fernando Felipe Alves"], "tilburg": ["Pourya Gohari", "Pourya Gohari"], "sheffield": ["Raygar He", "BEN ELLIOTT"], "salamanque": ["Mayte Garcia Llorente", "Beth Macdonald"], "iasi": ["Rebecca Hausner", "Denisa-Elena Ficau"], "kozhikode": ["FARAS VV", "Arun Geetha Viswanathan"], "vallendar": ["Rob Hall", "Michael Schreiber"]});Object.assign(PH2,{"hambourg": ["Mikey Frost", "Anthony Rosset"], "anvers": ["Philipp C.", "Michiel Annaert"], "saintgall": ["stephan de MARANTHI", "Leonhard Niederwimmer"], "nuremberg": ["Kelsey Todd", "Lucile Noiriel"], "tilburg": ["Grooveland Designs", "Joriet van Eck"], "sheffield": ["Lisa Baker", "BEN ELLIOTT"], "salamanque": ["Thomas Vogel", "Beth Macdonald"], "iasi": ["Ana Achim", "David Stroia"], "kozhikode": ["Ajin K S", "Arun Geetha Viswanathan"], "vallendar": ["Sandra Grünewald", "Anand krishnan"]});
 Object.assign(PH,{"kaohsiung": ["Ricky LK", "Winston Chen"], "canton": ["Andy Wang", "Jason Yuen"], "wuhan": ["Bo Zhang", "Eamonn Wang"], "perth": ["Nathan Hurst", "Mei Mei"], "canberra": ["Social Estate", "Josh Withers"], "jyvaskyla": ["J-V Hintikka", "K8"], "vaasa": ["Harri P", "Hendrik Morkel"], "sanjose": ["César Badilla Miranda", "Andrés Morúa"], "macao": ["Stephan HK", "MACAU PHOTOGRAPHY"], "nicosie": ["Athina Vrikki", "Datingjungle"]});Object.assign(PH2,{"kaohsiung": ["Robson Hatsukami Morgan", "Nathan Lin"], "canton": ["Van Thanh", "SnowyAlex"], "wuhan": ["Hanxiao Xu", "Christian Feng"], "perth": ["Meelan Bawjee", "Urlaubstracker"], "canberra": ["Maddi Bazzocco", "Linda Xu"], "jyvaskyla": ["Ksenia Pixelesse", "K8"], "vaasa": ["Janesca", "Harri P"], "sanjose": ["Alfredo Burgos", "Mario Spencer"], "macao": ["Nick Fewings", "MACAU PHOTOGRAPHY"], "nicosie": ["Iker Merodio", "Datingjungle"]});
 Object.assign(PH,{"birmingham": ["Sarah Doffman", "Ethan Thompson"], "leipzig": ["Siegfried Poepperl", "Chris"], "lund": ["Karthick Gislen", "Samuel Bryngelsson"], "trondheim": ["Bernhard", "Joshua Kettle"], "graz": ["Leonhard Niederwimmer", "3DVISU"], "poznan": ["Egor Komarov", "Fien Van Lint"], "newcastle": ["Gabe Fender", "Karl Moran"]});Object.assign(PH2,{"birmingham": ["Lisa Baker", "Gabriel McCallin"], "leipzig": ["Rich Smith", "Benjamin"], "lund": ["Katja Ano", "Sofia Puchkova"], "trondheim": ["Mike Bergmann", "Louis Droege"], "graz": ["Mark König", "Quaritsch Photography"], "poznan": ["Zoshua Colah", "Bartek Lewandowski"], "newcastle": ["Ajeet Panesar", "Ian Ward"]});
+PH2.pekin[0]="Wenhao Wang";PH2.chicago[0]="Patrick Nguyen";PH2.budapest[0]="Basile Bedelek";PH2.seville[1]="zhan zhang";PH2.lappeenranta[1]="Artturi Jalli";PH2.sanjose[1]="César Badilla Miranda";
+const CPC=["Dominic Kurniawan Suryaputra","Elijah Mears","Nathalia Segato","Nenad Gataric","Daniel Dara","Nikita Ti","Bamby Diagne","Ryan H.","Pierre Blaché","Zain Lee"];
 
 const total=c=>c.cost.reduce((a,b)=>a+b,0);
 const eur=n=>n.toLocaleString("fr-FR")+" €";
@@ -2869,7 +2871,7 @@ setTimeout(()=>document.body.classList.remove("m"),1600);
 
 document.addEventListener('pointerover',e=>{const t=e.target.closest&&e.target.closest('[data-fid],[data-id]');const id=t&&(t.dataset.fid||t.dataset.id);if(id&&!(window.__pre||(window.__pre={}))[id]){window.__pre[id]=1;const i=new Image();i.src=`img/${id}.jpg`}},{passive:true});
 
-{const names=new Set();C.forEach(c=>{PH[c.id].forEach(n=>names.add(n));PH2[c.id].slice(0,2).forEach(n=>names.add(n));(PH3[c.id]||[]).forEach(n=>names.add(n))});FLYC.forEach(n=>names.add(n));names.add("Taylor Van Riper");names.add("Nicolas J Leclercq");$("credits").textContent=[...names].sort((a,b)=>a.localeCompare(b,"fr")).join(", ")+".";{const cm=window.CMC||{},seen=new Set(),out=[];Object.values(cm).forEach(l=>l.forEach(([a,lic,u])=>{const key=a+lic+u;if(!seen.has(key)){seen.add(key);out.push(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}, ${esc(lic)}</a>`)}}));$("credits2").innerHTML=out.join(", ")+(out.length?".":"");}}
+{const names=new Set();C.forEach(c=>{PH[c.id].forEach(n=>names.add(n));PH2[c.id].slice(0,2).forEach(n=>names.add(n));(PH3[c.id]||[]).forEach(n=>names.add(n))});FLYC.forEach(n=>names.add(n));(typeof CPC!=="undefined"?CPC:[]).forEach(n=>names.add(n));names.add("Taylor Van Riper");names.add("Nicolas J Leclercq");$("credits").textContent=[...names].sort((a,b)=>a.localeCompare(b,"fr")).join(", ")+".";{const cm=window.CMC||{},seen=new Set(),out=[];Object.values(cm).forEach(l=>l.forEach(([a,lic,u])=>{const key=a+lic+u;if(!seen.has(key)){seen.add(key);out.push(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(a)}, ${esc(lic)}</a>`)}}));$("credits2").innerHTML=out.join(", ")+(out.length?".":"");}}
 
 /* banner variants */
 {const sky=$("top"),fx=$("fx"),g=fx.getContext("2d");let V="a",stars=[],planes=[],shoot=null,last=0;
@@ -3001,10 +3003,10 @@ route(true);
 
 /* campus à l'étranger des écoles */
 {const CP=[
- ["SKEMA","Suzhou","Chine",null,"Campus SKEMA, programmes PGE et MSc en anglais"],
- ["SKEMA","Raleigh","États-Unis",null,"Campus sur le Centennial Campus de NC State University"],
- ["SKEMA","Belo Horizonte","Brésil",null,"Campus SKEMA, semestres PGE et MSc"],
- ["SKEMA","Stellenbosch","Afrique du Sud",null,"Campus près du Cap, ouvert progressivement aux échanges"],
+ ["SKEMA","Suzhou","Chine","cp:suzhou","Campus SKEMA, programmes PGE et MSc en anglais"],
+ ["SKEMA","Raleigh","États-Unis","cp:raleigh","Campus sur le Centennial Campus de NC State University"],
+ ["SKEMA","Belo Horizonte","Brésil","cp:belohorizonte","Campus SKEMA, semestres PGE et MSc"],
+ ["SKEMA","Stellenbosch","Afrique du Sud","cp:stellenbosch","Campus près du Cap, ouvert progressivement aux échanges"],
  ["SKEMA","Dubaï","Émirats arabes unis","dubai","Le plus récent des campus SKEMA"],
  ["ESCP","Londres","Royaume-Uni","londres","Campus de West Hampstead"],
  ["ESCP","Berlin","Allemagne","berlin","Campus près du château de Charlottenburg"],
@@ -3014,30 +3016,30 @@ route(true);
  ["EDHEC","Londres","Royaume-Uni","londres","Campus dans la City (Ludgate)"],
  ["EDHEC","Singapour","Singapour","singapour","Campus EDHEC Asie"],
  ["ESSEC","Singapour","Singapour","singapour","ESSEC Asia-Pacific, accessible en Grande École et Global BBA"],
- ["ESSEC","Rabat","Maroc",null,"ESSEC Afrique, accessible en Grande École et Global BBA"],
+ ["ESSEC","Rabat","Maroc","rabat","ESSEC Afrique, accessible en Grande École et Global BBA"],
  ["emlyon","Shanghai","Chine","shanghai","Campus Asie d'emlyon, ouvert en 2007"],
- ["emlyon","Mumbai","Inde",null,"Campus emlyon en Inde"],
+ ["emlyon","Mumbai","Inde","cp:mumbai","Campus emlyon en Inde"],
  ["TBS","Barcelone","Espagne","barcelone","Campus dans le quartier 22@, ouvert dès la 1re année du PGE"],
  ["TBS","Casablanca","Maroc","casablanca","Nouveau campus à Casablanca Finance City"],
  ["EMN","Dublin","Irlande","dublin","Campus près du centre, cours 100 % en anglais"],
- ["EMN","Oxford","Royaume-Uni",null,"Campus dans le centre historique"],
+ ["EMN","Oxford","Royaume-Uni","cp:oxford","Campus dans le centre historique"],
  ["EMN","Dubaï","Émirats arabes unis","dubai","Campus à Dubai Knowledge Park"],
  ["KEDGE","Shanghai","Chine","shanghai","Campus associé (Shanghai Jiao Tong University)"],
- ["KEDGE","Suzhou","Chine",null,"Institut franco-chinois"],
- ["KEDGE","Dakar","Sénégal",null,"Campus associé"],
- ["KEDGE","Abidjan","Côte d'Ivoire",null,"Campus associé"],
- ["KEDGE","Mumbai","Inde",null,"Campus associé ouvert en 2025"],
+ ["KEDGE","Suzhou","Chine","cp:suzhou","Institut franco-chinois"],
+ ["KEDGE","Dakar","Sénégal","cp:dakar","Campus associé"],
+ ["KEDGE","Abidjan","Côte d'Ivoire","cp:abidjan","Campus associé"],
+ ["KEDGE","Mumbai","Inde","cp:mumbai","Campus associé ouvert en 2025"],
  ["ESSCA","Budapest","Hongrie","budapest","Campus dans le centre, près de l'université Corvinus"],
  ["ESSCA","Shanghai","Chine","shanghai","Campus ESSCA Asie"],
- ["ESSCA","Malaga","Espagne",null,"Campus ESSCA en Andalousie"],
- ["ESSCA","Luxembourg","Luxembourg",null,"Campus du Kirchberg"],
+ ["ESSCA","Malaga","Espagne","malaga","Campus ESSCA en Andalousie"],
+ ["ESSCA","Luxembourg","Luxembourg","cp:luxembourg","Campus du Kirchberg"],
  ["ICN","Berlin","Allemagne","berlin","Nouveau campus à Alt-Moabit, au bord de la Spree"],
  ["GEM","Dubaï","Émirats arabes unis","dubai","Campus à Academic City, ouvert en 2026"],
  ["GEM","Londres","Royaume-Uni","londres","Hub près de Canary Wharf, lancé en 2026"],
  ["AUDENCIA","Barcelone","Espagne","barcelone","Campus collaboratif avec ESCI-UPF, ouvert en septembre 2026"],
  ["AUDENCIA","Shanghai","Chine","shanghai","Campus collaboratif"],
  ["AUDENCIA","Shenzhen","Chine","shenzhen","Campus collaboratif"],
- ["AUDENCIA","Chengdu","Chine",null,"Campus collaboratif"],
+ ["AUDENCIA","Chengdu","Chine","cp:chengdu","Campus collaboratif"],
  ["AUDENCIA","São Paulo","Brésil","saopaulo","Campus collaboratif avec FECAP"],
  ["AUDENCIA","Sydney","Australie","sydney","Campus collaboratif avec S P Jain"]];
  const sec=document.getElementById("campus"),G=document.getElementById("cpGrid"),K=document.getElementById("cpK");
@@ -3045,7 +3047,7 @@ route(true);
   const schools=[...new Set(CP.map(x=>x[0]))];let cur="";
   const logo=s=>{const f=window.__SLOGO&&window.__SLOGO[s];return f&&LOGOF[f]?`<span class="cp-lg"><img data-lg="${esc(f)}" alt=""></span>`:`<span class="cp-lg cp-mono">${esc((window.__MONO||{})[s]||s)}</span>`};
   K.innerHTML=`<button type="button" data-s="" aria-pressed="true">Toutes</button>`+schools.map(s=>`<button type="button" data-s="${s}" aria-pressed="false">${esc(ECON[s]||s)}</button>`).join("");
-  const draw=()=>{const L=CP.filter(x=>!cur||x[0]===cur);G.innerHTML=L.map(([s,city,country,id,note])=>{const c=id&&C.find(v=>v.id===id);return `<div class="cpc">${c?`<img class="cp-ph" src="img/${c.id}-s.jpg" alt="" loading="lazy">`:`<div class="cp-ph cp-ph0"><span>${esc(city.slice(0,3).toUpperCase())}</span></div>`}<div class="cp-b"><div class="cp-h">${logo(s)}<div><b>${esc(city)}</b><span>${esc(country)}</span></div></div><p class="cp-s">${esc(ECON[s]||s)}</p><p class="cp-n">${esc(note)}</p>${c?`<button type="button" class="cp-go" data-id="${c.id}">Voir la fiche de ${esc(c.city)}</button>`:`<span class="cp-na">Ville pas encore dans Escale</span>`}</div></div>`}).join("")};
+  const draw=()=>{const L=CP.filter(x=>!cur||x[0]===cur);G.innerHTML=L.map(([s,city,country,id,note])=>{const cpi=id&&id.startsWith("cp:")?id.slice(3):"",c=!cpi&&id&&C.find(v=>v.id===id);return `<div class="cpc">${c?`<img class="cp-ph" src="img/${c.id}-s.jpg" alt="${esc(city)}" loading="lazy">`:cpi?`<img class="cp-ph" src="img/cp-${cpi}.jpg" alt="${esc(city)}" loading="lazy">`:`<div class="cp-ph cp-ph0"><span>${esc(city.slice(0,3).toUpperCase())}</span></div>`}<div class="cp-b"><div class="cp-h">${logo(s)}<div><b>${esc(city)}</b><span>${esc(country)}</span></div></div><p class="cp-s">${esc(ECON[s]||s)}</p><p class="cp-n">${esc(note)}</p>${c?`<button type="button" class="cp-go" data-id="${c.id}">Voir la fiche de ${esc(c.city)}</button>`:`<span class="cp-na">Ville pas encore dans Escale</span>`}</div></div>`}).join("")};
   K.addEventListener("click",e=>{const b=e.target.closest("button[data-s]");if(!b)return;cur=b.dataset.s;K.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()});
   draw()}}
 
