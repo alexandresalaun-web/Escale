@@ -3,7 +3,7 @@ sys.path.insert(0,'/home/claude/build/eng');import alias,canon
 from collections import defaultdict
 A=alias.build()
 C=[(cid,i,name,[re.compile(p) for p in pats]) for cid,i,name,pats in A]
-NOCANON={'Tec de Monterrey, CDMX','Universidad del Rosario','Victoria University','Universität Wien','Universität Graz','Universidad de los Andes','Universidad de los Andes (Chili)','Australian Catholic University','Australian Catholic University, Brisbane','Universidad Panamericana','Peking University, Guanghua','Peking University HSBC Business School','Shanghai University','Hanken School of Economics','Hanken School of Economics (campus de Vaasa)'}
+NOCANON={'The Chinese University of Hong Kong, Shenzhen','Tec de Monterrey, CDMX','Universidad del Rosario','Victoria University','Universität Wien','Universität Graz','Universidad de los Andes','Universidad de los Andes (Chili)','Australian Catholic University','Australian Catholic University, Brisbane','Universidad Panamericana','Peking University, Guanghua','Peking University HSBC Business School','Shanghai University','Hanken School of Economics','Hanken School of Economics (campus de Vaasa)'}
 VAR=defaultdict(list)
 for cid,i,name,pats in A:
   if name in NOCANON: continue

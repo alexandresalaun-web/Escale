@@ -1,0 +1,126 @@
+Berliner Hochschule für Technik | Allemagne
+Friedrich-Alexander-Universität Erlangen-Nürnberg | Allemagne
+Hochschule Trier | Allemagne
+Rheinisch-Westfälische Technische Hochschule Aachen | Allemagne
+Technische Universität Chemnitz | Allemagne
+Technische Universität Clausthal | Allemagne
+Technische Universität Darmstadt | Allemagne
+Technische Universität Dresden | Allemagne
+Technische Universität Hamburg-Harburg | Allemagne
+Universität Münster | Allemagne
+Universität Passau | Allemagne
+Instituto Tecnológico de Buenos Aires | Argentine
+Universidad Nacional de Córdoba | Argentine
+Universidad Nacional de Cuyo | Argentine
+Universidad Nacional de Río Cuarto | Argentine
+Universidad Nacional de Rosario | Argentine
+Universidad Nacional de Tucumán | Argentine
+Universidad Nacional del Litoral | Argentine
+Universidad Nacional del Sur | Argentine
+Universidad Tecnológica Nacional | Argentine
+Technische Universität Wien | Autriche
+Universität Klagenfurt | Autriche
+Haute École ICHEC - ECAM - ISFSC | Belgique
+Province de Liège | Belgique
+Université Libre de Bruxelles | Belgique
+Pontificia Universidade Católica do Rio de Janeiro | Brésil
+Universidade de São Paulo (USP) | Brésil
+Universidade Estadual de Campinas (UNICAMP) | Brésil
+Universidade Federal da Paraiba (UFPB) | Brésil
+Universidade Federal de Santa Catarina | Brésil
+Universidade Federal de Uberlândia (UFU) | Brésil
+Universidade Federal do Ceará | Brésil
+Universidade Federal do Paraná (UFPR) | Brésil
+Universidade Federal do Rio de Janeiro (UFRJ) | Brésil
+Universidade Tecnológica Federal do Paraná (UTFPR) | Brésil
+Rusenski Universitet Angel Kunchev | Bulgarie
+Tehnicheski Universitet Sofia | Bulgarie
+Institut de Technologie du Cambodge | Cambodge
+École de Technologie Supérieure (ETS) | Canada
+Université Laval | Canada
+University of Sherbrooke | Canada
+Universidad de Concepción | Chili
+Universidad Técnica Federico Santa María | Chili
+Beijing Jiaotong University | Chine
+Northwestern Polytechnical University Xi'an | Chine
+Panepistimio Kyprou | Chypre
+Pontificia Universidad Javeriana | Colombie
+Universidad de Antioquia | Colombie
+Universidad de Los Andes | Colombie
+Universidad Nacional de Colombia | Colombie
+Daegu Gyeongbuk Institute of Science and Technology (DGIST) | Corée, République de
+Gwangju Institute of Science and Technology (GIST) | Corée, République de
+Korea Advanced Institute of Science and Technology | Corée, République de
+Pohang University of Science and Technology | Corée, République de
+Ulsan National Institute of Science and Technology (UNIST) | Corée, République de
+Aalborg Universitet | Danemark
+Universidad CEU San Pablo | Espagne
+Universidad Complutense de Madrid | Espagne
+Universidad de Granada | Espagne
+Universidad de Zaragoza | Espagne
+Universidad Politecnica de Cartagena | Espagne
+Universidad Politécnica de Madrid | Espagne
+Universitat Autónoma de Barcelona | Espagne
+Universitat Jaume I | Espagne
+Universitat Politècnica de Catalunya | Espagne
+Universitat Politècnica de València | Espagne
+Rochester Institute of Technology | États-Unis
+Aalto-yliopisto | Finlande
+Åbo Akademi | Finlande
+Oulun Yliopisto | Finlande
+Tampere University | Finlande
+Aristoteleio Panepistimio Thessalonikis | Grèce
+Ethnicon Metsovion Polytechnion | Grèce
+Panepistimio Ioanninon | Grèce
+Panepistimio Patron | Grèce
+Budapesti Műszaki és Gazdaságtudományi Egyetem | Hongrie
+Institut Teknologi Bandung | Indonésie
+Institut Teknologi Sepuluh Nopember (ITS) | Indonésie
+Munster Technological University | Irlande
+Politecnico di Milano | Italie
+Politecnico di Torino | Italie
+Università degli Studi di Cagliari | Italie
+Università degli Studi di Napoli Federico II | Italie
+UNIVERSITA DEGLI STUDI DI ROMA TOR VERGATA | Italie
+Università degli Studi di Salerno | Italie
+Università degli Studi di Trento | Italie
+Keio University | Japon
+Tohoku University | Japon
+Kauno Technologijos Universitetas | Lituanie
+Université du Luxembourg | Luxembourg
+Goce Delcev University Stip | Macédoine du Nord
+Benemérita Universidad Autónoma de Puebla | Mexique
+Universidad Autónoma de Yucatán | Mexique
+Universidad Autónoma Metropolitana | Mexique
+Universidad de Guadalajara | Mexique
+Universitetet i Stavanger | Norvège
+Technische Universiteit Eindhoven | Pays-Bas
+Politechnika Gdanska | Pologne
+Politechnika Lodzka | Pologne
+Universidade de Aveiro | Portugal
+Universidade de Coimbra | Portugal
+Universidade de Lisboa | Portugal
+Universidade do Porto | Portugal
+Academia Tehnica Militara din Bucuresti | Roumanie
+Alliance Roumaine des Universités Techniques de Roumanie | Roumanie
+Universitatea 'Lucian Blaga' din Sibiu | Roumanie
+Universitatea de Medicina si Farmacie 'Grigore T. Popa' din Iasi | Roumanie
+Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti | Roumanie
+Universitatea Tehnica din Cluj-Napoca | Roumanie
+Newcastle University | Royaume-Uni
+Queen's University Belfast | Royaume-Uni
+Univerza v Ljubljani | Slovénie
+Blekinge tekniska högskola | Suède
+Linköpings universitet | Suède
+Luleå tekniska universitet | Suède
+Mittuniversitetet | Suède
+HES-SO Haute École Spécialisée de Suisse Occidentale | Suisse
+Česká Zemědělská Univerzita v Praze | Tchèque, République
+Technicka Univerzita v Liberci | Tchèque, République
+Vysoké Ucení Technické v Brne | Tchèque, République
+Ecole Nationale d'Ingénieurs de Sfax | Tunisie
+Bursa Uludağ Üniversitesi | Turquie
+Galatasaray Universitesi | Turquie
+Istanbul Teknik Üniversitesi | Turquie
+Hanoi University of Civil Engineering | Viet Nam
+University of Transport and Communications | Viet Nam

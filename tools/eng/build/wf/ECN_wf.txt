@@ -1,0 +1,221 @@
+Universiteti Politeknik i Tiranës | Albania
+L’ecole Nationale Polytechnique d´Oran Maurice Audin | Algeria
+Université Abou Bekr Belkaid Tlemcen | Algeria
+Université Mohamed Sedik Ben Yahia de Jijel | Algeria
+Université Mouloud Mammeri de Tizi Ouzou | Algeria
+Universidad de Buenos Aires | Argentina
+The University of Queensland | Australia
+University of Melbourne | Australia
+University of New South Wales | Australia
+University of Sydney | Australia
+Technische Universität Wien | Austria
+Université Catholique de Louvain | Belgium
+Université de Liège | Belgium
+Université de Mons | Belgium
+Université Libre de Bruxelles | Belgium
+Univerzitet u Sarajevu | Bosnia and Herzegovina
+Instituto Tecnológico de Aeronáutica | Brazil
+Pontificia Universidade Católica do Rio de Janeiro | Brazil
+Universidade de Brasilia (UnB) | Brazil
+Universidade de São Paulo (USP) | Brazil
+Universidade Estadual de Campinas (UNICAMP) | Brazil
+Universidade Estadual Paulista ‘Júlio de Mesquita Filho’ (UNESP) | Brazil
+Universidade Federal de Santa Catarina | Brazil
+Universidade Federal do Ceará | Brazil
+Universidade Federal do Rio de Janeiro (UFRJ) | Brazil
+Universidade Federal do Rio Grande do Norte | Brazil
+Universidade Federal do Rio Grande do Sul (UFRGS) | Brazil
+Tehnicheski Universitet Sofia | Bulgaria
+Concordia University | Canada
+École de Technologie Supérieure (ETS) | Canada
+École Polytechnique de Montréal | Canada
+McGill University | Canada
+Université de Montréal | Canada
+University of British Columbia | Canada
+University of Sherbrooke | Canada
+University of Toronto | Canada
+Pontificia Universidad Católica de Chile | Chile
+Universidad de Chile | Chile
+Beijing Jiaotong University | China
+Beijing University of Chemical Technology | China
+Central South University | China
+Dalian University of Technology | China
+Harbin Institute of Technology, Weihai | China
+Huazhong University of Science and Technology | China
+Jilin University (JLU) | China
+Nankai University | China
+Shanghai Jiao Tong University | China
+Shenzhen University | China
+Southwest Jiaotong University | China
+Tongji University | China
+Tsinghua University | China
+University of Electronic Science and Technology of China | China
+Wuhan University | China
+Xi'an Jiaotong University | China
+Zhejiang University | China
+Pontificia Universidad Javeriana | Colombia
+Universidad de Los Andes | Colombia
+Universidad EAFIT | Colombia
+Universidad EIA (Escuela de Ingenieria de Antioquia) | Colombia
+Universidad Manuela Beltrán | Colombia
+Universidad Nacional de Colombia | Colombia
+Ceské Vysoké Uceni Technické v Praze | Czech Republic
+Aalborg Universitet | Denmark
+Aarhus Universitet | Denmark
+Danmarks Tekniske Universitet | Denmark
+Syddansk Universitet | Denmark
+Tallinna Tehnikaúlikool | Estonia
+Aalto-yliopisto | Finland
+Tampereen Teknillinen Yliopisto | Finland
+Brandenburgische Technische Universität Cottbus-Senftenberg | Germany
+Christian-Albrechts-Universität zu Kiel | Germany
+Hochschule Bremen | Germany
+Hochschule für Technik und Wirtschaft Berlin | Germany
+Karlsruher Institut für Technologie | Germany
+Otto-Von-Guericke-Universität Magdeburg | Germany
+Rheinisch-Westfälische Technische Hochschule Aachen | Germany
+Ruhr-Universität Bochum | Germany
+Ruprecht-Karls-Universität Heidelberg | Germany
+Technische Universität Berlin | Germany
+Technische Universität Braunschweig | Germany
+Technische Universität Darmstadt | Germany
+Technische Universität Dortmund | Germany
+Technische Universität Dresden | Germany
+Technische Universität Hamburg-Harburg | Germany
+Technische Universität München (TUM) | Germany
+Universität Rostock | Germany
+Ashesi University | Ghana
+Aristoteleio Panepistimio Thessalonikis | Greece
+Budapesti Műszaki és Gazdaságtudományi Egyetem | Hungary
+Amrita Vishwa Vidyapeetham - Amrita University | India
+Anna University | India
+CSIR-Central Scientific Instruments Organisation | India
+IIT Bhilai | India
+Indian Institute of Technology Bombay (IIT Bombay) | India
+Indian Institute of Technology Guwahati (IIT Guwahati) | India
+Indian Institute of Technology Kanpur (IIT Kanpur) | India
+Indian Institute of Technology Madras (IIT Madras) | India
+Indian Institute of Technology Roorkee (IIT Roorkee) | India
+Indian School of Mines (ISM Dhanbad) | India
+Vellore Institute of Technology | India
+Universitas Gadjah Mada | Indonesia
+Maynooth University | Ireland
+Trinity College Dublin | Ireland
+University College Cork | Ireland
+University College Dublin | Ireland
+Technion – Israel Institute of Technology | Israel
+Politecnico di Milano | Italy
+Politecnico di Torino | Italy
+Università Bocconi | Italy
+Università degli Studi dell'Aquila | Italy
+Università degli Studi di Bologna 'Alma Mater Studiorum' | Italy
+UNIVERSITA DEGLI STUDI DI CASSINO E DEL LAZIO MERIDIONALE | Italy
+Università degli Studi di Ferrara | Italy
+Università degli Studi di Firenze | Italy
+Università degli Studi di Genova | Italy
+Università degli Studi di Napoli Federico II | Italy
+Università degli Studi di Padova | Italy
+Università degli Studi di Perugia | Italy
+UNIVERSITA DEGLI STUDI DI ROMA LA SAPIENZA | Italy
+Università degli Studi di Trento | Italy
+Università della Calabria | Italy
+Università Politecnica delle Marche | Italy
+Doshisha University | Japan
+Keio University | Japan
+Osaka Metropolitan University | Japan
+SOKENDAI, The Graduate University for Advanced Studies | Japan
+The University of Osaka | Japan
+Tohoku University | Japan
+Yokohama National University | Japan
+Rigas Tehniska Universitate | Latvia
+Université Libanaise | Lebanon
+Universiti Malaya (UM) | Malaysia
+Instituto Politecnico Nacional | Mexico
+Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM) | Mexico
+Universidad Autónoma de Nuevo León | Mexico
+Universidad Autónoma de San Luis Potosí | Mexico
+Universidad Autónoma de Yucatán | Mexico
+Ecole Hassania des Travaux Publics (EHTP) | Morocco
+Ecole Mohammadia d\'Ingénieurs | Morocco
+Ecole Nationale des Arts et Métiers-Méknes | Morocco
+Technische Universiteit Delft | Netherlands
+Universiteit Utrecht | Netherlands
+Auckland University of Technology | New Zealand
+The University of Auckland | New Zealand
+University of Canterbury | New Zealand
+Covenant University | Nigeria
+Norges Miljo-Og Biovitenskaplige Universitet | Norway
+Norges Teknisk-Naturvitenskapelige Universitet | Norway
+Universitetet i Stavanger | Norway
+Universitetet i Tromsø – Norges arktiske universitet | Norway
+FAST-National University of Computer and Emerging Sciences | Pakistan
+National University of Sciences and Technology | Pakistan
+Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie | Poland
+Politechnika Gdanska | Poland
+Politechnika Lodzka | Poland
+Politechnika Warszawska | Poland
+Politechnika Wroclawska | Poland
+Instituto Superior Tecnico | Portugal
+Universidade de Lisboa | Portugal
+Universidade do Porto | Portugal
+Universitatea 'Dunarea de Jos' din Galati | Romania
+Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti | Romania
+Univerza v Mariboru | Slovenia
+University of Pretoria | South Africa
+Mondragon Unibertsitatea | Spain
+Universidad CEU Cardenal Herrera | Spain
+Universidad de Almería | Spain
+Universidad de Castilla-La Mancha | Spain
+Universidad de Las Palmas de Gran Canaria | Spain
+Universidad de Oviedo | Spain
+Universidad de Sevilla | Spain
+Universidad de Vigo | Spain
+Universidad del País Vasco / Euskal Herriko Unibertsitatea | Spain
+Universidad Politécnica de Madrid | Spain
+Universidad Pontificia Comillas, Madrid | Spain
+Universitat de Girona | Spain
+Universitat Jaume I | Spain
+Universitat Politècnica de Catalunya | Spain
+Universitat Politècnica de València | Spain
+University of Khartoum | Sudan
+Chalmers tekniska högskola | Sweden
+Kungliga Tekniska högskolan (KTH) | Sweden
+Lund Tekniska Högskola (LTH) | Sweden
+École Polytechnique Fédérale (EPF) Lausanne | Switzerland
+Eidgenössische Technische Hochschule (ETH) Zürich | Switzerland
+Université de Genève | Switzerland
+National Kaohsiung University of Science and Technology | Taiwan
+King Mongkut's Institute of Technology Ladkrabang | Thailand
+Institut International de Technologie | Tunisia
+Erzincan Üniversitesi | Türkiye
+Istanbul Kemerburgaz University | Türkiye
+Istanbul Teknik Üniversitesi | Türkiye
+Yildiz Teknik Üniversitesi | Türkiye
+National Technical University of Ukraine ‘Kyiv Polytechnic Institute’ | Ukraine
+City St George’s University of London | United Kingdom
+Cranfield University | United Kingdom
+Imperial College London | United Kingdom
+King's College London | United Kingdom
+The London School of Economics and Political Science, University of London | United Kingdom
+The University of Manchester | United Kingdom
+University College London | United Kingdom
+University of Birmingham | United Kingdom
+University of Bristol | United Kingdom
+University of Cambridge | United Kingdom
+University of Exeter | United Kingdom
+University of Sheffield | United Kingdom
+University of Southampton | United Kingdom
+Baruch College, City University of New York | United States
+Columbia University in the City of New York | United States
+Cornell University | United States
+Georgia Institute of Technology (Georgia Tech) | United States
+Princeton University | United States
+Purdue University | United States
+Stanford University | United States
+Texas Tech University | United States
+The City University of New York | United States
+University of California, Berkeley | United States
+University of Michigan | United States
+University of Missouri-Rolla (UMR) | United States
+University of Pennsylvania | United States
+Ho Chi Minh City University of Technology | Vietnam

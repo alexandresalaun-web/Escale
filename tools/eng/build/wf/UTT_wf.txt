@@ -1,0 +1,394 @@
+Canadian Institute of Technology | Albania
+Ecole Nationale Supérieure d'Informatique | Algeria
+Instituto Tecnológico de Buenos Aires | Argentina
+Universidad Nacional Arturo Jauretche | Argentina
+Universidad Nacional de General Sarmiento | Argentina
+Universidad Nacional de Hurlingham | Argentina
+Universidad Nacional de Luján | Argentina
+Universidad Nacional del Centro de la Provincia de Buenos Aires (UNICEN) | Argentina
+Universidad Nacional del Comahue | Argentina
+Universidad Nacional del Noroeste de la Provincia de Buenos Aires | Argentina
+UTN - Universidad Tecnológica Nacional | Argentina
+UTN-Facultad Regional Buenos Aires | Argentina
+UTN-Facultad Regional Haedo | Argentina
+UTN-Facultad Regional La Plata | Argentina
+UTN-Facultad Regional Resistencia | Argentina
+UTN-Facultad Regional San Rafael | Argentina
+UTN-Facultad Regional Santa Fe | Argentina
+Edith Cowan University | Australia
+Federation University Australia | Australia
+Queensland University of Technology | Australia
+University of Melbourne | Australia
+University of New South Wales | Australia
+University of Newcastle | Australia
+Western Sydney University | Australia
+FH JOANNEUM - University of Applied Sciences | Austria
+Montanuniversität Leoben | Austria
+Technische Universität Wien | Austria
+European Commission | Belgium
+KU Leuven | Belgium
+Université de Liège | Belgium
+Université de Mons | Belgium
+Pontificia Universidade Católica do Paraná (PUCPR) | Brazil
+PontifIcia Universidade Católica do Rio de Janeiro | Brazil
+Pontificia Universidade Católica do Rio Grande do Sul (PUCRS) | Brazil
+Unicesumar | Brazil
+Universidade de Caxias do Sul | Brazil
+Universidade Estadual de Maringá (UEM) | Brazil
+Universidade Federal de Minas Gerais (UFMG) | Brazil
+Universidade Federal de São João del-Rei (UFSJ) | Brazil
+Universidade Federal do Amazonas (UFAM) | Brazil
+Universidade Federal do Ceará (UFC) | Brazil
+Universidade Federal do Espirito Santo (UFES) | Brazil
+Universidade Federal do Pará (UFPA) | Brazil
+Universidade Federal do Paraná (UFPR) | Brazil
+Universidade Federal do Rio de Janeiro (UFRJ) | Brazil
+Universidade Federal do Rio Grande do Norte (UFRN) | Brazil
+Universidade Tecnológica Federal do Paraná (UTFPR) | Brazil
+Technical University of Sofia (EUt+) | Bulgaria
+University of Chemical Technology and Metallurgy (UCTM) | Bulgaria
+Institut UCAC-ICAM, campus de Douala | Cameroon
+Saint Jean Ingénieur | Cameroon
+Université de Yaoundé I | Cameroon
+-- Ecole Nationale Supérieure Polytechnique de Yaoundé | Cameroon
+Cégep de Jonquière | Canada
+Cégep de Shawinigan | Canada
+Cégep de Sherbrooke | Canada
+CEGEP Trois-Rivières | Canada
+Concordia University | Canada
+École de Technologie Supérieure (ETS) | Canada
+Université de Moncton | Canada
+Université de Sherbrooke | Canada
+Université du Québec à Chicoutimi | Canada
+Université du Québec en Outaouais | Canada
+Université Laval | Canada
+University of Alberta | Canada
+Pontificia Universidad Católica de Valparaíso | Chile
+Universidad Católica del Norte | Chile
+Universidad de Santiago de Chile | Chile
+Universidad Técnica Federico Santa María | Chile
+Centrale Pékin (Sino-French Engineer School of Beihang University) | China
+China University of Geosciences | China
+City University of Hong Kong | China
+Harbin Institute of Technology | China
+North China University of Technology | China
+Shanghai Jiao Tong University Global College | China
+Shanghai University | China
+Southern University of Science and Technology | China
+The Chinese University of Hong Kong | China
+The Hong Kong Polytechnic University | China
+Tianjin Foreign Languages School | China
+Université de Technologie Sino Européenne de l'Université de Shanghai | China
+Xiamen university | China
+Xidian University | China
+Escuela Colombiana de Ingeniería Julio Garavito | Colombia
+Universidad de La Sabana | Colombia
+Universidad de Los Andes | Colombia
+Universidad Fidélitas | Costa Rica
+Algebra University College | Croatia
+Cyprus University of Technology (EUt+) | Cyprus
+Czech Technical University (CTU) in Prague | Czech Republic
+International Training Center s.r.o. | Czech Republic
+University of West Bohemia in Pilsen | Czech Republic
+Danmarks Tekniske Universitet | Denmark
+University of Copenhagen | Denmark
+University of Southern Denmark | Denmark
+Universidad San Francisco de Quito | Ecuador
+Tallinn University of Technology (TalTech) | Estonia
+Aalto University (ex-Helsinki University of Technology) | Finland
+Arcada University of Applied Sciences | Finland
+Beyond Abroad (ex-Asia Exchange) | Finland
+LUT University | Finland
+Tampere University | Finland
+University of Jyvaskyla | Finland
+Agence Erasmus + France / Education Formation | France
+Agence Française de Développement | France
+Agence Nationale de la Recherche | France
+Ecole d'Ingénieur du CESI | France
+École nationale supérieure d’Arts et Métiers | France
+EPF Ecole d'Ingenieurs | France
+Institut Mines-Télécom | France
+-- Ecole Nationale Supérieure des Mines d'Albi-Carmaux | France
+Institut National des Sciences Appliquées Centre Val de Loire | France
+Institut National des Sciences Appliquées de Lyon | France
+Institut National des Sciences Appliquees de Rennes | France
+Institut National des Sciences Appliquees de Rouen Normandie | France
+Institut National des Sciences Appliquees de Strasbourg | France
+Institut National des Sciences Appliquees de Toulouse | France
+SIGMA Clermont | France
+Université de Technologie de Belfort-Montbéliard | France
+Université de Technologie de Compiègne | France
+Université de Technologie Tarbes Occitanie Pyrénées | France
+Georgian Aviation University | Georgia
+Albert-Ludwigs-Universität Freiburg | Germany
+Berliner Hochschule für Technik | Germany
+Eberhard Karls Universität Tübingen | Germany
+Hochschule Bremen | Germany
+Hochschule Darmstadt (Eut+) | Germany
+Hochschule für Angewandte Wissenschaften Hamburg | Germany
+Hochschule Furtwangen | Germany
+Hochschule München | Germany
+Karlsruher Institut für Technologie | Germany
+Otto-Friedrich-Universität Bamberg | Germany
+Rheinisch-Westfälische Technische Hochschule Aachen | Germany
+Rheinland-Pfälzische Technische Universität | Germany
+Technische Hochschule Mittelhessen | Germany
+Technische Universität Carolo-Wilhelmina zu Braunschweig | Germany
+Technische Universität Dortmund | Germany
+Universität des Saarlandes | Germany
+Universität Siegen | Germany
+Universität Stuttgart | Germany
+Université Franco-Allemande | Germany
+Budapest University of Technology and Economics | Hungary
+Eötvös Lorand University | Hungary
+Banasthali University | India
+Chitkara University | India
+Cochin University of Science and Technology | India
+GITAM University-Gandhi Institute of Technology and Management | India
+Indian Institute of Technology Jodhpur | India
+Indian Institute of Technology Kanpur | India
+Somaiya Vidyavihar | India
+University of Mumbai | India
+Wilson College | India
+Binus University | Indonesia
+Institut Teknologi Bandung | Indonesia
+Institut Teknologi Sepuluh Nopember (ITS) | Indonesia
+Universitas Airlangga | Indonesia
+Universitas Kristen Satya Wacana Salatiga | Indonesia
+University of Lampung | Indonesia
+Education Lighthouse - Dublin | Ireland
+Technological University Dublin (EUt+) | Ireland
+University College Cork | Ireland
+University of Limerick | Ireland
+Technion-Israel Institute of Technology | Israel
+Politecnico di Milano | Italy
+Politecnico di Torino | Italy
+Università degli Studi della Basilicata | Italy
+Università degli Studi di Cagliari | Italy
+Università degli studi di Cassino e del Lazio Meridionale (EUt+) | Italy
+Università degli Studi di Napoli Federico II | Italy
+UNIVERSITA DEGLI STUDI DI ROMA LA SAPIENZA | Italy
+Università degli Studi di Trento | Italy
+Università della Calabria | Italy
+Muroran Institute of Technology | Japan
+Shizuoka University | Japan
+The University of Tokyo | Japan
+Tohoku University | Japan
+Toyohashi University of Technology | Japan
+Wakayama University | Japan
+M.Auezov South Kazakhstan University | Kazakhstan
+Shakarim University of Semey | Kazakhstan
+Toraighyrov University | Kazakhstan
+Chungnam National University | Korea, Republic of
+Dankook University | Korea, Republic of
+Gwangju Institute of Science and Technology | Korea, Republic of
+Hanyang University | Korea, Republic of
+Inha University | Korea, Republic of
+Konkuk University | Korea, Republic of
+Kookmin University | Korea, Republic of
+Korea Advanced Institute of Science and Technology | Korea, Republic of
+Korea University of Technology and Education | Korea, Republic of
+Kumoh National Institute of Technology | Korea, Republic of
+Pohang University of Science and Technology | Korea, Republic of
+Seoul National University of Science and Technology (SeoulTech) | Korea, Republic of
+Sookmyung Women's University | Korea, Republic of
+Sungkyunkwan University | Korea, Republic of
+Ulsan National Institute of Science & Technology | Korea, Republic of
+University of Ulsan | Korea, Republic of
+Yonsei University | Korea, Republic of
+Riga Technical University (EUt+) | Latvia
+University of Latvia | Latvia
+Rafik Hariri University | Lebanon
+Université Libanaise | Lebanon
+-- Faculté de Génie de l'Université Libanaise | Lebanon
+-- Institut Universitaire de Technologie de l'Université Libanaise (Saïda) | Lebanon
+Kauno Kolegija | Lithuania
+Pulse of Mind - Lituanie - Vilnius | Lithuania
+Vilnius Gediminas Technical University (VGTU) | Lithuania
+INTI INTERNATIONAL UNIVERSITY | Malaysia
+Swinburne University of Technology Sarawak | Malaysia
+Universiti Kuala Lumpur | Malaysia
+Universiti Putra Malaysia | Malaysia
+Universiti Teknologi Petronas | Malaysia
+Berlitz English language Academy - Malta - San Giljan | Malta
+Centro de Investigacion Cientifica y de Educacion Superior de Ensenada (CICESE) | Mexico
+Instituto Politécnico Nacional | Mexico
+Tecnológico de Monterrey (ITESM) | Mexico
+-- ITESM Campus Aguascalientes | Mexico
+-- ITESM Campus Ciudad Juarez | Mexico
+-- ITESM Campus Cuernavaca | Mexico
+-- ITESM Campus Cuidad de México | Mexico
+-- ITESM Campus Estado de México | Mexico
+-- ITESM Campus Guadalajara | Mexico
+-- ITESM Campus Laguna | Mexico
+-- ITESM Campus Leon | Mexico
+-- ITESM Campus Monterrey | Mexico
+-- ITESM Campus Morelia | Mexico
+-- ITESM Campus Puebla | Mexico
+-- ITESM Campus Querétaro | Mexico
+-- ITESM Campus Saltillo | Mexico
+-- ITESM Campus San Luis Potosi | Mexico
+-- ITESM Campus Santa Fe | Mexico
+-- ITESM Campus Tampico | Mexico
+-- ITESM Campus Toluca | Mexico
+Universidad Anáhuac de Cancún | Mexico
+Universidad La Salle Pachuca | Mexico
+Universidad Nacional Autónoma de México | Mexico
+Al Akhawayn University | Morocco
+Ecole Mohammadia d'Ingénieurs | Morocco
+Ecole nationale des Sciences Appliquées d'Al Hoceima | Morocco
+École Nationale des Sciences Appliquées de Khouribga | Morocco
+Ecole Nationale des Sciences Appliquées de Tanger | Morocco
+Ecole Nationale Supérieure d'Arts et Métiers Casablanca | Morocco
+École Nationale Supérieure d'Arts et Métiers Rabat | Morocco
+Ecole nationales des sciences Appliquées de Tétouan | Morocco
+Faculté des Sciences et Techniques d'Al Hoceima | Morocco
+Institut National des Postes et Telecommunications de Rabat | Morocco
+Université Abdelmalek Essaadi | Morocco
+Université Hassan II de Casablanca | Morocco
+Université Mohammed V de Rabat | Morocco
+Université Mohammed VI Polytechnique | Morocco
+-- School of Industrial Management, EMINES | Morocco
+Hanzehogeschool Groningen | Netherlands
+Hogeschool Inholland | Netherlands
+Technische Universiteit Eindhoven | Netherlands
+University of Twente | Netherlands
+Auckland University of Technology | New Zealand
+University of Otago | New Zealand
+Goce Delcev University | North Macedonia
+Oslo Metropolitan University | Norway
+University of Oslo | Norway
+University of Stavanger | Norway
+Tecsup | Peru
+Universidad Peruana de Ciencias Aplicadas | Peru
+Universidad San Ignacio de Loyola (USIL) | Peru
+De La Salle University - Manila | Philippines
+Mapúa Institute of Technology | Philippines
+AGH University of Krakow | Poland
+Czestochowa University of Technology | Poland
+Jan Kochanowski University in Kielce | Poland
+Lodz University of Technology | Poland
+Nicolaus Copernicus University | Poland
+Pomeranian University in Slupsk | Poland
+West Pomeranian University of Technology, Szczecin | Poland
+European Institute for Academic and Professionnal  Developement - PORTUGAL- Porto | Portugal
+Universidade de Lisboa | Portugal
+Universidade do Minho | Portugal
+Lucian Blaga University | Romania
+National University of Science and Technology Politehnica Bucharest | Romania
+Technical University of Cluj-Napoca (EUt+) | Romania
+Transilvania University of Brasov | Romania
+Ecole Polytechnique de Thiès | Senegal
+Ecole Supérieure Polytechnique | Senegal
+Université Cheikh Anta Diop | Senegal
+Université Gaston Berger de Saint-Louis | Senegal
+-- Centre d'Excellence Africain en Mathématiques, Informatique & TIC | Senegal
+Université Iba der Thiam de Thiès | Senegal
+Université Numérique Cheikh Hamidou KANE | Senegal
+Nanyang Technological University | Singapore
+National University of Singapore | Singapore
+Desilena, Escuela de español - Espagne - Adeje, Tenerife | Spain
+Pulse of Mind - Espagne - Malaga | Spain
+Universidad de Salamanca | Spain
+Universidad de Valladolid | Spain
+Universidad del País Vasco / Euskal Herriko Unibertsitatea | Spain
+-- Bilbao School of Engineering | Spain
+Universidad Politécnica de Cartagena (EUt+) | Spain
+Universidad Politécnica de Madrid | Spain
+Universidad Politécnica de Valencia | Spain
+Universidad Pontificia Comillas, Madrid | Spain
+UNIVERSIDAD UNIE S.L. | Spain
+Universitat de les Illes Balears | Spain
+Universitat Politècnica de Catalunya | Spain
+Sri Lanka Institute of Information Technology | Sri Lanka
+Chalmers University of Technology | Sweden
+Halmstad University | Sweden
+Jönköping University | Sweden
+Karlstads universitet | Sweden
+Linköping University | Sweden
+Lulea University of Technology | Sweden
+Lund University | Sweden
+Malmö University | Sweden
+University of Skövde | Sweden
+HES-SO Haute École Spécialisée de Suisse Occidentale | Switzerland
+Université de Lausanne | Switzerland
+Chang Gung University | Taiwan
+Ming Chi University of Technology | Taiwan
+National Central University | Taiwan
+National Changhua University of Education | Taiwan
+National Chi Nan University | Taiwan
+National Formosa University | Taiwan
+National Taipei University | Taiwan
+National Taiwan University | Taiwan
+National Taiwan University of Science and Technology (Taiwan Tech) | Taiwan
+National Tsing Hua University | Taiwan
+National Yang Ming Chiao Tung University | Taiwan
+-- NYCU Campus Chiaotung | Taiwan
+-- NYCU Campus Yangming | Taiwan
+Kasetsart University | Thailand
+Suranaree University of Technology | Thailand
+WALAILAK UNIVERSITY | Thailand
+Carrefour Informatique et Bureautique – Institut des Nouvelles Technologies Appliquées | Togo
+Ecole Polytechnique de Lomé | Togo
+Université Catholique de l’Afrique de l’Ouest - Unité universitaire au Togo (UCAO-UUT) | Togo
+Université de Lomé | Togo
+Ecole Nationale Supérieure d'Ingénieurs de Tunis bis | Tunisia
+Ecole Polytechnique de Sousse / STE GROUPE DE FORMATION ET D'INGENIERIE | Tunisia
+Institut International Technologie | Tunisia
+iTeam University | Tunisia
+Université Centrale de Tunis | Tunisia
+-- Centrale Polytech de Tunis | Tunisia
+-- Ecole Centrale Supérieure d’Informatique et de Télécommunications | Tunisia
+Université de Sfax | Tunisia
+Abdullah Gül University | Türkiye
+Cukurova University | Türkiye
+Kadir Has Universitesi | Türkiye
+Koc University | Türkiye
+Marmara University | Türkiye
+Khalifa University of Science, Technology and Research | United Arab Emirates
+Cranfield University | United Kingdom
+University of Hull | United Kingdom
+University of Leeds | United Kingdom
+University of Portsmouth | United Kingdom
+University of Sheffield | United Kingdom
+University of Strathclyde | United Kingdom
+Alma College | United States
+Boise State University | United States
+Case Western Reserve University | United States
+Clarkson University | United States
+Clemson University | United States
+Embry Riddle Aeronautical University | United States
+Franklin W. Olin College of Engineering | United States
+GE3 - Institute of International Education (IIE) | United States
+Georgia Institute of Technology (Georgia Tech) | United States
+Hartwick College | United States
+Illinois Institute of Technology | United States
+Lehigh University | United States
+Louisiana State University (LSU) | United States
+Louisiana State University Health Sciences Center New Orleans | United States
+Michigan Technological University | United States
+Mississippi State University | United States
+Missouri University of Science and Technology | United States
+New Jersey Institute of Technology | United States
+New York University | United States
+North Park University | United States
+Northwestern State University of Louisiana | United States
+Rensselaer Polytechnic Institute | United States
+Rose-Hulman Institute of Technology | United States
+Stevens Institute of Technology | United States
+Texas Tech University | United States
+The City University of New York | United States
+University of Florida | United States
+University of Illinois at Urbana-Champaign | United States
+University of Louisiana at Lafayette | United States
+University of Michigan | United States
+University of New Orleans | United States
+University of North Florida | United States
+University of Pittsburgh | United States
+University of Portland | United States
+University of Rochester | United States
+University of Tulsa | United States
+University of Wisconsin - Madison | United States
+Western Carolina University | United States
+Da Nang University of science and Technology | Vietnam
+Lycée de Da Nang | Vietnam

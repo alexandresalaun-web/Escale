@@ -9,7 +9,7 @@ REP=[(r"\bd'",'of '),(r"'",' '),(r'\b(the|la|le|les|l)\b',' '),
 (r'\b(catholique|catolica|catholic|cattolica|katholieke)\b','cath'),(r'\b(pontificale|pontificia|pontifical|pontificia)\b','pont'),
 (r'\b(federale|federal|federal)\b','fed'),(r'\b(superieure|superior|superiore)\b','sup'),
 (r'\b(ecole|escuela|escola|scuola)\b','school'),(r'\bet\b|\by\b|\be\b|\band\b',' '),(r'[^a-z0-9 ]',' ')]
-CITY={'munchen':'munich','monaco':'munich','wien':'vienna','vienne':'vienna','singapour':'singapore','pekin':'beijing','seoul':'seoul','lisbonne':'lisbon','lisboa':'lisbon','varsovie':'warsaw','prague':'prague','praha':'prague','turin':'torino','milan':'milano','rome':'roma','barcelone':'barcelona','seville':'sevilla','valence':'valencia','londres':'london','edimbourg':'edinburgh','copenhague':'copenhagen','sao':'sao','zurich':'zurich','delft':'delft','cracovie':'krakow','bucarest':'bucharest','athenes':'athens','mexico':'mexico','bogota':'bogota'}
+CITY={'munchen':'munich','monaco':'munich','wien':'vienna','vienne':'vienna','singapour':'singapore','pekin':'beijing','seoul':'seoul','lisbonne':'lisbon','lisboa':'lisbon','varsovie':'warsaw','prague':'prague','praha':'prague','turin':'torino','milan':'milano','rome':'roma','barcelone':'barcelona','seville':'sevilla','valence':'valencia','londres':'london','edimbourg':'edinburgh','copenhague':'copenhagen','sao':'sao','zurich':'zurich','delft':'delft','cracovie':'krakow','bucarest':'bucharest','athenes':'athens','mexico':'mexico','bogota':'bogota','bologne':'bologna','sydney':'sydney'}
 def canon(s):
   s=norm(s)
   for a,b in REP: s=re.sub(a,b,s)

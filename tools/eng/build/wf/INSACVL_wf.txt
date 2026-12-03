@@ -1,0 +1,80 @@
+Hochschule Furtwangen | Allemagne
+Technische Hochschule Augsburg | Allemagne
+Technische Hochschule Bingen | Allemagne
+Technische Universität Hamburg-Harburg | Allemagne
+Instituto Tecnológico de Buenos Aires | Argentine
+Universidad Nacional de Córdoba | Argentine
+Universidad Nacional de Cuyo | Argentine
+Universidad Nacional de Río Cuarto | Argentine
+Universidad Nacional de Rosario | Argentine
+Universidad Nacional de Tucumán | Argentine
+Universidad Nacional del Litoral | Argentine
+Universidad Nacional del Sur | Argentine
+Universidad Tecnológica Nacional | Argentine
+Université de Liège | Belgique
+Université de Mons | Belgique
+Pontificia Universidade Católica do Rio de Janeiro | Brésil
+Universidade Estadual de Campinas (UNICAMP) | Brésil
+Universidade Federal de Santa Catarina | Brésil
+Universidade Federal de Uberlândia (UFU) | Brésil
+Universidade Federal do Paraná (UFPR) | Brésil
+Universidade Federal do Rio de Janeiro (UFRJ) | Brésil
+Universidade Tecnológica Federal do Paraná (UTFPR) | Brésil
+École de Technologie Supérieure (ETS) | Canada
+Université de Montréal | Canada
+-- Faculté de l'Aménagement - Université de Montréal | Canada
+Université du Québec à Chicoutimi | Canada
+University of Sherbrooke | Canada
+Universidad de Concepción | Chili
+Universidad de Talca | Chili
+Beijing Jiaotong University | Chine
+-- School of Software Engineering | Chine
+Northwestern Polytechnical University | Chine
+Universidad de Antioquia | Colombie
+Universidad EAFIT | Colombie
+Universidad Nacional de Colombia | Colombie
+Daegu Gyeongbuk Institute of Science and Technology | Corée, République de
+Gwangju Institute of Science and Technology | Corée, République de
+Korea Advanced Institute of Science and Technology | Corée, République de
+Pohang University of Science and Technology | Corée, République de
+Ulsan National Institute of Science and Technology | Corée, République de
+Syddansk Universitet | Danemark
+Universidad Politécnica de Madrid | Espagne
+Universitat Jaume I | Espagne
+Institut Teknologi Sepuluh Nopember (ITS), Surabaya | Indonésie
+University College Dublin | Irlande
+-- College of engineering and architecture | Irlande
+Politecnico di Torino | Italie
+Università degli Studi di Firenze | Italie
+Università degli Studi di Genova | Italie
+-- Polytechnic School - University of Genova | Italie
+Università degli Studi di Napoli Federico II | Italie
+Università degli Studi di Trento | Italie
+Keio University | Japon
+Shibaura Institute of Technology | Japon
+Ecole Nationale des Sciences Appliquées Kénitra | Maroc
+ENSA Khouribga | Maroc
+Institut National des Postes et Telecommunications de Rabat | Maroc
+Benemérita Universidad Autónoma de Puebla | Mexique
+Universidad Autónoma de San Luis Potosí | Mexique
+Universidad Autónoma de Yucatán | Mexique
+Universidad Autónoma Metropolitana | Mexique
+Universitetet i Sørøst-Norge | Norvège
+Amsterdamse Hogeschool voor de Kunsten | Pays-Bas
+-- Academy of Architecture | Pays-Bas
+Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie | Pologne
+Politechnika Gdanska | Pologne
+Politechnika Koszalinska | Pologne
+Politechnika Lodzka | Pologne
+Politechnika Warszawska | Pologne
+Zachodniopomorski Uniwersytet Technologiczny w Szczecinie | Pologne
+-- Zachodniopomorski Uniwersytet Technologiczny w Szczecinie - Faculty of Mechanical Eng and Mechatronics | Pologne
+Universidade de Coimbra | Portugal
+Universitatea de Stiinte Agronomice si Medicina Veterinara Bucuresti | Roumanie
+Universitatea Nationala de Stiinta si Tehnologie Politehnica Bucuresti | Roumanie
+University of Dundee | Royaume-Uni
+Univerza v Ljubljani | Slovénie
+HES-SO Haute École Spécialisée de Suisse Occidentale | Suisse
+Ceské Vysoké Uceni Technické v Praze | Tchèque, République
+Masarykova Univerzita v Brne | Tchèque, République
+Vysoké Ucení Technické v Brne | Tchèque, République

@@ -1,0 +1,30 @@
+Aalborg University | Denmark
+Dublin City University | Ireland
+Hamburg University of technology | Germany
+Kaunas University of Technology | Lithuania
+Linköping University | Sweden
+University of Twente | Netherlands
+Tampere University | Finland
+Universidad Autonoma de Barcelona | Spain
+Universidade de Aveiro | Portugal
+University of Stavanger | Norway
+Universita di Trento | Italy
+Lodz University of Technology | Poland
+Instituto Tecnológico de Buenos Aires (ITBA) | Buenos Aires | Argentina
+Universidade Federal do Rio de Janeiro (UFRJ) | Rio de Janeiro | Brazil
+Pontificia Universidade Catolica do Rio de Janeiro (PUC Rio) | Rio de Janeiro | Brazil
+Universidade Estadual de Campinas (UNICAMP) | Brazil
+Universidade Federal do Paraná (UFPR) | Curitiba | Brazil
+Universidade Tecnológica Federal do Paraná (UTFPR) | Curitiba | Brazil
+Université du Québec à Chicoutimi (UQAC) | Chicoutimi | Canada
+École de Technologie Supérieure de Montréal (ETS Montréal) | Montréal | Canada
+Ecole Polytechnique Montréal (POLYMTL) | Montréal | Canada
+UNIANDES - Universidad de Los Andes | Bogota | Colombia
+Universidad Nacional de Colombia (UNAL) | Bogota | Colombia
+Seoul National University (SNU) | Seoul | Korea
+Universitat Jaume I (UJI) | Castello de la Plana | Spain
+Universidad Politecnica de Madrid - ETSI Telecom | Madrid | Spain
+Tokushima University | Japan
+Universidad de Guanajuato (UGTO) | Guanajuato | Mexico
+Universitatea Politehnica din Bucuresti (UPB) | Bucharest | Romania
+Universitatea Tehnica de Constructii din Bucuresti (UTCB) | Bucharest | Romania

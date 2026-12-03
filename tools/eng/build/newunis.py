@@ -47,7 +47,7 @@ NEW=[
 ('rotterdam','TU Delft',"Principale université technique des Pays-Bas, à Delft, 15 km de Rotterdam.",'https://www.tudelft.nl',51.999,4.373,[r'\btu delft\b',r'technische universiteit delft',r'delft university of technology']),
 ('graz','TU Graz',"Université technique de Graz, ingénierie et informatique.",'https://www.tugraz.at',47.058,15.460,[r'technische universitat graz',r'\btu graz\b',r'graz university of technology']),
 ('hambourg','TU Hamburg',"Université technique de Hambourg, à Harburg.",'https://www.tuhh.de',53.461,9.969,[r'technische universitat hamburg',r'\btuhh\b',r'hamburg university of technology']),
-('francfort','TU Darmstadt',"Grande université technique, à Darmstadt, 30 km de Francfort.",'https://www.tu-darmstadt.de',49.875,8.656,[r'(tu|technische universitat|technical university( of)?) darmstadt']),
+('francfort','TU Darmstadt',"Grande université technique, à Darmstadt, 30 km de Francfort.",'https://www.tu-darmstadt.de',49.875,8.656,[r'(tu|technische universitat|technical university( of)?|universite) darmstadt']),
 ('newdelhi','IIT Delhi',"Indian Institute of Technology, parmi les meilleures écoles d'ingénieurs d'Inde.",'https://home.iitd.ac.in',28.545,77.193,[r'\biit delhi\b',r'\biitd\b',r'indian institute of technology,? (- )?delhi']),
 ('losangeles','Caltech',"Institut scientifique d'élite, à Pasadena.",'https://www.caltech.edu',34.138,-118.125,[r'\bcaltech\b',r'california institute of technology']),
 ('nairobi','University of Nairobi',"Principale université publique du Kenya.",'https://www.uonbi.ac.ke',-1.279,36.817,[r'university of nairobi',r'universite de nairobi']),
@@ -71,4 +71,4 @@ NEW=[
 ('tokyo','Shibaura Institute of Technology',"Université privée d'ingénierie, campus de Toyosu.",'https://www.shibaura-it.ac.jp/en/',35.661,139.794,[r'shibaura']),
 ('kualalumpur','Universiti Teknologi Malaysia (Kuala Lumpur)',"Université technique publique, campus de Kuala Lumpur.",'https://www.utm.my',3.172,101.721,[r'universiti teknologi malaysia.{0,20}kuala lumpur']),
 ]
-SKIP={('ESILV','kyoto',0),('IPSA','seoul',1),('IPSA','seoul',8)}
+SKIP={('UTT','newcastle',0),('ISEP','pekin',0),('INSAT','atlanta',0),('ESILV','kyoto',0),('IPSA','seoul',1),('IPSA','seoul',8)}

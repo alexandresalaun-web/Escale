@@ -1,7 +1,7 @@
 import sys,re,json;sys.path.insert(0,'/home/claude/build/eng')
 import all as A,alias,newunis as NU
 U=json.load(open('unis.json'));NAME={(c,i):n for c,i,n,_ in U}
-SCH={'PONTS':'École des Ponts','ECM':'Centrale Méditerranée','EPITA':'EPITA','IPSA':'IPSA','ECAM':'ECAM LaSalle','ESILV':'ESILV','TPT':'Télécom Paris','UTC':'UTC Compiègne','ENSTA':'ENSTA','X':'Polytechnique (X)','ECLI':'Centrale Lille','CS':'CentraleSupélec','ESTP':'ESTP','ISAE':'ISAE-Supaero'}
+SCH={'PONTS':'École des Ponts','ECM':'Centrale Méditerranée','EPITA':'EPITA','IPSA':'IPSA','ECAM':'ECAM LaSalle','ESILV':'ESILV','TPT':'Télécom Paris','UTC':'UTC Compiègne','ENSTA':'ENSTA','X':'Polytechnique (X)','ECLI':'Centrale Lille','CS':'CentraleSupélec','ESTP':'ESTP','ISAE':'ISAE-Supaero','ECL':'Centrale Lyon','ECN':'Centrale Nantes','MINES':'Mines Paris','INSAT':'INSA Toulouse','INSAR':'INSA Rennes','INSACVL':'INSA Centre Val de Loire','UTT':'UTT Troyes','UTBM':'UTBM','EPF':'EPF','JUNIA':'Junia','ISEP':'ISEP','ESTACA':'ESTACA'}
 ENG=['AM','ECE','EFREI','ENSIMAG','ESIEE','INSA']+list(SCH)
 T=A.texts();H=A.hits()
 NEWRX=[(k,[re.compile(p) for p in n[6]]) for k,n in enumerate(NU.NEW)]

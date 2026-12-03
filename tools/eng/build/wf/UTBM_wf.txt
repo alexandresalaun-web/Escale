@@ -1,0 +1,8 @@
+Chicoutimi | Université du Québec à Chicoutimi
+Gatineau | Université du Québec en Outaouais
+Montréal | Université du Québec à Montréal
+Montréal | Ecole de technologie supérieure
+Montréal | Ecole Polytechnique de Montréal
+Québec | Université Laval
+Rimouski | Université du Québec à Rimouski
+Sherbrooke | Université de Sherbrooke
