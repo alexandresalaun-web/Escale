@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BbxDI9GQvi3OgIN+aNjWONdELtDBoepQ3jzdKPFaQvY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-k/LcUkhY7xh6js6slktifCy1Y2sAkleMcVaqajicp8s='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -976,7 +976,7 @@ html{scroll-padding-top:76px}
 .yr{padding-top:clamp(96px,11vw,150px)}
 .yr::before{inset:0 0 auto 0;height:clamp(300px,34vw,440px);background:linear-gradient(180deg,rgba(10,12,40,.25) 0%,rgba(10,12,40,.6) 55%,#0f1335 100%),var(--yrimg) center 40%/cover no-repeat}
 @media(max-width:720px){.yr{padding-top:84px}.yr::before{height:300px}}
-@media(max-width:600px){.mo .t small{font-size:9.5px}}@media(max-width:860px){.vtabs.more{-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent);mask-image:linear-gradient(90deg,#000 78%,transparent)}}@media(max-width:600px){.vt-x{display:none}}#qMap .leaflet-control-attribution{background:rgba(10,14,42,.8);color:#a9b2d8;font-size:11px;line-height:1.4}#qMap .leaflet-control-attribution a{color:#e3e8ff}</style>
+@media(max-width:600px){.mo .t small{font-size:9.5px}}@media(max-width:860px){.vtabs.more{-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent);mask-image:linear-gradient(90deg,#000 78%,transparent)}}@media(max-width:600px){.vt-x{display:none}}#qMap .leaflet-control-attribution{background:rgba(10,14,42,.8);color:#a9b2d8;font-size:11px;line-height:1.4}#qMap .leaflet-control-attribution a{color:#e3e8ff}#qMap:not(.sat) .leaflet-control-attribution{background:rgba(255,255,255,.85);color:#4a4f6e}#qMap:not(.sat) .leaflet-control-attribution a{color:#2a2f55}#qMap:not(.sat).leaflet-container{background:#f3f0ea}</style>
 </head>
 <body class="m">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2434,7 +2434,7 @@ function renderQMap(c){const G=GEO[c.id],X=EXTRA[c.id],box=$("qMap");if(!G||!X||
  $("qzList").onmouseover=e=>{const li=e.target.closest("li");if(li)hi(li.dataset.q)};$("qzList").onfocusin=$("qzList").onmouseover;
  if(LST===2&&window.L){if(box._lm){box._lm.remove();box._lm=null}box.innerHTML="";box.classList.add("leaf");
   const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25,maxZoom:16,attributionControl:false,zoomControl:true});box._lm=m;L.control.attribution({prefix:false}).addTo(m);
-  const sat=L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,attribution:"Esri, Maxar, Earthstar Geographics"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,opacity:.55})]),__cv=(new URLSearchParams(location.search)).get("carte"),plan=(__cv!=="3"&&L.maplibreGL&&window.maplibregl?L.layerGroup([L.maplibreGL({style:__cv==="2"?"vendor/escale-map-clair.json":"vendor/escale-map.json",attribution:"© OpenFreeMap, © OpenStreetMap"})]):L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Esri, HERE, OpenStreetMap"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,opacity:.8})]));
+  const sat=L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,attribution:"Esri, Maxar, Earthstar Geographics"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,opacity:.55})]),plan=(L.maplibreGL&&window.maplibregl?L.layerGroup([L.maplibreGL({style:"vendor/escale-map-clair.json",attribution:"© OpenFreeMap, © OpenStreetMap"})]):L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Esri, HERE, OpenStreetMap"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,opacity:.8})]));
   let mode="plan";try{mode=localStorage.getItem("escale-map2")||"plan"}catch(_){}
   (mode==="plan"?plan:sat).addTo(m);box.classList.toggle("sat",mode!=="plan");
   const poiL={};const near=[];const cen=qs.length?[qs.reduce((s,q)=>s+q.ll[0],0)/qs.length,qs.reduce((s,q)=>s+q.ll[1],0)/qs.length]:null;
