@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vvaBlyn5d2vlKg3nByWxh14cTSVRv1/2uBAM7omh3Q4='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PbzvvqllMn4HzQs31LopMgHz4DgYYsyh6N1t5/Kxz0w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1110,7 +1110,7 @@ html{scroll-padding-top:76px}
 <button class="chip plain" id="tDirect" aria-pressed="false">Vol direct</button>
 <button class="chip plain" id="tEn" aria-pressed="false">Anglais suffit</button>
 <button class="chip plain" id="tPart" aria-pressed="true" aria-label="Seulement les partenaires de mon école" hidden></button>
-<select id="fSort" aria-label="Trier"><option value="budget">Moins cher d'abord</option><option value="sun">Plus de soleil d'abord</option><option value="fly">Billet le moins cher</option><option value="time">Plus proche d'abord</option></select>
+<select id="fSort" aria-label="Trier"><option value="pop">Les plus demandées</option><option value="budget">Moins cher d'abord</option><option value="sun">Plus de soleil d'abord</option><option value="fly">Billet le moins cher</option><option value="time">Plus proche d'abord</option></select>
 </div>
 <div class="cards" id="cards"></div>
 <div class="cmore" id="cmore"></div>
@@ -1136,7 +1136,7 @@ html{scroll-padding-top:76px}
 <footer class="band">
 <div class="wrap">
 <p>Chiffres indicatifs 2026, vérifiés en novembre 2026 : à confirmer auprès de ton école et des sites officiels avant de partir. <a href="sources.html">Sources et méthode</a> · <a href="sources.html#mentions">Mentions légales et confidentialité</a> · <a href="destinations/">Toutes les destinations</a></p>
-<p>© 2026 Escale</p>
+<p>© 2026 Escale · <a href="mailto:contact.escale.app@gmail.com">Contact</a></p>
 </div>
 <div class="wrap"><details class="credits"><summary>Crédits photos</summary><p>Photos libres de droits provenant d'Unsplash. Merci à <span id="credits"></span></p><p>Photos de Wikimedia Commons sous licences Creative Commons, avec leur auteur et leur licence : <span id="credits2"></span></p></details></div>
 </footer>
@@ -2614,11 +2614,12 @@ function renderFiche(c){
 
 function countUp(el,to,fmt){if(reduce){el.textContent=fmt(to);return}const from=+(el.dataset.v||0),s=performance.now(),d=700;el.dataset.v=to;cancelAnimationFrame(el._r);const step=n=>{const f=Math.min(1,(n-s)/d),e=1-(1-f)**3;el.textContent=fmt(Math.round(from+(to-from)*e));if(f<1)el._r=requestAnimationFrame(step)};el._r=requestAnimationFrame(step)}
 function replay(){const root=document.body;root.classList.remove("swap");void root.offsetWidth;root.classList.add("swap")}
-const F={max:1800,reg:"",clim:"",pvt:false,direct:false,en:false,part:true,sort:"budget"};
+const POP=["lisbonne","barcelone","seoul","montreal","berlin","tokyo","madrid","dublin","prague","amsterdam","londres","rome","vienne","budapest","copenhague","sydney","milan","stockholm","taipei","shanghai","valence","porto","edimbourg","toronto","vancouver","newyork","bangkok","singapour","melbourne","buenosaires","mexico","munich","bruxelles","cracovie","osaka","hongkong","helsinki","varsovie","seville","athenes","istanbul","rio","santiago","bologne","kyoto","oslo","zurich","boston","losangeles","sanfrancisco","chicago","dubai","lecap","pekin","quebec","bordeaux"],PR=id=>{const i=POP.indexOf(id);return i<0?999:i};
+const F={max:1800,reg:"",clim:"",pvt:false,direct:false,en:false,part:true,sort:"pop"};
 const thumbs={};
 function renderCards(){
  const SCH=window.__school;let L=C.filter(c=>(!F.part||!SCH||!window.__npart||window.__npart(c,SCH)>0)&&rangeOf(c)[0]<=F.max&&(!F.reg||c.reg===F.reg)&&(!F.clim||climCat(c)===F.clim)&&(!F.pvt||c.pvt)&&(!F.direct||c.direct)&&(!F.en||c.en));
- L.sort(F.sort==="sun"?(a,b)=>(b.sunny??b.sun)-(a.sunny??a.sun):F.sort==="time"?(a,b)=>a.h-b.h:F.sort==="fly"?(a,b)=>a.fly[0]-b.fly[0]:(a,b)=>total(a)-total(b));
+ L.sort(F.sort==="sun"?(a,b)=>(b.sunny??b.sun)-(a.sunny??a.sun):F.sort==="time"?(a,b)=>a.h-b.h:F.sort==="fly"?(a,b)=>a.fly[0]-b.fly[0]:F.sort==="pop"?(a,b)=>PR(a.id)-PR(b.id)||total(a)-total(b):(a,b)=>total(a)-total(b));
  const more=window.__more;window.__more=false;const lim=more?(window.__lim||12):12;window.__lim=lim;
  const cd=$("cards");if(!more){cd.classList.remove("flip");void cd.offsetWidth;cd.classList.add("flip")}
  $("count").textContent=L.length+(L.length>1?" destinations":" destination")+(SCH&&F.part&&ECON[SCH]?" partenaires de "+ECON[SCH]:"");
@@ -2834,7 +2835,7 @@ select(start,false);focus(start);
  function run(){const max=+B.value;$("fBv").textContent=max.toLocaleString("fr-FR")+" €";
   B.style.setProperty("--p",((max-B.min)/(B.max-B.min)*100).toFixed(1)+"%");
   const ok=C.filter(c=>rangeOf(c)[0]<=max&&(!st.reg||c.reg===st.reg)&&(!st.opt.has("direct")||c.direct)&&(!st.opt.has("en")||c.en)&&(!st.opt.has("pvt")||c.pvt)&&(!st.opt.has("safe")||safeOk(c))&&(!SS.value||npart(c,SS.value)>0))
-   .sort((a,b)=>(rangeOf(a)[0]+rangeOf(a)[1])-(rangeOf(b)[0]+rangeOf(b)[1]));
+   .sort((a,b)=>PR(a.id)-PR(b.id)||(rangeOf(a)[0]+rangeOf(a)[1])-(rangeOf(b)[0]+rangeOf(b)[1]));
   $("fCount").textContent=ok.length?`${ok.length} ville${ok.length>1?"s":""} pour toi`:"Aucune ville";
   const show=ok.slice(0,6);
   grid.innerHTML=show.length?show.map((c,i)=>`<button type="button" class="fcard" data-fid="${c.id}" style="--i:${i}"><img src="img/${c.id}-s.jpg" alt="" loading="lazy"><span class="fc-code">${esc(c.code)}</span><span class="fc-b"><span class="fc-n">${flagImg(c)}<b>${esc(c.city)}</b></span><span class="fc-kv"><span class="num">${esc(rngT(c))}</span><span>${c.unis.length} université${c.unis.length>1?"s":""}</span><span>${esc(c.time.replace("env. ",""))}</span></span>${SS.value?`<span class="fc-p">${npart(c,SS.value)} partenaire${npart(c,SS.value)>1?"s":""} ${esc(ECON[SS.value])}</span>`:""}</span></button>`).join("")+(ok.length>6?`<a class="fmore" href="#destinations">+ ${ok.length-6} autre${ok.length-6>1?"s":""}</a>`:"")
