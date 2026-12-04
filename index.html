@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PbzvvqllMn4HzQs31LopMgHz4DgYYsyh6N1t5/Kxz0w='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-f5k0lPuQJWUVVoGonJfhWsSWG06BO5pZQ1pWlgUyQv8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -827,7 +827,7 @@ select{color-scheme:dark}option,optgroup{background:#141a3d;color:#fff}
 @media(max-width:900px){.gl-k{grid-template-columns:repeat(2,minmax(0,1fr))}.gk:nth-child(3){border-left:0}.gk:nth-child(n+3){border-top:1px solid var(--line)}.gl-p{grid-template-columns:1fr}.gp{height:200px}}
 @media(prefers-reduced-motion:reduce){.gp img{transition:none}}
 
-.qmv.sat .leaflet-tile-pane{filter:brightness(.82) saturate(1.15)}
+.qmv.sat .sat .leaflet-tile-pane{filter:brightness(.82) saturate(1.15)}
 .qpoi i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pc);border:2px solid #0a0e2a;box-shadow:0 2px 8px rgba(0,0,0,.45);box-sizing:border-box;transition:transform .2s var(--out)}
 .qpoi svg{width:14px;height:14px;fill:#0a0e2a}
 .qpoi span{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);white-space:nowrap;font:600 12px Manrope,sans-serif;color:#fff;background:rgba(10,14,42,.88);padding:3px 8px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .15s}
@@ -2421,7 +2421,8 @@ const poiIco=t=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${PT[t][2]
 
 let LST=0;const shortU=n=>n.split(",")[0].replace(/\s*\(.*\)/,"");
 const LVC=["#5fe0a8","#ffc46b","#ff6b9e"],LVT=["Abordable","Moyen","Cher"];
-function loadLeaflet(){if(LST)return;LST=1;const k=document.createElement("link");k.rel="stylesheet";k.href="vendor/leaflet.css";document.head.appendChild(k);const s=document.createElement("script");s.src="vendor/leaflet.js";s.onload=()=>{LST=2;if(sel)renderQMap(sel)};s.onerror=()=>{LST=3};document.head.appendChild(s)}
+function loadLeaflet(){if(LST)return;LST=1;const css=h=>{const k=document.createElement("link");k.rel="stylesheet";k.href=h;document.head.appendChild(k)},js=(u,ok,ko)=>{const s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=ko;document.head.appendChild(s)};css("vendor/leaflet.css");css("vendor/maplibre-gl.css");
+ const done=()=>{LST=2;if(sel)renderQMap(sel)};js("vendor/leaflet.js",()=>js("vendor/maplibre-gl.js",()=>{try{maplibregl.setWorkerUrl("vendor/maplibre-gl-worker.js")}catch(_){}js("vendor/leaflet-maplibre-gl.js",done,done)},done),()=>{LST=3})}
 function lazyQ(c){const box=$("qMap");if(!box||!("IntersectionObserver" in window))return renderQMap(c);if(lazyQ.io)lazyQ.io.disconnect();lazyQ.io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){lazyQ.io.disconnect();renderQMap(sel||c)}},{rootMargin:"600px 0px"});lazyQ.io.observe(box)}
 function renderQMap(c){const G=GEO[c.id],X=EXTRA[c.id],box=$("qMap");if(!G||!X||!box)return;
  const us=c.unis.map((u,i)=>({n:shortU(u[0]),ll:G.u[i]})).filter(u=>u.ll).slice(0,LST===2?8:3);
@@ -2433,8 +2434,8 @@ function renderQMap(c){const G=GEO[c.id],X=EXTRA[c.id],box=$("qMap");if(!G||!X||
  $("qList").onmouseover=e=>{const li=e.target.closest("li");if(li)hi(li.dataset.q)};$("qList").onfocusin=$("qList").onmouseover;
  if(LST===2&&window.L){if(box._lm){box._lm.remove();box._lm=null}box.innerHTML="";box.classList.add("leaf");
   const m=L.map(box,{scrollWheelZoom:false,zoomSnap:.25,maxZoom:16,attributionControl:false,zoomControl:true});box._lm=m;L.control.attribution({prefix:false}).addTo(m);
-  const sat=L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,attribution:"Esri, Maxar, Earthstar Geographics"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,opacity:.55})]),plan=L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Esri, HERE, OpenStreetMap"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,opacity:.8})]);
-  let mode="sat";try{mode=localStorage.getItem("escale-map")||"sat"}catch(_){}
+  const sat=L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,attribution:"Esri, Maxar, Earthstar Geographics"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:17,opacity:.55})]),plan=(L.maplibreGL&&window.maplibregl?L.layerGroup([L.maplibreGL({style:"vendor/escale-map.json",attribution:"© OpenFreeMap, © OpenStreetMap"})]):L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,attribution:"Esri, HERE, OpenStreetMap"}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,opacity:.8})]));
+  let mode="plan";try{mode=localStorage.getItem("escale-map2")||"plan"}catch(_){}
   (mode==="plan"?plan:sat).addTo(m);box.classList.toggle("sat",mode!=="plan");
   const poiL={};const near=[];const cen=qs.length?[qs.reduce((s,q)=>s+q.ll[0],0)/qs.length,qs.reduce((s,q)=>s+q.ll[1],0)/qs.length]:null;
   (POI[c.id]||[]).forEach(p=>{const g=poiL[p[0]]=poiL[p[0]]||L.layerGroup();const ll=[p[2],p[3]];if(cen&&kmBetween(cen,ll)<11)near.push(ll);
@@ -2443,7 +2444,7 @@ function renderQMap(c){const G=GEO[c.id],X=EXTRA[c.id],box=$("qMap");if(!G||!X||
   const bar=document.createElement("div");bar.className="qbar";
   bar.innerHTML=Object.keys(PT).filter(t=>poiL[t]).map(t=>`<button type="button" data-t="${t}" aria-pressed="${!QOFF.has(t)}"><i style="--pc:${PT[t][1]}">${poiIco(t)}</i>${PT[t][0]}</button>`).join("")+`<button type="button" class="qbase" data-b="1">${mode==="plan"?"Vue satellite":"Vue plan"}</button>`;
   box.appendChild(bar);L.DomEvent.disableClickPropagation(bar);L.DomEvent.disableScrollPropagation(bar);
-  bar.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.b){const toPlan=m.hasLayer(sat);m.removeLayer(toPlan?sat:plan);(toPlan?plan:sat).addTo(m);box.classList.toggle("sat",!toPlan);b.textContent=toPlan?"Vue satellite":"Vue plan";try{localStorage.setItem("escale-map",toPlan?"plan":"sat")}catch(_){}return}
+  bar.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.b){const toPlan=m.hasLayer(sat);m.removeLayer(toPlan?sat:plan);(toPlan?plan:sat).addTo(m);box.classList.toggle("sat",!toPlan);b.textContent=toPlan?"Vue satellite":"Vue plan";try{localStorage.setItem("escale-map2",toPlan?"plan":"sat")}catch(_){}return}
    const t=b.dataset.t,on=b.getAttribute("aria-pressed")==="true";b.setAttribute("aria-pressed",!on);if(on){QOFF.add(t);m.removeLayer(poiL[t])}else{QOFF.delete(t);poiL[t].addTo(m)}};
   const all=[];qs.forEach(q=>{L.polyline([q.ll,q.near.u.ll],{color:"#a9b2d8",weight:1.5,dashArray:"4 6",opacity:.8}).addTo(m)});
   us.forEach(u=>{if(!cen||kmBetween(cen,u.ll)<14)all.push(u.ll);L.marker(u.ll,{title:u.n,icon:L.divIcon({className:"qcamp",html:`<i></i><span>${esc(u.n)}</span>`,iconSize:[14,14],iconAnchor:[7,7]})}).addTo(m)});
