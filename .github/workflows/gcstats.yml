@@ -19,7 +19,7 @@ jobs:
           set -e
           if [ -z "$TOKEN" ]; then echo "secret GOATCOUNTER_TOKEN absent"; exit 1; fi
           B=https://escale-etudes.goatcounter.com/api/v0
-          S=$(date -u -d "-${DAYS} days" +%Y-%m-%d); E=$(date -u +%Y-%m-%d)
+          S=$(date -u -d "-${DAYS} days" +%Y-%m-%d); E=$(date -u -d "+1 day" +%Y-%m-%d)
           Q="start=$S&end=$E"
           g(){ c=$(curl -s -o /tmp/r -w "%{http_code}" -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" "$B/$1"); echo "$1 -> $c" >&2; if [ "$c" != 200 ]; then head -c 300 /tmp/r >&2; echo >&2; return 1; fi; cat /tmp/r; }
           mkdir out
@@ -28,9 +28,4 @@ jobs:
           g "stats/toprefs?$Q&limit=50" > out/refs.json || true
           for k in browsers systems sizes locations campaigns; do g "stats/$k?$Q&limit=50" > out/$k.json || echo '{}' > out/$k.json; done
           echo "{\"start\":\"$S\",\"end\":\"$E\"}" > out/meta.json
-          ls -la out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: gcstats
-          path: out
-          retention-days: 1
+          echo "===GCSTATS==="; for f in out/*.json; do printf "%s\t" "$(basename $f .json)"; tr -d "\n" < $f; echo; done; echo "===END==="
