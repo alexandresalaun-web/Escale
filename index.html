@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Gg/uo4DTmn060K165+7Vmlr4Yxd/9/eawE6y05XJDxQ=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Bl0XfWLal2qJhomwdKSJ78i2dJwt9KrwdxsVWp0MWPI=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1061,6 +1061,10 @@ html{scroll-padding-top:76px}
 .rac-n{display:grid;gap:8px}.rac-n label{display:grid;gap:4px;font-weight:700;font-size:14px}
 .rac-n input{min-height:42px;padding:0 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
 .rac-n input:focus-visible,.rac-seg button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.rac-gone{display:none!important}
+.rac-d{border-top:1px solid var(--line);padding-top:10px}.rac-d summary{cursor:pointer;font-weight:800;font-size:14.5px;list-style:none;display:flex;align-items:center;gap:8px}.rac-d summary::-webkit-details-marker{display:none}.rac-d summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--pink);font-weight:900}.rac-d[open] summary::before{content:"−"}.rac-d summary small{color:var(--mute);font-weight:600;font-size:12.5px}
+.rac-dd{margin-top:12px}.rac-dd .cform{display:grid;gap:10px}
+.rac-rows .sum{padding-top:6px;border-top:1px dashed var(--line)}.rac-rows .sum span{color:var(--ink);font-weight:800}
 .rac-hint{margin:4px 0 0;font-size:13px;color:var(--mute);font-weight:600}
 @media (max-width:760px){#rac{grid-template-columns:1fr}}
 
@@ -1164,7 +1168,7 @@ html{scroll-padding-top:76px}
 <div class="tabs" role="tablist" aria-label="Sections de la ville" id="tabs"><button role="tab" data-t="apercu" aria-selected="true">Aperçu</button><button role="tab" data-t="unis" aria-selected="false">Universités</button><button role="tab" data-t="budget" aria-selected="false">Budget</button><button role="tab" data-t="logement" aria-selected="false">Logement</button><button role="tab" data-t="vie" aria-selected="false">Vie étudiante</button><button role="tab" data-t="demarches" aria-selected="false">Démarches</button></div>
 <div class="g3" id="g3" data-show="apercu">
 <div class="panel s-glance" data-tab="apercu" id="s-glance"><div class="gl-k" id="glK"></div><div class="gl-p" id="glP"></div></div><div class="panel" data-tab="apercu" id="s-budget"><h3><svg><use href="#i-wallet"/></svg>Budget mensuel</h3><div class="total" id="fTotal"></div><div class="bars" id="fBars"></div><div class="fseg htseg hts2" role="group" aria-label="Type de logement compté dans le budget"><button type="button" data-ht="room" aria-pressed="true">Colocation</button><button type="button" data-ht="studio" aria-pressed="false">Studio</button><button type="button" data-ht="dorm" aria-pressed="false">Résidence</button></div><p class="fact note" id="htNote">Loyer calculé pour une chambre en colocation.</p></div>
-<div class="panel s2" data-tab="apercu budget" id="s-rac"><h3><svg><use href="#i-coin"/></svg>Ton reste à charge</h3><div id="rac"><div class="rac-o" aria-live="polite"></div><div class="rac-f"></div></div></div><div class="panel" data-tab="apercu" id="s-vol"><div class="ill" id="fFlyIll"></div><h3><svg><use href="#i-plane"/></svg>Billets d'avion</h3><div id="fFly"></div></div>
+<div class="panel s2" data-tab="apercu budget" id="s-rac"><h3><svg><use href="#i-coin"/></svg>Ton budget</h3><div id="rac"><div class="rac-o" aria-live="polite"></div><div class="rac-f"></div></div></div><div class="panel" data-tab="apercu" id="s-vol"><div class="ill" id="fFlyIll"></div><h3><svg><use href="#i-plane"/></svg>Billets d'avion</h3><div id="fFly"></div></div>
 <div class="panel" data-tab="apercu budget" id="s-ver"><h3><svg><use href="#i-coin"/></svg>Repères vérifiés</h3><div class="ver" id="fVer"></div></div><div class="panel" data-tab="apercu" id="s-visa"><h3><svg><use href="#i-pass"/></svg>Visa et carrière</h3><div id="fVisa"></div></div>
 <div class="panel s2" data-tab="logement" id="s-logement"><div class="ill tall" id="fHouseIll"></div><h3><svg><use href="#i-home"/></svg>Logement</h3><div id="fHouse"></div></div>
 <div class="panel" data-tab="apercu" id="s-food"><div class="ill" id="fFoodIll"></div><h3><svg><use href="#i-bowl"/></svg>Nourriture</h3><div id="fFood"></div></div>
@@ -3242,25 +3246,33 @@ if(box){
 <label>Bourse de ta région <small>montant total</small><input type="number" inputmode="numeric" min="0" step="50" data-n="region" placeholder="0"></label>
 <label>Autres aides <small>par mois : bourse CROUS, parents, job</small><input type="number" inputmode="numeric" min="0" step="50" data-n="autre" placeholder="0"></label></div>`;
  const sync=()=>{f.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===A.mois));f.querySelectorAll("[data-k]").forEach(i=>i.checked=!!A[i.dataset.k]);f.querySelectorAll("[data-n]").forEach(i=>{if(document.activeElement!==i)i.value=A[i.dataset.n]>0?A[i.dataset.n]:""});f.querySelector(".rac-sub").hidden=!A.era};
+ const det=document.createElement("details");det.className="rac-d";det.innerHTML='<summary>Affiner mon budget <small>logement, repas, sorties, voyages</small></summary><div class="rac-dd"></div>';f.appendChild(det);
+ {const fm=document.getElementById("cForm"),pan=document.getElementById("s-calc");if(fm){det.querySelector(".rac-dd").appendChild(fm);["cMonths","cAmi","cEra","cAid"].forEach(id=>{const el=document.getElementById(id),l=el&&el.closest("label");if(l)l.hidden=true});const h=fm.querySelector(".rac-hint");if(h)h.remove();fm.addEventListener("input",()=>render())}if(pan)pan.classList.add("rac-gone")}
+ det.addEventListener("toggle",()=>render());
+ const v=id=>{const el=document.getElementById(id);return el?el.value:null};
+ function detail(c){const hs=c.house,k=v("cHouse")||"room";let r=hs[k]||hs.room;const rent=(r[0]+r[1])/2,food=c.cost[1]*(+v("cFood")||1),out=c.cost[3]*(+v("cOut")||1),tr=c.cost[2];
+  return {rent,food,tr,out,month:rent+food+tr+out,trips:+v("cTrips")||0,lab:{room:"Chambre en coloc",studio:"Studio",dorm:"Résidence",host:"Chez l’habitant"}[k]||"Logement"}}
  function render(){const c=sel;if(!c)return;sync();const g=eraOf(c);f.querySelector(".rac-eh").textContent=g?g[1]:"pas de bourse Erasmus+ standard pour ce pays";
-  const R=rangeOf(c),{t,parts}=aid(c),lo=Math.max(0,R[0]-t),hi=Math.max(0,R[1]-t),m=A.mois,fly=c.fly,tot=[lo*m+fly[0],hi*m+fly[1]];
-  const pct=Math.min(100,Math.round(t/((R[0]+R[1])/2)*100));
-  out.innerHTML=`<p class="rac-k">Ce qu’il te reste à payer</p><div class="rac-big num">${nb(lo)} à ${nb(hi)} €<small>par mois</small></div>
-<div class="rac-bar" role="img" aria-label="Tes aides couvrent environ ${pct} % du budget"><i style="width:${pct}%"></i></div><p class="rac-cv">Tes aides couvrent environ ${pct} % du budget moyen</p>
-<div class="rac-rows"><div><span>Budget sur place</span><b class="num">${nb(R[0])} à ${nb(R[1])} €</b></div>${parts.map(p=>`<div class="ok"><span>${esc(p[0])}</span><b class="num">−${nb(p[1])} €</b></div>`).join("")}${parts.length?"":`<div><span>Aucune aide cochée</span><b>0 €</b></div>`}</div>
-<p class="rac-tot">Sur ${m===5?"un semestre de 5 mois":"une année de 10 mois"}, billet compris : <b class="num">${nb(tot[0])} à ${nb(tot[1])} €</b></p>`;
-  if(window.calc)try{calc()}catch(_){}}
+  const m=A.mois,{t,parts}=aid(c),K=CTRY[c.country],fine=det.open,flyM=(c.fly[0]+c.fly[1])/2;
+  const cm=document.getElementById("cMonths");if(cm)cm.value=String(m);
+  let head,rows,tot,pct;
+  if(fine){const d=detail(c),rest=Math.max(0,d.month-t),visa=K?K.visa.f[m<=6?0:1]:0,ins=K?Math.round(K.ins[1]*m/12):0,trip=d.trips*(TRIP[c.reg]||250),all=d.month*m+flyM+trip+visa+ins,allRest=Math.max(0,all-t*m);
+   pct=Math.min(100,Math.round(t/d.month*100));
+   head=`<div class="rac-big num">${nb(rest)} €<small>par mois après tes aides, selon tes choix</small></div>`;
+   rows=`<div><span>${esc(d.lab)}</span><b class="num">${nb(d.rent)} €</b></div><div><span>Nourriture</span><b class="num">${nb(d.food)} €</b></div><div><span>Transports</span><b class="num">${nb(d.tr)} €</b></div><div><span>Sorties</span><b class="num">${nb(d.out)} €</b></div><div class="sum"><span>Vie sur place</span><b class="num">${nb(d.month)} €</b></div>`;
+   tot=`<p class="rac-tot">Sur ${m===5?"5 mois":"10 mois"} : ${nb(d.month*m)} € de vie sur place, ${nb(flyM)} € de billet${trip?", "+nb(trip)+" € de voyages":""}${visa?", "+nb(visa)+" € de visa":""}${ins?", "+nb(ins)+" € d’assurance":""}${t?", moins "+nb(t*m)+" € d’aides":""}.<br>Reste à financer : <b class="num">${nb(allRest)} €</b></p>`}
+  else{const R=rangeOf(c),lo=Math.max(0,R[0]-t),hi=Math.max(0,R[1]-t),tt=[lo*m+c.fly[0],hi*m+c.fly[1]];pct=Math.min(100,Math.round(t/((R[0]+R[1])/2)*100));
+   head=`<div class="rac-big num">${nb(lo)} à ${nb(hi)} €<small>par mois après tes aides, d’économe à confortable</small></div>`;
+   rows=`<div><span>Budget sur place</span><b class="num">${nb(R[0])} à ${nb(R[1])} €</b></div>`;
+   tot=`<p class="rac-tot">Sur ${m===5?"un semestre de 5 mois":"une année de 10 mois"}, billet compris : <b class="num">${nb(tt[0])} à ${nb(tt[1])} €</b></p>`}
+  out.innerHTML=`<p class="rac-k">Ce qu’il te reste à payer</p>${head}
+<div class="rac-bar" role="img" aria-label="Tes aides couvrent environ ${pct} % du budget"><i style="width:${pct}%"></i></div><p class="rac-cv">${t?"Tes aides couvrent environ "+pct+" % du budget":"Coche tes aides pour voir ce qu’il te reste à payer"}</p>
+<div class="rac-rows">${rows}${parts.map(p=>`<div class="ok"><span>${esc(p[0])}</span><b class="num">−${nb(p[1])} €</b></div>`).join("")}</div>${tot}`}
  f.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){A.mois=+b.dataset.m;save();render();window.__racCards&&window.__racCards()}});
  f.addEventListener("change",e=>{const i=e.target;if(i.dataset.k){A[i.dataset.k]=i.checked;save();render();window.__racCards&&window.__racCards()}});
  f.addEventListener("input",e=>{const i=e.target;if(i.dataset.n){A[i.dataset.n]=Math.max(0,+i.value||0);save();render();window.__racCards&&window.__racCards()}});
  const _rf2=renderFiche;renderFiche=function(c){_rf2(c);render()};render();
 }
-/* le calculateur détaillé reprend les mêmes aides */
-{const ids=["cAmi","cEra","cAid"];const ok=ids.every(id=>document.getElementById(id));
- if(ok){ids.forEach(id=>{const l=document.getElementById(id).closest("label");if(l)l.hidden=true});
-  const fm=document.getElementById("cForm");if(fm&&!fm.querySelector(".rac-hint"))fm.insertAdjacentHTML("beforeend",'<p class="rac-hint">Tes aides se règlent dans le bloc Ce qu’il te reste à payer.</p>');
-  const sync=()=>{const c=sel;if(!c)return;const m=+document.getElementById("cMonths").value||A.mois,a=aid(c,m);document.getElementById("cAmi").checked=false;document.getElementById("cEra").checked=false;document.getElementById("cAid").value=Math.round(a.t)};
-  const _calc=calc;calc=function(){sync();_calc()};window.calc=calc;["cMonths","cHouse","cFood","cOut","cTrips"].forEach(id=>{const el=document.getElementById(id);if(el)el.addEventListener("input",()=>calc())})}}
 /* cartes : budget après aides quand des aides sont renseignées */
 window.__racCards=()=>{try{renderCards()}catch(_){}};
 {const _ch=cardHTML;cardHTML=function(c){let h=_ch(c);if(!(A.ami||A.region>0||A.autre>0||(A.era&&eraOf(c))))return h;const R=rangeOf(c),t=aid(c).t,r=[Math.max(0,R[0]-t),Math.max(0,R[1]-t)].map(v=>Math.round(v/10)*10);
