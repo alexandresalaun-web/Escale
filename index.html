@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ptmCF6qdmoMdQDIe2l7hepkpIzeU5ZTcD4ygKf2fxDg=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bofMjSCCwgZWEzSpQvlw2yNogAK4WK9kXa0R7QtjcRY=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1017,6 +1017,27 @@ html{scroll-padding-top:76px}
 @keyframes qzin{from{opacity:0;transform:translateY(12px)}}
 @media (max-width:700px){.qz-win{grid-template-columns:1fr}.qz-ph{min-height:200px}.qz-alt{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.qz-win{animation:none}.qz-bar i{transition:none}}
+
+.ask{margin:28px 0 8px;padding:clamp(18px,3vw,28px);border-radius:24px;background:var(--soft);border:1px solid var(--line)}
+.ask-h{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
+.ask-ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pink);color:#fff}
+.ask-t{margin:0;font-size:clamp(20px,2.6vw,26px)}
+.ask-n{margin:4px 0 0;color:var(--mute);font-size:14px;font-weight:600}
+.ask-l{display:flex;flex-direction:column;gap:10px;max-height:420px;overflow:auto}
+.ask-l:not(:empty){margin-bottom:14px}
+.ask-m{max-width:88%;padding:12px 16px;border-radius:18px;line-height:1.5;font-weight:500;white-space:pre-wrap}
+.ask-m.me{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:6px}
+.ask-m.ai{align-self:flex-start;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:6px}
+.ask-m.wait{color:var(--mute);animation:askp 1s ease-in-out infinite alternate}
+@keyframes askp{to{opacity:.4}}
+.ask-c{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.ask-c button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.ask-c button:hover{border-color:var(--blue)}
+.ask-f{display:flex;gap:8px}
+.ask-f input{flex:1;min-width:0;min-height:48px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.ask-f input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.ask-f .btn{width:auto;margin:0}
+@media (prefers-reduced-motion:reduce){.ask-m.wait{animation:none}}
 </style>
 </head>
 <body class="m">
@@ -1105,6 +1126,7 @@ html{scroll-padding-top:76px}
 <div class="panel full" data-tab="vie" id="s-vid"><h3><svg><use href="#i-people"/></svg>Vidéos pour te projeter</h3><div class="vids" id="fVids"></div></div>
 <div class="panel full" data-tab="demarches" id="s-bourses"><h3><svg><use href="#i-coin"/></svg>Bourses accessibles</h3><ul class="list cols" id="fGrants"></ul></div>
 </div>
+<div class="ask" id="ask" hidden><div class="ask-h"><span class="ask-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><h3 class="ask-t"></h3><p class="ask-n"></p></div></div><div class="ask-l" aria-live="polite"></div><div class="ask-c"></div><form class="ask-f"><input type="text" maxlength="300" autocomplete="off" aria-label="Ta question"><button type="submit" class="btn">Demander</button></form></div>
 <h2 class="simh" id="simTitle"></h2>
 <div class="cards sim" id="sim"></div>
 </div>
@@ -3077,6 +3099,62 @@ const el=document.getElementById("quiz");if(el){
    if(navigator.share){await navigator.share({text:txt,url});return}
    const u=URL.createObjectURL(b),l=document.createElement("a");l.href=u;l.download=f.name;l.click();setTimeout(()=>URL.revokeObjectURL(u),4e3)}catch(e){}}
  q();
+}}
+
+/* assistant : une question sur la ville */
+{
+const ASK_URL="";
+const ON=ASK_URL||/[?&]ia=1/.test(location.search);
+const box=document.getElementById("ask");
+if(box&&ON){box.hidden=false;box.querySelector(".ask-n").textContent=ASK_URL?"Réponses rédigées par une IA à partir de la fiche. Vérifie les infos importantes auprès de ton école.":"Réponses tirées directement de la fiche.";
+ const lst=box.querySelector(".ask-l"),fm=box.querySelector("form"),inp=fm.querySelector("input"),ttl=box.querySelector(".ask-t"),chips=box.querySelector(".ask-c");
+ let cur=null,busy=false;
+ const nb=n=>Number(n).toLocaleString("fr-FR");
+ const MO=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+ function ctx(c){const h=c.house||{},R=rangeOf(c),L=c.life||{},s=[];
+  s.push(`Ville : ${c.city}, ${c.country} (${c.reg}). Ambiance : ${c.vibe}`);
+  s.push(`Budget mensuel étudiant : ${R[0]} à ${R[1]} €. Postes moyens : logement ${c.cost[0]} €, courses ${c.cost[1]} €, transports ${c.cost[2]} €, sorties ${c.cost[3]} €. Repas simple ${c.meal} €, resto ${c.resto} €.`);
+  s.push(`Logement : chambre en coloc ${h.room?h.room.join(" à ")+" €":"?"}, studio ${h.studio?h.studio.join(" à ")+" €":"?"}${h.dorm?", résidence "+h.dorm.join(" à ")+" €":""}. ${h.usual||""} Où chercher : ${h.where||""} Conseil : ${h.tip||""}`);
+  s.push(`Vol aller-retour depuis Paris : ${c.fly[0]} à ${c.fly[1]} €, durée ${c.time}${c.direct?", vols directs":""}. ${c.air?"Compagnies : "+c.air+".":""} ${c.flyTip||""}`);
+  s.push(`Climat : ${c.clim} Températures moyennes par mois : ${c.temps.map((t,i)=>MO[i]+" "+t+" °C").join(", ")}. Soleil : ${c.sun} h par an.`);
+  s.push(`Langue : ${c.lang}. ${c.en?"L'anglais suffit au quotidien.":"L'anglais ne suffit pas toujours au quotidien."}`);
+  s.push(`Sécurité : ${c.safety}. Visa : ${c.visa}. Après les études : ${c.after} ${c.pvt?"PVT possible.":"Pas de PVT."} Emploi : ${c.jobs}`);
+  s.push(`Nourriture : ${(c.dishes||[]).join(", ")}. ${c.foodTxt||""}`);
+  s.push(`Vie étudiante : communauté : ${L.comm||""} Logement : ${L.home||""} Sorties : ${L.out||""} Week-ends : ${L.trips||""}`);
+  s.push(`Bourses : ${(c.grants||[]).map(g=>g.n+" ("+g.d+")").join(" ; ")}`);
+  s.push(`Universités : ${(c.unis||[]).map(u=>u[0]).join(", ")}`);
+  return s.join("\n").slice(0,8500)}
+ /* réponses sans IA, à partir de la fiche : mode démo et secours */
+ function local(c,q){const t=q.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(),h=c.house||{},L=c.life||{},R=rangeOf(c);
+  const T=[
+   [/loge|loyer|coloc|appart|studio|chambre|quartier|residence/,()=>`Compte ${h.room?h.room.join(" à ")+" € par mois pour une chambre en coloc":"un loyer variable"}${h.studio?", et "+h.studio.join(" à ")+" € pour un studio":""}. ${h.usual||""} ${h.where?"Pour chercher : "+h.where:""} ${h.tip||""}`],
+   [/budget|cout|coute|cher|prix|argent|depens/,()=>`Prévois ${nb(R[0])} à ${nb(R[1])} € par mois tout compris. En moyenne : ${c.cost[0]} € de logement, ${c.cost[1]} € de courses, ${c.cost[2]} € de transports et ${c.cost[3]} € de sorties.`],
+   [/sorti|soiree|bar|fete|nightlife|club/,()=>`${L.out||""} Un repas au resto tourne autour de ${c.resto} €.`],
+   [/mange|nourri|plat|resto|cuisine|courses/,()=>`À goûter : ${(c.dishes||[]).join(", ")}. ${c.foodTxt||""}`],
+   [/meteo|climat|temperature|froid|chaud|pluie|soleil|hiver|ete/,()=>`${c.clim} Il fait en moyenne ${Math.min(...c.temps)} °C au mois le plus froid et ${Math.max(...c.temps)} °C au plus chaud, avec ${nb(c.sun)} h de soleil par an.`],
+   [/visa|papier|titre de sejour|passeport/,()=>`Visa : ${c.visa.charAt(0).toLowerCase()+c.visa.slice(1)}. Vérifie toujours auprès du consulat et de ton école.`],
+   [/langue|anglais|parler|espagnol|portugais|allemand|italien/,()=>`On y parle ${c.lang.toLowerCase()}. ${c.en?"L'anglais suffit au quotidien.":"L'anglais ne suffit pas toujours au quotidien, quelques bases de la langue locale aident beaucoup."}`],
+   [/secur|danger|sur\b|sure\b|vol a|pickpocket/,()=>`Niveau de risque : ${c.safety.toLowerCase()}.`],
+   [/avion|vol |vols|billet|aller/,()=>`Compte ${c.fly[0]} à ${c.fly[1]} € l'aller-retour depuis Paris, environ ${c.time} de trajet. ${c.flyTip||""}`],
+   [/bourse|aide|financ|ami\b|erasmus/,()=>`Bourses possibles : ${(c.grants||[]).map(g=>g.n).join(", ")}.`],
+   [/travail|job|boulot|emploi|stage|pvt|apres/,()=>`${c.jobs} Après les études : ${c.after}`],
+   [/week|voyag|excursion|visiter|alentour/,()=>L.trips||""],
+   [/etudiant|ambiance|communaute|amis|erasmus|vie/,()=>`${c.vibe} ${L.comm||""}`],
+   [/universit|fac|ecole|campus/,()=>`Universités sur le site : ${(c.unis||[]).map(u=>u[0]).join(", ")}.`]];
+  for(const [rx,f] of T)if(rx.test(t)){const a=f().replace(/\s+/g," ").trim();if(a)return a}
+  return `Je n'ai pas cette info dans la fiche de ${c.city}. Pose ta question autrement, ou regarde les onglets de la fiche.`}
+ function add(cls,txt){const d=document.createElement("div");d.className="ask-m "+cls;d.textContent=txt;lst.appendChild(d);d.scrollIntoView({block:"nearest",behavior:"smooth"});return d}
+ const lim=()=>{try{const k="escale-ask-"+new Date().toISOString().slice(0,10),n=+(localStorage.getItem(k)||0);if(n>=20)return false;localStorage.setItem(k,n+1);return true}catch(_){return true}};
+ async function ask(q){q=q.trim().slice(0,300);if(!q||busy||!cur)return;busy=true;inp.value="";chips.hidden=true;add("me",q);const w=add("ai wait","…");
+  let a="";
+  if(ASK_URL&&lim()){try{const r=await fetch(ASK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({city:cur.city,q,ctx:ctx(cur)})});if(r.ok){const j=await r.json();a=(j.a||"").trim()}}catch(_){}}
+  if(!a)a=local(cur,q);
+  w.classList.remove("wait");w.textContent=a;busy=false;
+  if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"/assistant/"+cur.id,event:true})}
+ fm.addEventListener("submit",e=>{e.preventDefault();ask(inp.value)});
+ const SUG=c=>[`Quel quartier pour une coloc ?`,`Il fait quel temps en hiver ?`,`Je peux me débrouiller en anglais ?`,`Combien pour sortir le week-end ?`];
+ window.__askCity=c=>{if(cur===c)return;cur=c;ttl.textContent=`Une question sur ${c.city} ?`;lst.innerHTML="";chips.hidden=false;chips.innerHTML=SUG(c).map(s=>`<button type="button">${esc(s)}</button>`).join("");chips.querySelectorAll("button").forEach(b=>b.onclick=()=>ask(b.textContent));inp.placeholder="Ta question"};
+ const _rf=renderFiche;renderFiche=function(c){_rf(c);window.__askCity(c)};if(sel)window.__askCity(sel);
 }}
 
 /* vues : accueil, fiche ville, mon année, comparer, écoles, campus */
