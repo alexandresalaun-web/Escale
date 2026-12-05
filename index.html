@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bofMjSCCwgZWEzSpQvlw2yNogAK4WK9kXa0R7QtjcRY=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2VRtYhM83YVfINVbTA2mppeBrx+nOrdxj3op4uExNzk=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -3103,8 +3103,9 @@ const el=document.getElementById("quiz");if(el){
 
 /* assistant : une question sur la ville */
 {
-const ASK_URL="";
-const ON=ASK_URL||/[?&]ia=1/.test(location.search);
+const ASK_URL="https://escale-assistant.contact-escale-app.workers.dev";
+const PUBLIC=false;
+const ON=PUBLIC||/[?&]ia=1/.test(location.search);
 const box=document.getElementById("ask");
 if(box&&ON){box.hidden=false;box.querySelector(".ask-n").textContent=ASK_URL?"Réponses rédigées par une IA à partir de la fiche. Vérifie les infos importantes auprès de ton école.":"Réponses tirées directement de la fiche.";
  const lst=box.querySelector(".ask-l"),fm=box.querySelector("form"),inp=fm.querySelector("input"),ttl=box.querySelector(".ask-t"),chips=box.querySelector(".ask-c");
