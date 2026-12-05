@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Hq1BdHyUv4fe0feqgA2sovPbiFEEFvvMPjbdpQMBPrw=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RBZwPcVL+0sdY6bqaPPR0vr1W84KmLJoYGuqZ99aVFs=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1008,6 +1008,12 @@ html{scroll-padding-top:76px}
 .qz-alt .qz-ph{min-height:56px;border-radius:12px}
 .qz-alt .num{color:var(--mute);padding-right:8px}
 .qz-re{margin-top:20px;border:0;background:none;color:var(--blue2);font:inherit;font-weight:800;cursor:pointer;padding:8px 0}
+.qz-hint{margin:-8px 0 16px;color:var(--mute);font-weight:600}
+.qz-sch{display:flex;gap:10px;flex-wrap:wrap}.qz-sch select{flex:1 1 260px;min-height:52px;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:700;font-size:16px}
+.qz-sch .btn{width:auto;margin:0}.qz-sch .btn:disabled{opacity:.45;cursor:not-allowed}
+.qz-skip{margin-top:14px;border:0;background:none;color:var(--blue2);font:inherit;font-weight:800;cursor:pointer;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+.qz-pt{margin:10px 0 0;font-weight:700;color:var(--mute);font-size:15px}.qz-pt.ok{color:#3fc58d}
+.qz-alt b small{display:block;font-size:12px;color:#3fc58d;font-weight:800}
 @keyframes qzin{from{opacity:0;transform:translateY(12px)}}
 @media (max-width:700px){.qz-win{grid-template-columns:1fr}.qz-ph{min-height:200px}.qz-alt{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.qz-win{animation:none}.qz-bar i{transition:none}}
@@ -1120,7 +1126,7 @@ html{scroll-padding-top:76px}
 </div></section>
 
 <section class="band" id="comparer"><div class="wrap"><div class="dest-head"><h2>Comparer deux villes</h2></div><div class="cmpsel"><select id="cmpA" aria-label="Première ville"></select><button type="button" class="swap-b" id="cmpSw" aria-label="Inverser les deux villes"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></svg></button><select id="cmpB" aria-label="Deuxième ville"></select></div><div class="cmpk" id="cmpK" role="group" aria-label="Critères comptés dans le score"></div><div id="cmpT" class="duel"></div></div></section>
-<section class="band" id="quiz"><div class="wrap"><div class="dest-head"><h2>Quelle ville est faite pour toi ?</h2><span class="qz-sub">6 questions, 1 minute</span></div><div class="qz-b" aria-live="polite"></div></div></section>
+<section class="band" id="quiz"><div class="wrap"><div class="dest-head"><h2>Quelle ville est faite pour toi ?</h2><span class="qz-sub">7 questions, 1 minute</span></div><div class="qz-b" aria-live="polite"></div></div></section>
 <section class="band" id="ecoles">
 <div class="wrap">
 <div class="dest-head"><div><h2>Les écoles</h2><p class="eco-lead">Choisis ton école pour voir toutes ses universités partenaires dans les villes Escale.</p></div><div class="eco-seg" role="group" aria-label="Type d'école"><button type="button" data-t="" aria-pressed="true">Toutes</button><button type="button" data-t="c" aria-pressed="false">Commerce</button><button type="button" data-t="i" aria-pressed="false">Ingénieurs</button><button type="button" data-t="u" aria-pressed="false">Universités et IAE</button></div></div>
@@ -3018,7 +3024,8 @@ const QZ=[
  {k:"lang",q:"Côté langue, tu veux…",o:[["en","Que l’anglais suffise"],["es","Pratiquer l’espagnol"],["fr","Rester en français"],["any","Tout me va"]]},
  {k:"far",q:"Partir loin, ça te tente ?",o:[["near","Pas plus de 3 h d’avion"],["mid","Quelques heures, ça va"],["far","Le bout du monde"]]},
  {k:"vibe",q:"Ta ville idéale ressemble à…",o:[["big","Une mégapole qui ne dort jamais"],["stud","Une ville étudiante à taille humaine"],["sea","Une ville au bord de la mer"]]},
- {k:"plus",q:"Le petit plus qui compte ?",o:[["safe","Me sentir en sécurité"],["pvt","Pouvoir rester bosser après (PVT)"],["cheap","Des sorties pas chères"],["any","Rien de spécial"]]}
+ {k:"plus",q:"Le petit plus qui compte ?",o:[["safe","Me sentir en sécurité"],["pvt","Pouvoir rester bosser après (PVT)"],["cheap","Des sorties pas chères"],["any","Rien de spécial"]]},
+ {k:"ecole",q:"Ton école ?",sub:"Pour ne garder que les villes où elle a des partenaires."}
 ];
 const W={bud:3,sun:2,lang:2.5,far:2,vibe:2,plus:1.5};
 const tot=c=>c.cost.reduce((a,b)=>a+b,0),minT=c=>Math.min(...c.temps),maxT=c=>Math.max(...c.temps);
@@ -3038,13 +3045,18 @@ function sc(c,a){const r=[];let s=0,w=0;const add=(k,v,why)=>{s+=W[k]*v;w+=W[k];
 const el=document.getElementById("quiz");if(el){
  let step=0,ans={};const body=el.querySelector(".qz-b");
  const resPhoto=c=>`img/${c.id}.jpg`;
- function q(){const Q=QZ[step];body.innerHTML=`<div class="qz-top"><button type="button" class="qz-back" ${step?"":"hidden"} aria-label="Question précédente">‹ Retour</button><span class="qz-n num">${step+1} / ${QZ.length}</span></div><div class="qz-bar"><i style="width:${(step)/QZ.length*100}%"></i></div><h3 class="qz-q">${Q.q}</h3><div class="qz-o">${Q.o.map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="${ans[Q.k]===v}">${t}</button>`).join("")}</div>`;
+ function q(){const Q=QZ[step];const head=`<div class="qz-top"><button type="button" class="qz-back" ${step?"":"hidden"} aria-label="Question précédente">‹ Retour</button><span class="qz-n num">${step+1} / ${QZ.length}</span></div><div class="qz-bar"><i style="width:${(step)/QZ.length*100}%"></i></div><h3 class="qz-q">${Q.q}</h3>`;
+  if(Q.k==="ecole"){let cur=ans.ecole||"";if(!cur){try{cur=localStorage.getItem("escale-school")||""}catch(_){}}
+   body.innerHTML=head+`<p class="qz-hint">${Q.sub}</p><div class="qz-sch"><select aria-label="Ton école"><option value="">Choisis ton école</option>${[["c","Écoles de commerce"],["i","Écoles d’ingénieurs"],["u","Universités et IAE"]].map(g=>`<optgroup label="${g[1]}">${ECOL.filter(x=>x[2]===g[0]).map(x=>`<option value="${x[0]}"${x[0]===cur?" selected":""}>${esc(x[1])}</option>`).join("")}</optgroup>`).join("")}</select><button type="button" class="btn qz-ok">Voir mon résultat</button></div><button type="button" class="qz-skip">Mon école n’est pas dans la liste</button>`;
+   const s=body.querySelector(".qz-sch select"),ok=body.querySelector(".qz-ok"),upd=()=>{ok.disabled=!s.value};upd();s.onchange=upd;
+   ok.onclick=()=>{ans.ecole=s.value;step++;res()};body.querySelector(".qz-skip").onclick=()=>{ans.ecole="";step++;res()}}
+  else{body.innerHTML=head+`<div class="qz-o">${Q.o.map(([v,t])=>`<button type="button" data-v="${v}" aria-pressed="${ans[Q.k]===v}">${t}</button>`).join("")}</div>`;
+   body.querySelectorAll(".qz-o button").forEach(b=>b.onclick=()=>{ans[Q.k]=b.dataset.v;b.setAttribute("aria-pressed","true");setTimeout(()=>{step++;q()},160)})}
   requestAnimationFrame(()=>{const i=body.querySelector(".qz-bar i");if(i)i.style.width=(step+1)/QZ.length*100+"%"});
-  body.querySelectorAll(".qz-o button").forEach(b=>b.onclick=()=>{ans[Q.k]=b.dataset.v;b.setAttribute("aria-pressed","true");setTimeout(()=>{step++;step<QZ.length?q():res()},160)});
-  const bk=body.querySelector(".qz-back");if(bk)bk.onclick=()=>{step--;q()};body.querySelector(".qz-o button").focus({preventScroll:true})}
+  const bk=body.querySelector(".qz-back");if(bk)bk.onclick=()=>{step--;q()};const f=body.querySelector(".qz-o button,.qz-sch select");if(f)f.focus({preventScroll:true})}
  let top=[];
- function res(){top=C.map(c=>sc(c,ans)).sort((a,b)=>b.p-a.p||0).slice(0,3);for(let i=1;i<top.length;i++)top[i].p=Math.min(top[i].p,top[i-1].p-1);const [a,...o]=top;
-  body.innerHTML=`<p class="qz-k">Ta ville idéale</p><div class="qz-win"><div class="qz-ph" style="background-image:url(${resPhoto(a.c)})"></div><div class="qz-wt"><span class="qz-pc num">${a.p} % compatible</span><h3>${esc(a.c.city)}<small>${esc(a.c.country)}</small></h3><ul>${a.r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="qz-act"><a class="btn" href="#${a.c.id}">Voir la fiche</a><button type="button" class="btn qz-sh">Partager mon résultat</button></div></div></div><p class="qz-k">Tu pourrais aussi aimer</p><div class="qz-alt">${o.map(x=>`<a href="#${x.c.id}"><span class="qz-ph" style="background-image:url(${resPhoto(x.c)})"></span><b>${esc(x.c.city)}</b><span class="num">${x.p} %</span></a>`).join("")}</div><button type="button" class="qz-re">Refaire le test</button>`;
+ function res(){const S=ans.ecole,np=c=>S&&window.__npart?window.__npart(c,S):0;let all=C.map(c=>{const r=sc(c,ans);r.part=np(c)>0;return r}).sort((a,b)=>b.p-a.p);if(S)all=[...all.filter(x=>x.part),...all.filter(x=>!x.part)];top=all.slice(0,3);for(let i=1;i<top.length;i++)top[i].p=Math.min(top[i].p,top[i-1].p-1);const [a,...o]=top;if(S){try{localStorage.setItem("escale-school",S)}catch(_){}}
+  body.innerHTML=`<p class="qz-k">Ta ville idéale</p><div class="qz-win"><div class="qz-ph" style="background-image:url(${resPhoto(a.c)})"></div><div class="qz-wt"><span class="qz-pc num">${a.p} % compatible</span><h3>${esc(a.c.city)}<small>${esc(a.c.country)}</small></h3><ul>${a.r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${S?(a.part?`<p class="qz-pt ok">Partenaire de ${esc(ECON[S])}</p>`:`<p class="qz-pt">Pas encore de partenaire connu de ${esc(ECON[S])} ici, demande à ton service international</p>`):""}<div class="qz-act"><a class="btn" href="#${a.c.id}">Voir la fiche</a><button type="button" class="btn qz-sh">Partager mon résultat</button></div></div></div><p class="qz-k">Tu pourrais aussi aimer</p><div class="qz-alt">${o.map(x=>`<a href="#${x.c.id}"><span class="qz-ph" style="background-image:url(${resPhoto(x.c)})"></span><b>${esc(x.c.city)}${S&&x.part?`<small>Partenaire</small>`:""}</b><span class="num">${x.p} %</span></a>`).join("")}</div><button type="button" class="qz-re">Refaire le test</button>`;
   body.querySelector(".qz-re").onclick=()=>{step=0;ans={};q()};body.querySelector(".qz-sh").onclick=share;
   el.scrollIntoView({block:"start"});if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"/quiz/resultat/"+a.c.id,event:true})}
  async function card(){const a=top[0],cv=document.createElement("canvas");cv.width=1080;cv.height=1920;const x=cv.getContext("2d");
