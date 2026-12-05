@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mcPler0yZz2/JV+ujNcyfSWNv2q2oaTB1HBf2CbLcuQ=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wiV+nHdjHqPpHB72yYzL/BBX6N8QGdKkqdux+Z96SMY=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1018,26 +1018,28 @@ html{scroll-padding-top:76px}
 @media (max-width:700px){.qz-win{grid-template-columns:1fr}.qz-ph{min-height:200px}.qz-alt{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.qz-win{animation:none}.qz-bar i{transition:none}}
 
-.ask{margin:0 0 22px;padding:clamp(18px,3vw,28px);border-radius:24px;background:var(--soft);border:1px solid var(--line)}
-.ask-h{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
-.ask-ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pink);color:#fff}
-.ask-t{margin:0;font-size:clamp(20px,2.6vw,26px)}
-.ask-n{margin:4px 0 0;color:var(--mute);font-size:14px;font-weight:600}.ask-n a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.ask{margin:0 0 20px}
+.ask-f{display:flex;align-items:center;gap:6px;margin:0;padding:5px 5px 5px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--soft);transition:border-color .2s}
+.ask-f:focus-within{border-color:var(--pink)}
+.ask-ic{flex:none;display:grid;place-items:center;color:var(--pink)}
+.ask-f input{flex:1;min-width:0;height:40px;border:0;background:none;color:var(--ink);font:inherit;font-size:16px;font-weight:600;outline:0}
+.ask-f input::placeholder{color:var(--mute);font-weight:600}
+.ask-f button{flex:none;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:var(--pink);color:#fff;cursor:pointer;transition:transform .15s var(--out)}
+.ask-f button:active{transform:scale(.94)}.ask-f button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.ask-c{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ask-c[hidden]{display:none}
+.ask-c button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 13px;font:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.ask-c button:hover{border-color:var(--blue)}
 .ask-l{display:flex;flex-direction:column;gap:10px;max-height:420px;overflow:auto}
-.ask-l:not(:empty){margin-bottom:14px}
-.ask-m{max-width:88%;padding:12px 16px;border-radius:18px;line-height:1.5;font-weight:500;white-space:pre-wrap}
+.ask-l:not(:empty){margin-top:12px}
+.ask-m{max-width:88%;padding:11px 15px;border-radius:18px;line-height:1.5;font-weight:500;white-space:pre-wrap;font-size:15px}
 .ask-m.me{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:6px}
-.ask-m.ai{align-self:flex-start;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:6px}
+.ask-m.ai{align-self:flex-start;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:6px}
 .ask-m.wait{color:var(--mute);animation:askp 1s ease-in-out infinite alternate}
 @keyframes askp{to{opacity:.4}}
-.ask-c{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
-.ask-c button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
-.ask-c button:hover{border-color:var(--blue)}
-.ask-f{display:flex;gap:8px;margin:0;padding:0;border:0;background:none;box-shadow:none;border-radius:0}
-.ask-f input{flex:1;min-width:0;min-height:48px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
-.ask-f input:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
-.ask-f .btn{width:auto;margin:0}
-@media (max-width:700px){.ask-c{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-4px;padding-inline:4px}.ask-c button{flex:none}.ask-f .btn{padding:0 16px}.ask-h{margin-bottom:12px}}
+.ask-n{margin:8px 0 0 4px;color:var(--mute);font-size:12px;font-weight:600}
+.ask-n a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media (max-width:700px){.ask-c{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.ask-c button{flex:none}}
 @media (prefers-reduced-motion:reduce){.ask-m.wait{animation:none}}
 </style>
 </head>
@@ -1108,7 +1110,7 @@ html{scroll-padding-top:76px}
 <div class="wrap">
 <div class="post" id="fPost"><div id="fScene"></div><div class="over"><img class="flag" id="fFlag" alt="" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iZmxhZy1pY29ucy1jbiIgdmlld0JveD0iMCAwIDY0MCA0ODAiPgogIDxkZWZzPgogICAgPHBhdGggaWQ9ImNuLWEiIGZpbGw9IiNmZjAiIGQ9Ik0tLjYuOCAwLTEgLjYuOC0xLS4zaDJ6Ii8+CiAgPC9kZWZzPgogIDxwYXRoIGZpbGw9IiNlZTFjMjUiIGQ9Ik0wIDBoNjQwdjQ4MEgweiIvPgogIDx1c2UgeGxpbms6aHJlZj0iI2NuLWEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyMCIgdHJhbnNmb3JtPSJtYXRyaXgoNzEuOTk5MSAwIDAgNzIgMTIwIDEyMCkiLz4KICA8dXNlIHhsaW5rOmhyZWY9IiNjbi1hIiB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHRyYW5zZm9ybT0ibWF0cml4KC0xMi4zMzU2MiAtMjAuNTg3MSAyMC41ODY4NCAtMTIuMzM1NzcgMjQwLjMgNDgpIi8+CiAgPHVzZSB4bGluazpocmVmPSIjY24tYSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiB0cmFuc2Zvcm09Im1hdHJpeCgtMy4zODU3MyAtMjMuNzU5OTggMjMuNzU5NjggLTMuMzg1NzggMjg4IDk1LjgpIi8+CiAgPHVzZSB4bGluazpocmVmPSIjY24tYSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiB0cmFuc2Zvcm09Im1hdHJpeCg2LjU5OTEgLTIzLjA3NDkgMjMuMDc0NiA2LjU5OTE5IDI4OCAxNjgpIi8+CiAgPHVzZSB4bGluazpocmVmPSIjY24tYSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjIwIiB0cmFuc2Zvcm09Im1hdHJpeCgxNC45OTkxIC0xOC43MzU1NyAxOC43MzUzMyAxNC45OTkyOSAyNDAgMjE2KSIvPgo8L3N2Zz4K"><h2><span id="fCity"></span><span class="ctry" id="fCountry"></span></h2></div></div>
 <div class="intro"><p id="fVibe"></p><div class="tags" id="fTags"></div></div>
-<div class="ask" id="ask" hidden><div class="ask-h"><span class="ask-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><div><h3 class="ask-t"></h3><p class="ask-n"></p></div></div><div class="ask-l" aria-live="polite"></div><div class="ask-c"></div><form class="ask-f"><input type="text" maxlength="300" autocomplete="off" aria-label="Ta question"><button type="submit" class="btn">Demander</button></form></div>
+<div class="ask" id="ask" hidden><form class="ask-f"><span class="ask-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><input type="text" maxlength="300" autocomplete="off" aria-label="Ta question à l’assistant"><button type="submit" aria-label="Envoyer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form><div class="ask-c" hidden></div><div class="ask-l" aria-live="polite"></div><p class="ask-n" hidden></p></div>
 <div class="tabs" role="tablist" aria-label="Sections de la ville" id="tabs"><button role="tab" data-t="apercu" aria-selected="true">Aperçu</button><button role="tab" data-t="unis" aria-selected="false">Universités</button><button role="tab" data-t="budget" aria-selected="false">Budget</button><button role="tab" data-t="logement" aria-selected="false">Logement</button><button role="tab" data-t="vie" aria-selected="false">Vie étudiante</button><button role="tab" data-t="demarches" aria-selected="false">Démarches</button></div>
 <div class="g3" id="g3" data-show="apercu">
 <div class="panel s-glance" data-tab="apercu" id="s-glance"><div class="gl-k" id="glK"></div><div class="gl-p" id="glP"></div></div><div class="panel" data-tab="apercu" id="s-budget"><h3><svg><use href="#i-wallet"/></svg>Budget mensuel</h3><div class="total" id="fTotal"></div><div class="bars" id="fBars"></div><div class="fseg htseg hts2" role="group" aria-label="Type de logement compté dans le budget"><button type="button" data-ht="room" aria-pressed="true">Colocation</button><button type="button" data-ht="studio" aria-pressed="false">Studio</button><button type="button" data-ht="dorm" aria-pressed="false">Résidence</button></div><p class="fact note" id="htNote">Loyer calculé pour une chambre en colocation.</p></div>
@@ -3108,8 +3110,8 @@ const ASK_URL="https://escale-assistant.contact-escale-app.workers.dev";
 const PUBLIC=true;
 const ON=PUBLIC||/[?&]ia=1/.test(location.search);
 const box=document.getElementById("ask");
-if(box&&ON){box.hidden=false;box.querySelector(".ask-n").innerHTML=ASK_URL?'Réponses rédigées par une IA à partir de la fiche. Vérifie les infos importantes auprès de ton école. <a href="sources.html">En savoir plus</a>':"Réponses tirées directement de la fiche.";
- const lst=box.querySelector(".ask-l"),fm=box.querySelector("form"),inp=fm.querySelector("input"),ttl=box.querySelector(".ask-t"),chips=box.querySelector(".ask-c");
+if(box&&ON){box.hidden=false;const _setNote=()=>{note.innerHTML=ASK_URL?'Réponses rédigées par une IA, à vérifier pour les infos importantes. <a href="sources.html">En savoir plus</a>':"Réponses tirées directement de la fiche."};
+ const lst=box.querySelector(".ask-l"),fm=box.querySelector("form"),inp=fm.querySelector("input"),chips=box.querySelector(".ask-c"),note=box.querySelector(".ask-n");_setNote();
  let cur=null,busy=false;
  const nb=n=>Number(n).toLocaleString("fr-FR");
  const MO=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
@@ -3148,15 +3150,17 @@ if(box&&ON){box.hidden=false;box.querySelector(".ask-n").innerHTML=ASK_URL?'Rép
   return `Je n'ai pas cette info dans la fiche de ${c.city}. Pose ta question autrement, ou regarde les onglets de la fiche.`}
  function add(cls,txt){const d=document.createElement("div");d.className="ask-m "+cls;d.textContent=txt;lst.appendChild(d);d.scrollIntoView({block:"nearest",behavior:"smooth"});return d}
  const lim=()=>{try{const k="escale-ask-"+new Date().toISOString().slice(0,10),n=+(localStorage.getItem(k)||0);if(n>=20)return false;localStorage.setItem(k,n+1);return true}catch(_){return true}};
- async function ask(q){q=q.trim().slice(0,300);if(!q||busy||!cur)return;busy=true;inp.value="";chips.hidden=true;add("me",q);const w=add("ai wait","…");
+ const flat=(o,out=[])=>{if(typeof o==="string"){if(!/^https?:/.test(o)&&!/\.(jpg|png|webp)$/.test(o))out.push(o)}else if(Array.isArray(o))o.forEach(x=>flat(x,out));else if(o&&typeof o==="object")for(const k in o){if(k!=="img"&&k!=="q"&&k!=="src")flat(o[k],out)}return out};
+ async function guides(c){try{const g=await loadGuide(c.id);const lab={sortir:"Guide sorties",loger:"Guide logement",climat:"Guide climat et saisons"};return Object.keys(lab).filter(k=>g&&g[k]).map(k=>lab[k]+" : "+flat(g[k]).join(" ; ")).join("\n")}catch(_){return ""}}
+ async function ask(q){q=q.trim().slice(0,300);if(!q||busy||!cur)return;busy=true;inp.value="";chips.hidden=true;note.hidden=false;add("me",q);const w=add("ai wait","…");
   let a="";
-  if(ASK_URL&&lim()){try{const r=await fetch(ASK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({city:cur.city,q,ctx:ctx(cur)})});if(r.ok){const j=await r.json();a=(j.a||"").trim()}}catch(_){}}
+  if(ASK_URL&&lim()){try{const r=await fetch(ASK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({city:cur.city,q,ctx:(ctx(cur)+"\n"+await guides(cur)).slice(0,15000)})});if(r.ok){const j=await r.json();a=(j.a||"").trim()}}catch(_){}}
   if(!a)a=local(cur,q);
   w.classList.remove("wait");w.textContent=a;busy=false;
   if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"/assistant/"+cur.id,event:true})}
- fm.addEventListener("submit",e=>{e.preventDefault();ask(inp.value)});
+ inp.addEventListener("focus",()=>{if(!lst.children.length)chips.hidden=false});fm.addEventListener("submit",e=>{e.preventDefault();ask(inp.value)});
  const SUG=c=>[`Quel quartier pour une coloc ?`,`Il fait quel temps en hiver ?`,`Je peux me débrouiller en anglais ?`,`Combien pour sortir le week-end ?`];
- window.__askCity=c=>{if(cur===c)return;cur=c;ttl.textContent=`Une question sur ${c.city} ?`;lst.innerHTML="";chips.hidden=false;chips.innerHTML=SUG(c).map(s=>`<button type="button">${esc(s)}</button>`).join("");chips.querySelectorAll("button").forEach(b=>b.onclick=()=>ask(b.textContent));inp.placeholder="Ta question"};
+ window.__askCity=c=>{if(cur===c)return;cur=c;lst.innerHTML="";chips.hidden=true;note.hidden=true;chips.innerHTML=SUG(c).map(s=>`<button type="button">${esc(s)}</button>`).join("");chips.querySelectorAll("button").forEach(b=>b.onclick=()=>ask(b.textContent));inp.placeholder=`Une question sur ${c.city} ?`};
  const _rf=renderFiche;renderFiche=function(c){_rf(c);window.__askCity(c)};if(sel)window.__askCity(sel);
 }}
 
