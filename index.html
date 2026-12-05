@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-wiV+nHdjHqPpHB72yYzL/BBX6N8QGdKkqdux+Z96SMY=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VPMbLeK3RwO7chxvL5AMgzozSPcie/ZF0pqGiPj0Ngk=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1037,6 +1037,7 @@ html{scroll-padding-top:76px}
 .ask-m.ai{align-self:flex-start;background:var(--soft);color:var(--ink);border:1px solid var(--line);border-bottom-left-radius:6px}
 .ask-m.wait{color:var(--mute);animation:askp 1s ease-in-out infinite alternate}
 @keyframes askp{to{opacity:.4}}
+.ask-fb{display:block;margin-bottom:4px;color:var(--mute);font-size:12px;font-weight:700}
 .ask-n{margin:8px 0 0 4px;color:var(--mute);font-size:12px;font-weight:600}
 .ask-n a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:700px){.ask-c{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.ask-c button{flex:none}}
@@ -3132,22 +3133,22 @@ if(box&&ON){box.hidden=false;const _setNote=()=>{note.innerHTML=ASK_URL?'Répons
  /* réponses sans IA, à partir de la fiche : mode démo et secours */
  function local(c,q){const t=q.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(),h=c.house||{},L=c.life||{},R=rangeOf(c);
   const T=[
-   [/loge|loyer|coloc|appart|studio|chambre|quartier|residence/,()=>{const X=EXTRA[c.id];const qz=X&&X.quart&&X.quart.length?` Quartiers conseillés : ${X.quart.map(q=>q[0]+" ("+(q[1].charAt(0).toLowerCase()+q[1].slice(1)).replace(/\.$/,"")+")").join(", ")}.`:"";return `Compte ${h.room?h.room.join(" à ")+" € par mois pour une chambre en coloc":"un loyer variable"}${h.studio?", et "+h.studio.join(" à ")+" € pour un studio":""}. ${h.usual||""} ${h.where?"Pour chercher : "+h.where:""} ${h.tip||""}`+qz}],
-   [/budget|cout|coute|cher|prix|argent|depens/,()=>`Prévois ${nb(R[0])} à ${nb(R[1])} € par mois tout compris. En moyenne : ${c.cost[0]} € de logement, ${c.cost[1]} € de courses, ${c.cost[2]} € de transports et ${c.cost[3]} € de sorties.`],
-   [/sorti|soiree|bar|fete|nightlife|club/,()=>`${L.out||""} Un repas au resto tourne autour de ${c.resto} €.`],
-   [/mange|nourri|plat|resto|cuisine|courses/,()=>`À goûter : ${(c.dishes||[]).join(", ")}. ${c.foodTxt||""}`],
-   [/meteo|climat|temperature|froid|chaud|pluie|soleil|hiver|ete/,()=>`${c.clim} Il fait en moyenne ${Math.min(...c.temps)} °C au mois le plus froid et ${Math.max(...c.temps)} °C au plus chaud, avec ${nb(c.sun)} h de soleil par an.`],
-   [/visa|papier|titre de sejour|passeport/,()=>`Visa : ${c.visa.charAt(0).toLowerCase()+c.visa.slice(1)}. Vérifie toujours auprès du consulat et de ton école.`],
-   [/langue|anglais|parler|espagnol|portugais|allemand|italien/,()=>`On y parle ${c.lang.toLowerCase()}. ${c.en?"L'anglais suffit au quotidien.":"L'anglais ne suffit pas toujours au quotidien, quelques bases de la langue locale aident beaucoup."}`],
-   [/secur|danger|sur\b|sure\b|vol a|pickpocket/,()=>`Niveau de risque : ${c.safety.toLowerCase()}.`],
-   [/avion|vol |vols|billet|aller/,()=>`Compte ${c.fly[0]} à ${c.fly[1]} € l'aller-retour depuis Paris, environ ${c.time} de trajet. ${c.flyTip||""}`],
-   [/bourse|aide|financ|ami\b|erasmus/,()=>`Bourses possibles : ${(c.grants||[]).map(g=>g.n).join(", ")}.`],
-   [/travail|job|boulot|emploi|stage|pvt|apres/,()=>`${c.jobs} Après les études : ${c.after}`],
-   [/week|voyag|excursion|visiter|alentour/,()=>L.trips||""],
-   [/etudiant|ambiance|communaute|amis|erasmus|vie/,()=>`${c.vibe} ${L.comm||""}`],
-   [/universit|fac|ecole|campus/,()=>`Universités sur le site : ${(c.unis||[]).map(u=>u[0]).join(", ")}.`]];
+   [/\b(loge|loger|logement|loyer|coloc|appart|studio|chambre|quartier|residence)/,()=>{const X=EXTRA[c.id];const qz=X&&X.quart&&X.quart.length?` Quartiers conseillés : ${X.quart.map(q=>q[0]+" ("+(q[1].charAt(0).toLowerCase()+q[1].slice(1)).replace(/\.$/,"")+")").join(", ")}.`:"";return `Compte ${h.room?h.room.join(" à ")+" € par mois pour une chambre en coloc":"un loyer variable"}${h.studio?", et "+h.studio.join(" à ")+" € pour un studio":""}. ${h.usual||""} ${h.where?"Pour chercher : "+h.where:""} ${h.tip||""}`+qz}],
+   [/\b(budget|cout|coute|cher|chere|prix|argent|depens)/,()=>`Prévois ${nb(R[0])} à ${nb(R[1])} € par mois tout compris. En moyenne : ${c.cost[0]} € de logement, ${c.cost[1]} € de courses, ${c.cost[2]} € de transports et ${c.cost[3]} € de sorties.`],
+   [/\b(sortir|sortie|soiree|bars?|fete|nightlife|clubs?|boire)\b/,()=>`${L.out||""} Un repas au resto tourne autour de ${c.resto} €.`],
+   [/\b(manger|mange|nourriture|plats?|restos?|restaurants?|cuisine|courses)\b/,()=>`À goûter : ${(c.dishes||[]).join(", ")}. ${c.foodTxt||""}`],
+   [/\b(meteo|climat|temperatures?|froid|chaud|pluie|pleut|soleil|hiver|ete|temps)\b/,()=>`${c.clim} Il fait en moyenne ${Math.min(...c.temps)} °C au mois le plus froid et ${Math.max(...c.temps)} °C au plus chaud, avec ${nb(c.sun)} h de soleil par an.`],
+   [/\b(visa|papiers|titre de sejour|passeport)\b/,()=>`Visa : ${c.visa.charAt(0).toLowerCase()+c.visa.slice(1)}. Vérifie toujours auprès du consulat et de ton école.`],
+   [/\b(langue|anglais|parler|parle|espagnol|portugais|allemand|italien)\b/,()=>`On y parle ${c.lang.toLowerCase()}. ${c.en?"L'anglais suffit au quotidien.":"L'anglais ne suffit pas toujours au quotidien, quelques bases de la langue locale aident beaucoup."}`],
+   [/\b(securite|securise|danger|dangereux|sur|sure|pickpockets?)\b/,()=>`Niveau de risque : ${c.safety.toLowerCase()}.`],
+   [/\b(avion|vols?|billets?|aller-retour)\b/,()=>`Compte ${c.fly[0]} à ${c.fly[1]} € l'aller-retour depuis Paris, environ ${c.time} de trajet. ${c.flyTip||""}`],
+   [/\b(bourses?|aides?|financement|financer|ami)\b/,()=>`Bourses possibles : ${(c.grants||[]).map(g=>g.n).join(", ")}.`],
+   [/\b(travail|travailler|job|boulot|emploi|stage|pvt)\b/,()=>`${c.jobs} Après les études : ${c.after}`],
+   [/\b(week-end|weekend|voyager|voyage|excursions?|visiter|alentours)\b/,()=>L.trips||""],
+   [/\b(etudiants?|ambiance|communaute|amis|erasmus|vie etudiante)\b/,()=>`${c.vibe} ${L.comm||""}`],
+   [/\b(universites?|universite|fac|ecoles?|campus)\b/,()=>`Universités sur le site : ${(c.unis||[]).map(u=>u[0]).join(", ")}.`]];
   for(const [rx,f] of T)if(rx.test(t)){const a=f().replace(/\s+/g," ").trim();if(a)return a}
-  return `Je n'ai pas cette info dans la fiche de ${c.city}. Pose ta question autrement, ou regarde les onglets de la fiche.`}
+  return `La fiche de ${c.city} ne répond pas à ça. Regarde les onglets Budget, Logement et Vie, ou reformule ta question.`}
  function add(cls,txt){const d=document.createElement("div");d.className="ask-m "+cls;d.textContent=txt;lst.appendChild(d);d.scrollIntoView({block:"nearest",behavior:"smooth"});return d}
  const lim=()=>{try{const k="escale-ask-"+new Date().toISOString().slice(0,10),n=+(localStorage.getItem(k)||0);if(n>=20)return false;localStorage.setItem(k,n+1);return true}catch(_){return true}};
  const flat=(o,out=[])=>{if(typeof o==="string"){if(!/^https?:/.test(o)&&!/\.(jpg|png|webp)$/.test(o))out.push(o)}else if(Array.isArray(o))o.forEach(x=>flat(x,out));else if(o&&typeof o==="object")for(const k in o){if(k!=="img"&&k!=="q"&&k!=="src")flat(o[k],out)}return out};
@@ -3155,8 +3156,8 @@ if(box&&ON){box.hidden=false;const _setNote=()=>{note.innerHTML=ASK_URL?'Répons
  async function ask(q){q=q.trim().slice(0,300);if(!q||busy||!cur)return;busy=true;inp.value="";chips.hidden=true;note.hidden=false;add("me",q);const w=add("ai wait","…");
   let a="";
   if(ASK_URL&&lim()){try{const r=await fetch(ASK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({city:cur.city,q,ctx:(ctx(cur)+"\n"+await guides(cur)).slice(0,15000)})});if(r.ok){const j=await r.json();a=(j.a||"").trim()}}catch(_){}}
-  if(!a)a=local(cur,q);
-  w.classList.remove("wait");w.textContent=a;busy=false;
+  let fb=false;if(!a){a=local(cur,q);fb=!!ASK_URL}
+  w.classList.remove("wait");w.textContent=a;if(fb){const s=document.createElement("small");s.className="ask-fb";s.textContent="L’IA ne répond pas pour le moment, voici ce que dit la fiche.";w.prepend(s)}busy=false;
   if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"/assistant/"+cur.id,event:true})}
  inp.addEventListener("focus",()=>{if(!lst.children.length)chips.hidden=false});fm.addEventListener("submit",e=>{e.preventDefault();ask(inp.value)});
  const SUG=c=>[`Quel quartier pour une coloc ?`,`Il fait quel temps en hiver ?`,`Je peux me débrouiller en anglais ?`,`Combien pour sortir le week-end ?`];

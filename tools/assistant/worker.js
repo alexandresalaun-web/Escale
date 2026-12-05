@@ -1,7 +1,7 @@
 // Relais de l'assistant Escale (Cloudflare Worker, offre gratuite Workers AI).
 // Bindings à ajouter dans le tableau de bord : Workers AI, nom de variable AI.
 const ORIGINS = ["https://alexandresalaun-web.github.io"];
-const MODELS = ["@cf/google/gemma-4-26b-a4b-it"];
+const MODELS = ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-4-26b-a4b-it"];
 
 const SYSTEM = (city) => `Tu es l'assistant d'Escale, un site qui aide les étudiants français à choisir leur ville d'échange.
 Tu réponds à une question sur ${city}, comme un pote qui y a vécu.
@@ -51,7 +51,7 @@ export default {
         let a = (r && (r.response ?? r.result?.response ?? r.choices?.[0]?.message?.content)) || "";
         if (typeof a !== "string") a = JSON.stringify(a);
         if (a.trim()) return json({ a: a.trim().replace(/\s*\u2014\s*/g, ", "), m }, 200, cors);
-      } catch (e) { last = String(e && e.message || e).slice(0, 200); }
+      } catch (e) { last = String(e && e.message || e).slice(0, 200); console.log("échec", m, last); }
     }
     return json({ err: "indisponible", detail: last }, 503, cors);
   },
