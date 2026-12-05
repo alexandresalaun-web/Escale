@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VPMbLeK3RwO7chxvL5AMgzozSPcie/ZF0pqGiPj0Ngk=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Gg/uo4DTmn060K165+7Vmlr4Yxd/9/eawE6y05XJDxQ=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1042,6 +1042,55 @@ html{scroll-padding-top:76px}
 .ask-n a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 @media (max-width:700px){.ask-c{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.ask-c button{flex:none}}
 @media (prefers-reduced-motion:reduce){.ask-m.wait{animation:none}}
+
+#rac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.rac-k{margin:0;color:var(--mute);font-weight:700;font-size:13.5px}
+.rac-big{font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:clamp(28px,3.4vw,38px);line-height:1.1;margin:4px 0 12px}
+.rac-big small{display:block;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;color:var(--mute);margin-top:4px}
+.rac-bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden}.rac-bar i{display:block;height:100%;background:#3fc58d;border-radius:8px;transition:width .4s var(--out)}
+.rac-cv{margin:6px 0 12px;font-size:13px;color:var(--mute);font-weight:600}
+.rac-rows{display:grid;gap:6px;font-size:14px}.rac-rows div{display:flex;justify-content:space-between;gap:10px}.rac-rows span{color:var(--mute);font-weight:600}.rac-rows .ok b{color:#3fc58d}
+.rac-tot{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:14px;font-weight:600}
+.rac-f{display:grid;gap:10px}
+.rac-seg{display:flex;gap:6px}.rac-seg button{flex:1;min-height:40px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
+.rac-seg button[aria-pressed=true]{border-color:var(--pink);background:var(--pink);color:#fff}
+.rac-t{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:14px;cursor:pointer;line-height:1.35}
+.rac-t input{margin-top:2px;width:18px;height:18px;accent-color:var(--pink);flex:none}
+.rac-t small,.rac-n small{display:block;color:var(--mute);font-weight:600;font-size:12.5px}
+.rac-sub{padding-left:28px}.rac-sub[hidden]{display:none}
+.rac-n{display:grid;gap:8px}.rac-n label{display:grid;gap:4px;font-weight:700;font-size:14px}
+.rac-n input{min-height:42px;padding:0 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.rac-n input:focus-visible,.rac-seg button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.rac-hint{margin:4px 0 0;font-size:13px;color:var(--mute);font-weight:600}
+@media (max-width:760px){#rac{grid-template-columns:1fr}}
+
+.scam-in{margin:-4px 0 14px;color:var(--mute);font-weight:600;font-size:14px}
+#scam{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:start}
+.scam-q{display:grid;gap:8px}
+.scam-i{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;font-size:14px;line-height:1.4;cursor:pointer;transition:border-color .15s}
+.scam-i:has(input:checked){border-color:#ff6b6b}
+.scam-i input{margin-top:2px;width:18px;height:18px;flex:none;accent-color:#e5484d}
+.scam-r{position:sticky;top:90px;padding:18px;border-radius:18px;background:var(--soft2);border:1px solid var(--line)}
+.scam-k{margin:0;color:var(--mute);font-weight:700;font-size:13px}
+.scam-lv{margin:4px 0 10px;font-family:Archivo,system-ui,sans-serif;font-weight:900;font-size:24px;line-height:1.15}
+.scam-lv.hi{color:#ff5a5f}.scam-lv.mid{color:#f5a524}.scam-lv.lo{color:#3fc58d}
+.scam-bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin-bottom:12px}.scam-bar i{display:block;height:100%;border-radius:8px;background:var(--mute);transition:width .35s var(--out)}
+.scam-bar.hi i{background:#ff5a5f}.scam-bar.mid i{background:#f5a524}.scam-bar.lo i{background:#3fc58d}
+.scam-m{margin:0 0 10px;font-weight:600;line-height:1.5;font-size:14.5px}
+.scam-tip{margin:0;color:var(--mute);font-size:13px;line-height:1.5}
+@media (max-width:760px){#scam{grid-template-columns:1fr}.scam-r{position:static}}
+
+.favb{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);background:rgba(11,20,51,.45);color:#fff;font:inherit;font-weight:800;font-size:14px;cursor:pointer;backdrop-filter:blur(6px);transition:transform .15s var(--out),background .2s}
+.favb svg{fill:none;stroke:currentColor;stroke-width:2}
+.favb[aria-pressed=true]{background:var(--pink);border-color:var(--pink)}.favb[aria-pressed=true] svg{fill:#fff;stroke:#fff}
+.favb:active{transform:scale(.96)}.favb:focus-visible,.favf:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.favf{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:800;font-size:14px;cursor:pointer}
+.favf svg{width:16px;height:16px;fill:none;stroke:var(--pink);stroke-width:2.2}
+.favf b{min-width:20px;padding:1px 6px;border-radius:999px;background:var(--soft);font-size:12px}
+.favf[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}.favf[aria-pressed=true] svg{fill:#fff;stroke:#fff}.favf[aria-pressed=true] b{background:rgba(255,255,255,.25)}
+.cfav{position:absolute;top:8px;right:8px;z-index:2;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--pink)}
+.cfav svg{width:16px;height:16px;fill:#fff}
+@media (max-width:760px){.scam-r{order:-1}}
 </style>
 </head>
 <body class="m">
@@ -1115,7 +1164,7 @@ html{scroll-padding-top:76px}
 <div class="tabs" role="tablist" aria-label="Sections de la ville" id="tabs"><button role="tab" data-t="apercu" aria-selected="true">Aperçu</button><button role="tab" data-t="unis" aria-selected="false">Universités</button><button role="tab" data-t="budget" aria-selected="false">Budget</button><button role="tab" data-t="logement" aria-selected="false">Logement</button><button role="tab" data-t="vie" aria-selected="false">Vie étudiante</button><button role="tab" data-t="demarches" aria-selected="false">Démarches</button></div>
 <div class="g3" id="g3" data-show="apercu">
 <div class="panel s-glance" data-tab="apercu" id="s-glance"><div class="gl-k" id="glK"></div><div class="gl-p" id="glP"></div></div><div class="panel" data-tab="apercu" id="s-budget"><h3><svg><use href="#i-wallet"/></svg>Budget mensuel</h3><div class="total" id="fTotal"></div><div class="bars" id="fBars"></div><div class="fseg htseg hts2" role="group" aria-label="Type de logement compté dans le budget"><button type="button" data-ht="room" aria-pressed="true">Colocation</button><button type="button" data-ht="studio" aria-pressed="false">Studio</button><button type="button" data-ht="dorm" aria-pressed="false">Résidence</button></div><p class="fact note" id="htNote">Loyer calculé pour une chambre en colocation.</p></div>
-<div class="panel" data-tab="apercu" id="s-vol"><div class="ill" id="fFlyIll"></div><h3><svg><use href="#i-plane"/></svg>Billets d'avion</h3><div id="fFly"></div></div>
+<div class="panel s2" data-tab="apercu budget" id="s-rac"><h3><svg><use href="#i-coin"/></svg>Ton reste à charge</h3><div id="rac"><div class="rac-o" aria-live="polite"></div><div class="rac-f"></div></div></div><div class="panel" data-tab="apercu" id="s-vol"><div class="ill" id="fFlyIll"></div><h3><svg><use href="#i-plane"/></svg>Billets d'avion</h3><div id="fFly"></div></div>
 <div class="panel" data-tab="apercu budget" id="s-ver"><h3><svg><use href="#i-coin"/></svg>Repères vérifiés</h3><div class="ver" id="fVer"></div></div><div class="panel" data-tab="apercu" id="s-visa"><h3><svg><use href="#i-pass"/></svg>Visa et carrière</h3><div id="fVisa"></div></div>
 <div class="panel s2" data-tab="logement" id="s-logement"><div class="ill tall" id="fHouseIll"></div><h3><svg><use href="#i-home"/></svg>Logement</h3><div id="fHouse"></div></div>
 <div class="panel" data-tab="apercu" id="s-food"><div class="ill" id="fFoodIll"></div><h3><svg><use href="#i-bowl"/></svg>Nourriture</h3><div id="fFood"></div></div>
@@ -1123,7 +1172,7 @@ html{scroll-padding-top:76px}
 <div class="panel" data-tab="unis" id="s-unis"><h3><svg><use href="#i-cap"/></svg>Universités</h3><ul class="list" id="fUnis"></ul><p class="note2">Accords relevés en novembre 2026 sur les sites des écoles (listes, cartes et brochures officielles). La liste d'Audencia est reconstituée à partir de sources publiques. Audencia, GEM, TBS, MBS, ICN, UTC et les écoles Centrale ne publient pas leur liste complète. Les places changent chaque année : vérifie auprès du service international de ton école.</p></div>
 <div class="panel full lifep" data-tab="vie" id="s-vie"><div class="night" id="fNight"></div><div><h3><svg><use href="#i-people"/></svg>Vie étudiante</h3><div class="life" id="fLife"></div></div></div>
 <div class="panel" data-tab="apercu logement" id="s-carte"><h3><svg><use href="#i-pin"/></svg>Carte des quartiers</h3><div class="qmap"><div class="qmv" id="qMap"></div><ol class="qlist" id="qzList"></ol></div><p class="note2">Loyer estimé pour une chambre en colocation, selon le quartier. Distances à vol d'oiseau jusqu'au campus le plus proche.</p></div><div class="panel full" data-tab="apercu vie" id="s-trans"><h3><svg><use href="#i-bus"/></svg>Transports</h3><div id="fTrans"></div></div><div class="panel" data-tab="logement" id="s-quart"><h3><svg><use href="#i-pin"/></svg>Quartiers où loger</h3><ul class="list" id="fQuart"></ul></div>
-<div class="panel full" data-tab="logement" id="s-hlinks"><h3><svg><use href="#i-home"/></svg>Où chercher un logement</h3><div class="links" id="fHLinks"></div></div>
+<div class="panel full" data-tab="logement" id="s-scam"><h3><svg><use href="#i-home"/></svg>Cette annonce est-elle une arnaque ?</h3><p class="scam-in">Tu as trouvé une annonce ? Coche tout ce qui correspond, le risque s’affiche en direct.</p><div id="scam"><div class="scam-q"></div><div class="scam-r" aria-live="polite"></div></div></div><div class="panel full" data-tab="logement" id="s-hlinks"><h3><svg><use href="#i-home"/></svg>Où chercher un logement</h3><div class="links" id="fHLinks"></div></div>
 <div class="panel full calc" data-tab="budget" id="s-calc"><h3><svg><use href="#i-wallet"/></svg>Calcule ton budget</h3><div class="calcg"><form class="cform" id="cForm"><label>Logement<select id="cHouse"><option value="room">Chambre en colocation</option><option value="studio">Studio</option><option value="dorm">Résidence universitaire</option><option value="host">Chez l'habitant</option></select></label><label>Repas<select id="cFood"><option value=".8">Je cuisine surtout moi-même</option><option value="1" selected>Un mélange des deux</option><option value="1.6">Je mange souvent dehors</option></select></label><label>Sorties<select id="cOut"><option value=".6">Plutôt calme</option><option value="1" selected>Normal</option><option value="1.7">Très festif</option></select></label><label>Durée du séjour<select id="cMonths"><option value="5">Un semestre (5 mois)</option><option value="10" selected>Une année (10 mois)</option><option value="12">12 mois</option></select></label><label>Voyages dans la région <output id="cTripsOut">4</output><input type="range" id="cTrips" min="0" max="10" value="4"></label><label class="chk"><input type="checkbox" id="cAmi"> Je suis boursier CROUS (AMI, 400 € par mois, 10 mois max)</label><label class="chk"><input type="checkbox" id="cEra"> Je pars avec une bourse Erasmus+</label><label>Autres aides par mois (bourse, région, parents)<input type="number" id="cAid" min="0" step="50" value="0" inputmode="numeric"></label></form><div class="cres" id="cRes"></div></div></div>
 <div class="panel full" data-tab="demarches" id="s-prep"><h3><svg><use href="#i-pass"/></svg>Avant de partir</h3><div id="fPrep"></div></div><div class="panel s2" data-tab="demarches" id="s-dlinks"><h3><svg><use href="#i-pass"/></svg>Visa et liens officiels</h3><div class="links" id="fDLinks"></div></div>
 <div class="panel" data-tab="demarches" id="s-pvt"><h3><svg><use href="#i-plane"/></svg>Après les études</h3><div id="fPvt"></div></div>
@@ -2692,12 +2741,12 @@ const POP=["lisbonne","barcelone","seoul","montreal","berlin","tokyo","madrid","
 const F={max:1800,reg:"",clim:"",pvt:false,direct:false,en:false,part:true,sort:"pop"};
 const thumbs={};
 function renderCards(){
- const SCH=window.__school;let L=C.filter(c=>(!F.part||!SCH||!window.__npart||window.__npart(c,SCH)>0)&&rangeOf(c)[0]<=F.max&&(!F.reg||c.reg===F.reg)&&(!F.clim||climCat(c)===F.clim)&&(!F.pvt||c.pvt)&&(!F.direct||c.direct)&&(!F.en||c.en));
+ const SCH=window.__school;let L=C.filter(c=>(!F.part||!SCH||!window.__npart||window.__npart(c,SCH)>0)&&rangeOf(c)[0]<=F.max&&(!F.reg||c.reg===F.reg)&&(!F.clim||climCat(c)===F.clim)&&(!F.pvt||c.pvt)&&(!F.direct||c.direct)&&(!F.en||c.en)&&(!F.fav||(window.__favs&&window.__favs().has(c.id))));
  L.sort(F.sort==="sun"?(a,b)=>(b.sunny??b.sun)-(a.sunny??a.sun):F.sort==="time"?(a,b)=>a.h-b.h:F.sort==="fly"?(a,b)=>a.fly[0]-b.fly[0]:F.sort==="pop"?(a,b)=>PR(a.id)-PR(b.id)||total(a)-total(b):(a,b)=>total(a)-total(b));
  const more=window.__more;window.__more=false;const lim=more?(window.__lim||12):12;window.__lim=lim;
  const cd=$("cards");if(!more){cd.classList.remove("flip");void cd.offsetWidth;cd.classList.add("flip")}
- $("count").textContent=L.length+(L.length>1?" destinations":" destination")+(SCH&&F.part&&ECON[SCH]?" partenaires de "+ECON[SCH]:"");
- $("cards").innerHTML=L.length?L.slice(0,lim).map(c=>cardHTML(c)).join(""):`<div class="empty">Aucune destination ne correspond. Monte le budget ou enlève un filtre.</div>`;
+ $("count").textContent=L.length+(L.length>1?" destinations":" destination")+(F.fav?" en favoris":"")+(SCH&&F.part&&ECON[SCH]?" partenaires de "+ECON[SCH]:"");
+ $("cards").innerHTML=L.length?L.slice(0,lim).map(c=>cardHTML(c)).join(""):`<div class="empty">${F.fav?"Pas encore de favori. Ouvre une fiche et touche le cœur pour garder une ville ici.":"Aucune destination ne correspond. Monte le budget ou enlève un filtre."}</div>`;
  const rest=L.length-lim;$("cmore").innerHTML=rest>0?`<button type="button" class="cmorebtn">Voir ${Math.min(12,rest)} destination${Math.min(12,rest)>1?"s":""} de plus<small>${rest} restante${rest>1?"s":""}</small></button>`:"";
 }
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".cmorebtn");if(!b)return;window.__more=true;window.__lim=(window.__lim||12)+12;renderCards()});
@@ -3164,6 +3213,115 @@ if(box&&ON){box.hidden=false;const _setNote=()=>{note.innerHTML=ASK_URL?'Répons
  window.__askCity=c=>{if(cur===c)return;cur=c;lst.innerHTML="";chips.hidden=true;note.hidden=true;chips.innerHTML=SUG(c).map(s=>`<button type="button">${esc(s)}</button>`).join("");chips.querySelectorAll("button").forEach(b=>b.onclick=()=>ask(b.textContent));inp.placeholder=`Une question sur ${c.city} ?`};
  const _rf=renderFiche;renderFiche=function(c){_rf(c);window.__askCity(c)};if(sel)window.__askCity(sel);
 }}
+
+/* reste à charge : tes aides, mémorisées sur l'appareil */
+{
+const KEY="escale-aides";
+const D={ami:false,era:false,incl:false,eraAmt:0,region:0,autre:0,mois:5};
+let A=Object.assign({},D);try{Object.assign(A,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(_){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(A))}catch(_){}};
+const nb=n=>Math.round(n).toLocaleString("fr-FR");
+const eraOf=c=>{const K=CTRY[c.country],g=K&&ERAS[K.er];return g&&g[2]?g:null};
+/* aides par mois pour une ville */
+function aid(c,m){m=m||A.mois;let t=0;const parts=[];
+ if(A.ami){const v=400*Math.min(m,10)/m;t+=v;parts.push(["AMI (boursier CROUS)",v])}
+ const g=eraOf(c);if(A.era&&g){const v=(A.eraAmt>0?A.eraAmt:g[2])+(A.incl?250:0);t+=v;parts.push([g[0]+(A.incl?" + complément 250 €":""),v])}
+ if(A.region>0){const v=A.region/m;t+=v;parts.push(["Bourse de ta région",v])}
+ if(A.autre>0){t+=A.autre;parts.push(["Autres aides",A.autre])}
+ return {t,parts}}
+const hasAid=()=>A.ami||A.region>0||A.autre>0||A.era;
+window.__aid=aid;window.__aidState=()=>A;
+const box=document.getElementById("rac");
+if(box){
+ const f=box.querySelector(".rac-f"),out=box.querySelector(".rac-o");
+ f.innerHTML=`<div class="rac-seg" role="group" aria-label="Durée"><button type="button" data-m="5">Un semestre</button><button type="button" data-m="10">Une année</button></div>
+<label class="rac-t"><input type="checkbox" data-k="ami"><span>Je suis boursier CROUS <small>AMI, 400 € par mois</small></span></label>
+<label class="rac-t"><input type="checkbox" data-k="era"><span>Je pars avec Erasmus+ <small class="rac-eh"></small></span></label>
+<label class="rac-t rac-sub"><input type="checkbox" data-k="incl"><span>Échelon 6 ou 7, handicap ou quartier prioritaire <small>+250 € par mois</small></span></label>
+<div class="rac-n"><label>Montant Erasmus+ de ton école <small>par mois, laisse vide si tu ne sais pas</small><input type="number" inputmode="numeric" min="0" step="10" data-n="eraAmt" placeholder="auto"></label>
+<label>Bourse de ta région <small>montant total</small><input type="number" inputmode="numeric" min="0" step="50" data-n="region" placeholder="0"></label>
+<label>Autres aides <small>par mois : bourse CROUS, parents, job</small><input type="number" inputmode="numeric" min="0" step="50" data-n="autre" placeholder="0"></label></div>`;
+ const sync=()=>{f.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===A.mois));f.querySelectorAll("[data-k]").forEach(i=>i.checked=!!A[i.dataset.k]);f.querySelectorAll("[data-n]").forEach(i=>{if(document.activeElement!==i)i.value=A[i.dataset.n]>0?A[i.dataset.n]:""});f.querySelector(".rac-sub").hidden=!A.era};
+ function render(){const c=sel;if(!c)return;sync();const g=eraOf(c);f.querySelector(".rac-eh").textContent=g?g[1]:"pas de bourse Erasmus+ standard pour ce pays";
+  const R=rangeOf(c),{t,parts}=aid(c),lo=Math.max(0,R[0]-t),hi=Math.max(0,R[1]-t),m=A.mois,fly=c.fly,tot=[lo*m+fly[0],hi*m+fly[1]];
+  const pct=Math.min(100,Math.round(t/((R[0]+R[1])/2)*100));
+  out.innerHTML=`<p class="rac-k">Ce qu’il te reste à payer</p><div class="rac-big num">${nb(lo)} à ${nb(hi)} €<small>par mois</small></div>
+<div class="rac-bar" role="img" aria-label="Tes aides couvrent environ ${pct} % du budget"><i style="width:${pct}%"></i></div><p class="rac-cv">Tes aides couvrent environ ${pct} % du budget moyen</p>
+<div class="rac-rows"><div><span>Budget sur place</span><b class="num">${nb(R[0])} à ${nb(R[1])} €</b></div>${parts.map(p=>`<div class="ok"><span>${esc(p[0])}</span><b class="num">−${nb(p[1])} €</b></div>`).join("")}${parts.length?"":`<div><span>Aucune aide cochée</span><b>0 €</b></div>`}</div>
+<p class="rac-tot">Sur ${m===5?"un semestre de 5 mois":"une année de 10 mois"}, billet compris : <b class="num">${nb(tot[0])} à ${nb(tot[1])} €</b></p>`;
+  if(window.calc)try{calc()}catch(_){}}
+ f.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){A.mois=+b.dataset.m;save();render();window.__racCards&&window.__racCards()}});
+ f.addEventListener("change",e=>{const i=e.target;if(i.dataset.k){A[i.dataset.k]=i.checked;save();render();window.__racCards&&window.__racCards()}});
+ f.addEventListener("input",e=>{const i=e.target;if(i.dataset.n){A[i.dataset.n]=Math.max(0,+i.value||0);save();render();window.__racCards&&window.__racCards()}});
+ const _rf2=renderFiche;renderFiche=function(c){_rf2(c);render()};render();
+}
+/* le calculateur détaillé reprend les mêmes aides */
+{const ids=["cAmi","cEra","cAid"];const ok=ids.every(id=>document.getElementById(id));
+ if(ok){ids.forEach(id=>{const l=document.getElementById(id).closest("label");if(l)l.hidden=true});
+  const fm=document.getElementById("cForm");if(fm&&!fm.querySelector(".rac-hint"))fm.insertAdjacentHTML("beforeend",'<p class="rac-hint">Tes aides se règlent dans le bloc Ce qu’il te reste à payer.</p>');
+  const sync=()=>{const c=sel;if(!c)return;const m=+document.getElementById("cMonths").value||A.mois,a=aid(c,m);document.getElementById("cAmi").checked=false;document.getElementById("cEra").checked=false;document.getElementById("cAid").value=Math.round(a.t)};
+  const _calc=calc;calc=function(){sync();_calc()};window.calc=calc;["cMonths","cHouse","cFood","cOut","cTrips"].forEach(id=>{const el=document.getElementById(id);if(el)el.addEventListener("input",()=>calc())})}}
+/* cartes : budget après aides quand des aides sont renseignées */
+window.__racCards=()=>{try{renderCards()}catch(_){}};
+{const _ch=cardHTML;cardHTML=function(c){let h=_ch(c);if(!(A.ami||A.region>0||A.autre>0||(A.era&&eraOf(c))))return h;const R=rangeOf(c),t=aid(c).t,r=[Math.max(0,R[0]-t),Math.max(0,R[1]-t)].map(v=>Math.round(v/10)*10);
+ return h.replace(/<span class="rb"><b>[^<]*<\/b>par mois<\/span>/,`<span class="rb"><b>${r.map(v=>v.toLocaleString("fr-FR")).join(" à ")} €</b>par mois après aides</span>`)}}
+}
+
+/* détecteur d'arnaques au logement */
+{
+const box=document.getElementById("scam");
+if(box){
+ const Q=c=>{const h=c.house||{},r=h.room;return [
+  ["pay","On te demande de payer (caution, réservation, premier loyer) avant d’avoir visité ou fait un appel vidéo",3],
+  ["abroad","Le propriétaire est à l’étranger et ne peut pas faire visiter",3],
+  ["wire","Le paiement passe par Western Union, MoneyGram, crypto ou un virement vers un compte à l’étranger",3],
+  ["cheap",r?`Le loyer est nettement sous les prix du quartier (une chambre en coloc à ${c.city}, c’est plutôt ${r[0]} à ${r[1]} €)`:"Le loyer est nettement sous les prix du quartier",2],
+  ["rush","On te presse : plein de candidats, il faut décider aujourd’hui",2],
+  ["nocontract","Pas de contrat écrit, ou il reste flou sur le loyer, les charges et la caution",2],
+  ["id","On te demande ton passeport ou tes coordonnées bancaires dès les premiers messages",2],
+  ["photos","Les photos ont l’air trop belles, ou tu les retrouves sur d’autres annonces",2],
+  ["offsite","Le contact te fait vite quitter la plateforme pour WhatsApp ou un mail",1],
+  ["noface","Impossible d’avoir un appel vidéo avec lui ou avec les colocs actuels",1]]};
+ let ans={},cur=null;
+ const list=box.querySelector(".scam-q"),res=box.querySelector(".scam-r");
+ function score(){const qs=Q(cur);let s=0,max=0,hits=[];qs.forEach(([k,t,w])=>{max+=w;if(ans[k]){s+=w;hits.push(k)}});return {s,hits,strong:hits.some(k=>["pay","abroad","wire"].includes(k))}}
+ function render(){if(!cur)return;const qs=Q(cur);
+  list.innerHTML=qs.map(([k,t])=>`<label class="scam-i"><input type="checkbox" data-k="${k}"${ans[k]?" checked":""}><span>${esc(t)}</span></label>`).join("");
+  out()}
+ function out(){const {s,hits,strong}=score(),n=hits.length;
+  let lv,cls,msg;
+  if(!n){lv="Coche ce qui correspond à l’annonce";cls="";msg="Rien de suspect pour l’instant. Reste prudent : ne verse jamais d’argent avant d’avoir vu le logement, en vrai ou en vidéo avec quelqu’un de confiance."}
+  else if(strong||s>=5){lv="Très risqué";cls="hi";msg="Plusieurs signaux d’arnaque classiques. Ne paie rien, ne donne pas tes papiers et signale l’annonce à la plateforme."}
+  else if(s>=2){lv="À vérifier sérieusement";cls="mid";msg="Quelques signaux d’alerte. Demande un appel vidéo du logement, un contrat écrit et un paiement par un moyen traçable avant d’aller plus loin."}
+  else{lv="Plutôt rassurant";cls="lo";msg="Un seul petit signal. Vérifie quand même l’identité du propriétaire et ne paie qu’une fois le contrat signé."}
+  const pct=Math.min(100,Math.round(s/8*100));
+  res.innerHTML=`<p class="scam-k">Niveau de risque</p><p class="scam-lv ${cls}">${lv}</p><div class="scam-bar ${cls}"><i style="width:${n?Math.max(8,pct):0}%"></i></div><p class="scam-m">${msg}</p><p class="scam-tip">Les bons réflexes : paie par la plateforme ou par virement vers un compte local au nom du propriétaire, garde une trace écrite de tout, et fais une recherche d’image inversée sur les photos.</p>`}
+ list.addEventListener("change",e=>{const i=e.target;if(i.dataset.k){ans[i.dataset.k]=i.checked;out()}});
+ window.__scamCity=c=>{if(cur===c)return;cur=c;ans={};render()};
+ const _rf3=renderFiche;renderFiche=function(c){_rf3(c);window.__scamCity(c)};if(sel)window.__scamCity(sel);
+}}
+
+/* favoris, gardés sur l'appareil */
+{
+const KEY="escale-fav";let S;try{S=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"))}catch(_){S=new Set()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...S]))}catch(_){}};
+window.__favs=()=>S;
+const HEART=`<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2 0 3.4 1.1 4.1 2.3.7-1.2 2.1-2.3 4.1-2.3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>`;
+/* bouton sur la fiche */
+const over=document.querySelector("#fPost .over");let fb=null;
+if(over){fb=document.createElement("button");fb.type="button";fb.className="favb";over.appendChild(fb);
+ fb.onclick=()=>{if(!sel)return;S.has(sel.id)?S.delete(sel.id):S.add(sel.id);save();upd();try{renderCards()}catch(_){}
+  if(S.has(sel.id)&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"/favori/"+sel.id,event:true})}}
+/* filtre dans Toutes les destinations */
+const fl=document.querySelector("#destinations .filters");let ff=null;
+if(fl){ff=document.createElement("button");ff.type="button";ff.className="favf";ff.setAttribute("aria-pressed","false");fl.prepend(ff);
+ ff.onclick=()=>{F.fav=!F.fav;ff.setAttribute("aria-pressed",F.fav);renderCards()}}
+function upd(){const on=sel&&S.has(sel.id);if(fb){fb.innerHTML=HEART+`<span>${on?"Dans tes favoris":"Ajouter aux favoris"}</span>`;fb.setAttribute("aria-pressed",!!on)}
+ if(ff){ff.innerHTML=HEART+`<span>Mes favoris</span><b class="num">${S.size}</b>`;ff.hidden=false}}
+const _rf4=renderFiche;renderFiche=function(c){_rf4(c);upd()};upd();
+/* petit cœur sur les cartes */
+{const _ch2=cardHTML;cardHTML=function(c){const h=_ch2(c);return S.has(c.id)?h.replace('<span class="thumb">','<span class="thumb"><span class="cfav" aria-label="Dans tes favoris">'+HEART+'</span>'):h}}
+}
 
 /* vues : accueil, fiche ville, mon année, comparer, écoles, campus */
 const VIEWS={home:["top","destinations","contribuer"],ville:["fiche"],annee:["annee"],comparer:["comparer"],quiz:["quiz"],ecoles:["ecoles"],campus:["campus"]};
