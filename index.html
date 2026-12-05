@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-y4NiGzzmT7e44kbt+DxcR3AhMyTwriea/d5CCH5QGv4=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mcPler0yZz2/JV+ujNcyfSWNv2q2oaTB1HBf2CbLcuQ=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1022,7 +1022,7 @@ html{scroll-padding-top:76px}
 .ask-h{display:flex;gap:14px;align-items:flex-start;margin-bottom:14px}
 .ask-ic{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--pink);color:#fff}
 .ask-t{margin:0;font-size:clamp(20px,2.6vw,26px)}
-.ask-n{margin:4px 0 0;color:var(--mute);font-size:14px;font-weight:600}
+.ask-n{margin:4px 0 0;color:var(--mute);font-size:14px;font-weight:600}.ask-n a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .ask-l{display:flex;flex-direction:column;gap:10px;max-height:420px;overflow:auto}
 .ask-l:not(:empty){margin-bottom:14px}
 .ask-m{max-width:88%;padding:12px 16px;border-radius:18px;line-height:1.5;font-weight:500;white-space:pre-wrap}
@@ -3105,10 +3105,10 @@ const el=document.getElementById("quiz");if(el){
 /* assistant : une question sur la ville */
 {
 const ASK_URL="https://escale-assistant.contact-escale-app.workers.dev";
-const PUBLIC=false;
+const PUBLIC=true;
 const ON=PUBLIC||/[?&]ia=1/.test(location.search);
 const box=document.getElementById("ask");
-if(box&&ON){box.hidden=false;box.querySelector(".ask-n").textContent=ASK_URL?"Réponses rédigées par une IA à partir de la fiche. Vérifie les infos importantes auprès de ton école.":"Réponses tirées directement de la fiche.";
+if(box&&ON){box.hidden=false;box.querySelector(".ask-n").innerHTML=ASK_URL?'Réponses rédigées par une IA à partir de la fiche. Vérifie les infos importantes auprès de ton école. <a href="sources.html">En savoir plus</a>':"Réponses tirées directement de la fiche.";
  const lst=box.querySelector(".ask-l"),fm=box.querySelector("form"),inp=fm.querySelector("input"),ttl=box.querySelector(".ask-t"),chips=box.querySelector(".ask-c");
  let cur=null,busy=false;
  const nb=n=>Number(n).toLocaleString("fr-FR");
