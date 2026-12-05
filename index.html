@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2VRtYhM83YVfINVbTA2mppeBrx+nOrdxj3op4uExNzk=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-y4NiGzzmT7e44kbt+DxcR3AhMyTwriea/d5CCH5QGv4=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -3117,6 +3117,7 @@ if(box&&ON){box.hidden=false;box.querySelector(".ask-n").textContent=ASK_URL?"R�
   s.push(`Ville : ${c.city}, ${c.country} (${c.reg}). Ambiance : ${c.vibe}`);
   s.push(`Budget mensuel étudiant : ${R[0]} à ${R[1]} €. Postes moyens : logement ${c.cost[0]} €, courses ${c.cost[1]} €, transports ${c.cost[2]} €, sorties ${c.cost[3]} €. Repas simple ${c.meal} €, resto ${c.resto} €.`);
   s.push(`Logement : chambre en coloc ${h.room?h.room.join(" à ")+" €":"?"}, studio ${h.studio?h.studio.join(" à ")+" €":"?"}${h.dorm?", résidence "+h.dorm.join(" à ")+" €":""}. ${h.usual||""} Où chercher : ${h.where||""} Conseil : ${h.tip||""}`);
+  {const X=EXTRA[c.id],G=GEO[c.id];if(X&&X.quart&&X.quart.length)s.push(`Quartiers conseillés pour se loger (les seuls que tu peux citer) : ${X.quart.map((q,i)=>{const ll=G&&G.q[i];let r="";try{if(ll){const v=qRent(c,ll[2]);r=" (chambre ≈ "+v[0]+" à "+v[1]+" €)"}}catch(_){}return q[0]+r+" : "+q[1]}).join(" ; ")}`);else s.push("Quartiers : aucune donnée de quartier sur le site pour cette ville.");if(X&&X.house&&X.house.length)s.push(`Sites de logement : ${X.house.map(h=>h[0]+" ("+h[3]+")").join(" ; ")}`)}
   s.push(`Vol aller-retour depuis Paris : ${c.fly[0]} à ${c.fly[1]} €, durée ${c.time}${c.direct?", vols directs":""}. ${c.air?"Compagnies : "+c.air+".":""} ${c.flyTip||""}`);
   s.push(`Climat : ${c.clim} Températures moyennes par mois : ${c.temps.map((t,i)=>MO[i]+" "+t+" °C").join(", ")}. Soleil : ${c.sun} h par an.`);
   s.push(`Langue : ${c.lang}. ${c.en?"L'anglais suffit au quotidien.":"L'anglais ne suffit pas toujours au quotidien."}`);
@@ -3129,7 +3130,7 @@ if(box&&ON){box.hidden=false;box.querySelector(".ask-n").textContent=ASK_URL?"R�
  /* réponses sans IA, à partir de la fiche : mode démo et secours */
  function local(c,q){const t=q.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(),h=c.house||{},L=c.life||{},R=rangeOf(c);
   const T=[
-   [/loge|loyer|coloc|appart|studio|chambre|quartier|residence/,()=>`Compte ${h.room?h.room.join(" à ")+" € par mois pour une chambre en coloc":"un loyer variable"}${h.studio?", et "+h.studio.join(" à ")+" € pour un studio":""}. ${h.usual||""} ${h.where?"Pour chercher : "+h.where:""} ${h.tip||""}`],
+   [/loge|loyer|coloc|appart|studio|chambre|quartier|residence/,()=>{const X=EXTRA[c.id];const qz=X&&X.quart&&X.quart.length?` Quartiers conseillés : ${X.quart.map(q=>q[0]+" ("+(q[1].charAt(0).toLowerCase()+q[1].slice(1)).replace(/\.$/,"")+")").join(", ")}.`:"";return `Compte ${h.room?h.room.join(" à ")+" € par mois pour une chambre en coloc":"un loyer variable"}${h.studio?", et "+h.studio.join(" à ")+" € pour un studio":""}. ${h.usual||""} ${h.where?"Pour chercher : "+h.where:""} ${h.tip||""}`+qz}],
    [/budget|cout|coute|cher|prix|argent|depens/,()=>`Prévois ${nb(R[0])} à ${nb(R[1])} € par mois tout compris. En moyenne : ${c.cost[0]} € de logement, ${c.cost[1]} € de courses, ${c.cost[2]} € de transports et ${c.cost[3]} € de sorties.`],
    [/sorti|soiree|bar|fete|nightlife|club/,()=>`${L.out||""} Un repas au resto tourne autour de ${c.resto} €.`],
    [/mange|nourri|plat|resto|cuisine|courses/,()=>`À goûter : ${(c.dishes||[]).join(", ")}. ${c.foodTxt||""}`],
