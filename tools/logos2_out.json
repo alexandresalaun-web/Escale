@@ -1,0 +1,4614 @@
+{
+"shanghai/3": {
+"n": "Shanghai University of Finance and Economics (SUFE)",
+"src": "site",
+"f": "https://www.shufe.edu.cn/_upload/tpl/02/d6/726/template726/favicon.ico",
+"err2": "trop petit"
+},
+"shanghai/4": {
+"n": "East China University of Science and Technology (ECUST)",
+"src": "site",
+"f": "https://www.ecust.edu.cn/_upload/tpl/00/2c/44/template44/favicon.ico",
+"file": "tools/logos2/shanghai_4.webp"
+},
+"shanghai/5": {
+"n": "Shanghai University"
+},
+"shanghai/6": {
+"n": "Donghua University",
+"src": "site",
+"f": "https://english.dhu.edu.cn/_upload/tpl/0d/14/3348/template3348/images/favicon.ico",
+"err2": "trop petit"
+},
+"shanghai/7": {
+"n": "Shanghai Normal University",
+"src": "site",
+"f": "https://www.shnu.edu.cn/_upload/tpl/03/a5/933/template933/favicon.ico",
+"err2": "trop petit"
+},
+"shanghai/8": {
+"n": "SUIBE",
+"src": "site",
+"f": "https://www.suibe.edu.cn/_upload/tpl/05/88/1416/template1416/favicon.ico",
+"err2": "trop petit"
+},
+"shanghai/9": {
+"n": "Shanghai International Studies University"
+},
+"shanghai/10": {
+"n": "China Europe International Business School (CEIBS)",
+"q": "Q1073268",
+"src": "commons",
+"f": "Ceibslogocn.png",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/shanghai_10.webp"
+},
+"shanghai/11": {
+"n": "Shanghai Business School"
+},
+"shanghai/12": {
+"n": "Tongji University"
+},
+"shanghai/13": {
+"n": "Shanghai Jiao Tong University (SJTU)",
+"q": "Q525169",
+"src": "commons",
+"f": "SJTU emblem 1940.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/shanghai_13.webp"
+},
+"taipei/3": {
+"n": "National Taipei University (NTPU)",
+"src": "site",
+"f": "https://www.ntpu.edu.tw/favicon.ico",
+"err2": "cannot identify image file <_io.BytesIO object at 0x7d8fff86a200>"
+},
+"taipei/4": {
+"n": "National Taiwan Normal University",
+"src": "site",
+"f": "https://www.ntnu.edu.tw/cherry_images/favicon.ico",
+"err2": "trop petit"
+},
+"taipei/5": {
+"n": "Soochow University",
+"q": "Q495911",
+"src": "commons",
+"f": "2002 TW SCU student ID face (cropped).jpg",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/taipei_5.webp"
+},
+"taipei/6": {
+"n": "National Taipei University of Technology",
+"src": "site",
+"f": "https://www.ntut.edu.tw/var/file/7/1007/msys_1007_5994215_49612.png",
+"file": "tools/logos2/taipei_6.webp"
+},
+"taipei/7": {
+"n": "Tamkang University",
+"src": "site",
+"f": "https://www.tku.edu.tw/tku/wp-content/uploads/2025/11/TKU-logo.png",
+"file": "tools/logos2/taipei_7.webp"
+},
+"taipei/8": {
+"n": "Ming Chuan University"
+},
+"taipei/9": {
+"n": "Chang Gung University"
+},
+"taipei/10": {
+"n": "Fu Jen Catholic University",
+"src": "site",
+"f": "https://www.fju.edu.tw/images/Icon@2.png",
+"file": "tools/logos2/taipei_10.webp"
+},
+"seoul/3": {
+"n": "Sungkyunkwan University (SKKU)",
+"q": "Q41085",
+"src": "commons",
+"f": "Sungkyunkwan University - logotype (ko+en).svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/seoul_3.webp"
+},
+"seoul/4": {
+"n": "Hanyang University",
+"err2": "HTTP Error 403: Forbidden"
+},
+"seoul/5": {
+"n": "Sogang University",
+"q": "Q374457",
+"src": "commons",
+"f": "Sogang University - logotype (en).svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/seoul_5.webp"
+},
+"seoul/6": {
+"n": "Kyung Hee University",
+"src": "site",
+"f": "https://www.khu.ac.kr/resources/user/_common/_img/favicon.ico",
+"err2": "trop petit"
+},
+"seoul/7": {
+"n": "Ewha Womans University",
+"src": "site",
+"f": "https://www.ewha.ac.kr/_res/ewha/img/favicon/apple-icon-180x180.png",
+"file": "tools/logos2/seoul_7.webp"
+},
+"seoul/8": {
+"n": "Sejong University",
+"q": "Q491711",
+"src": "commons",
+"f": "Sejong univ.png",
+"dm": true,
+"sim": 1.0,
+"km": 9,
+"file": "tools/logos2/seoul_8.webp"
+},
+"seoul/9": {
+"n": "Dongguk University",
+"src": "site",
+"f": "https://www.dongguk.edu/resources/images/favicon/apple-touch-icon.png",
+"file": "tools/logos2/seoul_9.webp"
+},
+"seoul/10": {
+"n": "Konkuk University",
+"q": "Q41765",
+"src": "commons",
+"f": "Konkuk University logotype.png",
+"dm": true,
+"sim": 1.0,
+"km": 9,
+"file": "tools/logos2/seoul_10.webp"
+},
+"seoul/11": {
+"n": "Ajou University",
+"err2": "<urlopen error timed out>"
+},
+"seoul/12": {
+"n": "Soongsil University",
+"q": "Q489331",
+"src": "commons",
+"f": "Logo of soongsil university.png",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/seoul_12.webp"
+},
+"seoul/13": {
+"n": "Kyonggi University",
+"q": "Q483189",
+"src": "commons",
+"f": "Logo of Kyonggi University.svg",
+"dm": true,
+"sim": 1.0,
+"km": 30,
+"file": "tools/logos2/seoul_13.webp"
+},
+"seoul/14": {
+"n": "Inha University",
+"q": "Q488851",
+"src": "commons",
+"f": "Inha University logotype.png",
+"dm": true,
+"sim": 1.0,
+"km": 32,
+"file": "tools/logos2/seoul_14.webp"
+},
+"seoul/15": {
+"n": "University of Seoul",
+"q": "Q488334",
+"src": "commons",
+"f": "University of Seoul.svg",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/seoul_15.webp"
+},
+"seoul/16": {
+"n": "Chung-Ang University",
+"q": "Q41790",
+"src": "commons",
+"f": "Logo of Chung-Ang University.svg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/seoul_16.webp"
+},
+"seoul/17": {
+"n": "Myongji University",
+"q": "Q483032",
+"src": "commons",
+"f": "Myongji university logo.gif",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/seoul_17.webp"
+},
+"seoul/18": {
+"n": "The Catholic University of Korea",
+"src": "site",
+"f": "https://www.catholic.ac.kr/_res/cuk/ko/etc/favicon.ico",
+"file": "tools/logos2/seoul_18.webp"
+},
+"seoul/19": {
+"n": "Sookmyung Women's University",
+"q": "Q482735",
+"src": "commons",
+"f": "Log01 l 01.gif",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/seoul_19.webp"
+},
+"seoul/20": {
+"n": "Hankuk University of Foreign Studies (HUFS)",
+"q": "Q208736",
+"src": "commons",
+"f": "HUFS.png",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/seoul_20.webp"
+},
+"seoul/21": {
+"n": "KAIST College of Business",
+"src": "site",
+"f": "https://business.kaist.ac.kr/images/common/apple-touch-icon.png",
+"file": "tools/logos2/seoul_21.webp"
+},
+"seoul/22": {
+"n": "Dankook University",
+"src": "site",
+"f": "https://www.dankook.ac.kr/documents/20121/10849313/favicon.ico/fe6f5a12-0a9f-f9e0-1a6c-6bc081bae0c9",
+"err2": "trop petit"
+},
+"seoul/23": {
+"n": "SeoulTech"
+},
+"tokyo/3": {
+"n": "Meiji University",
+"q": "Q46492",
+"src": "commons",
+"f": "Meijiu logo2.png",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/tokyo_3.webp"
+},
+"tokyo/4": {
+"n": "Sophia University"
+},
+"tokyo/5": {
+"n": "Hitotsubashi University",
+"q": "Q204626",
+"src": "commons",
+"f": "Hitotsubashi University logo, 6.svg",
+"dm": true,
+"sim": 1.0,
+"km": 22,
+"file": "tools/logos2/tokyo_5.webp"
+},
+"tokyo/6": {
+"n": "Institute of Science Tokyo",
+"q": "Q116264906",
+"src": "commons",
+"f": "東京科学大学2024.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/tokyo_6.webp"
+},
+"tokyo/7": {
+"n": "Meiji Gakuin University",
+"src": "site",
+"f": "https://www.meijigakuin.ac.jp/assets/img/favicon.ico",
+"err2": "trop petit"
+},
+"tokyo/8": {
+"n": "Soka University",
+"err2": "HTTP Error 403: Forbidden"
+},
+"tokyo/9": {
+"n": "Gakushuin University",
+"q": "Q1372362",
+"src": "commons",
+"f": "Gakushuin uni.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/tokyo_9.webp"
+},
+"tokyo/10": {
+"n": "Rikkyo University",
+"q": "Q1143235",
+"src": "commons",
+"f": "立教大学ロゴ.svg",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/tokyo_10.webp"
+},
+"tokyo/11": {
+"n": "Nihon University",
+"q": "Q1326230",
+"src": "commons",
+"f": "Nihon university logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/tokyo_11.webp"
+},
+"tokyo/12": {
+"n": "Toyo University",
+"q": "Q1321655",
+"src": "commons",
+"f": "Toyo University logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/tokyo_12.webp"
+},
+"tokyo/13": {
+"n": "Yokohama National University",
+"q": "Q1192619",
+"src": "commons",
+"f": "Yokohama National University logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 25,
+"file": "tools/logos2/tokyo_13.webp"
+},
+"tokyo/14": {
+"n": "Josai International University",
+"src": "site",
+"f": "https://www.jiu.ac.jp/files/user/images/apple-touch-icon.png",
+"file": "tools/logos2/tokyo_14.webp"
+},
+"tokyo/15": {
+"n": "Shibaura Institute of Technology",
+"src": "site",
+"f": "https://www.shibaura-it.ac.jp/apple-touch-icon.png",
+"file": "tools/logos2/tokyo_15.webp"
+},
+"singapour/3": {
+"n": "Singapore University of Technology and Design",
+"src": "site",
+"f": "https://www.sutd.edu.sg/wp-content/uploads/2026/10/cropped-favicon.png?w=180",
+"file": "tools/logos2/singapour_3.webp"
+},
+"singapour/4": {
+"n": "James Cook University Singapore",
+"err2": "HTTP Error 403: Forbidden"
+},
+"melbourne/3": {
+"n": "La Trobe University",
+"err2": "HTTP Error 403: Forbidden"
+},
+"melbourne/4": {
+"n": "Deakin University",
+"q": "Q1180978",
+"src": "commons",
+"f": "Deakin Worldly Strip Logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 72,
+"file": "tools/logos2/melbourne_4.webp"
+},
+"melbourne/5": {
+"n": "Swinburne University of Technology"
+},
+"melbourne/6": {
+"n": "Victoria University",
+"q": "Q17067645",
+"src": "commons",
+"f": "Vup.jpg",
+"dm": false,
+"sim": 0.67,
+"km": null,
+"file": "tools/logos2/melbourne_6.webp"
+},
+"montreal/3": {
+"n": "Université du Québec à Montréal (UQAM)",
+"q": "Q1634522",
+"src": "commons",
+"f": "Université du Québec à Montréal Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/montreal_3.webp"
+},
+"montreal/4": {
+"n": "Polytechnique Montréal",
+"q": "Q273619",
+"src": "commons",
+"f": "Logo Alternatif Polytechnique Montreal noir rgb.png",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/montreal_4.webp"
+},
+"montreal/5": {
+"n": "École de technologie supérieure (ETS)",
+"q": "Q3577916",
+"src": "commons",
+"f": "Ets quebec logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/montreal_5.webp"
+},
+"montreal/6": {
+"n": "Université de Montréal",
+"q": "Q392189",
+"src": "commons",
+"f": "Universität Montreal Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/montreal_6.webp"
+},
+"dublin/3": {
+"n": "Technological University Dublin",
+"q": "Q55619051",
+"src": "commons",
+"f": "TU Dublin Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/dublin_3.webp"
+},
+"dublin/4": {
+"n": "Maynooth University",
+"src": "site",
+"f": "https://www.maynoothuniversity.ie/sites/default/files/favicon.ico",
+"file": "tools/logos2/dublin_4.webp"
+},
+"dublin/5": {
+"n": "Griffith College Dublin",
+"q": "Q15222152",
+"src": "commons",
+"f": "Griffith College Ireland logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/dublin_5.webp"
+},
+"dublin/6": {
+"n": "National College of Art and Design (NCAD)",
+"src": "site",
+"f": "https://www.ncad.ie/favicon-32x32.png",
+"err2": "trop petit"
+},
+"dublin/7": {
+"n": "University College Dublin (UCD)",
+"src": "site",
+"f": "https://www.ucd.ie/t4media/apple-touch-icon.png?v=0.0.2",
+"file": "tools/logos2/dublin_7.webp"
+},
+"dublin/8": {
+"n": "Dublin City University (DCU)",
+"q": "Q1202897",
+"src": "commons",
+"f": "Dublin City University Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/dublin_8.webp"
+},
+"lisbonne/3": {
+"n": "ISCTE, Instituto Universitário de Lisboa",
+"q": "Q2886844",
+"src": "commons",
+"f": "Logo ISCTE Instituto Universitário de Lisboa.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/lisbonne_3.webp"
+},
+"lisbonne/4": {
+"n": "Instituto Superior Técnico",
+"src": "site",
+"f": "https://tecnico.ulisboa.pt/apple-touch-icon.png",
+"file": "tools/logos2/lisbonne_4.webp"
+},
+"lisbonne/5": {
+"n": "Universidade Lusíada de Lisboa",
+"src": "site",
+"f": "https://www.lis.ulusiada.pt/Portals/eLusiada/imagens/favicon_2024.ico",
+"file": "tools/logos2/lisbonne_5.webp"
+},
+"lisbonne/6": {
+"n": "Universidade Lusófona"
+},
+"berlin/3": {
+"n": "Berlin School of Economics and Law (HWR)",
+"q": "Q464443",
+"src": "commons",
+"f": "HWR Logo RGB.jpg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/berlin_3.webp"
+},
+"berlin/4": {
+"n": "Technische Universität Berlin",
+"q": "Q51985",
+"src": "commons",
+"f": "Logo der Technischen Universität Berlin.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/berlin_4.webp"
+},
+"berlin/5": {
+"n": "HTW Berlin",
+"q": "Q875138",
+"src": "commons",
+"f": "HTW Berlin logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 9,
+"file": "tools/logos2/berlin_5.webp"
+},
+"berlin/6": {
+"n": "Berliner Hochschule für Technik (BHT)",
+"q": "Q851413",
+"src": "commons",
+"f": "Beuth Hochschule für Technik Berlin logo.svg",
+"dm": true,
+"sim": 0.0,
+"km": 4,
+"file": "tools/logos2/berlin_6.webp"
+},
+"berlin/7": {
+"n": "Universität Potsdam",
+"q": "Q153012",
+"src": "commons",
+"f": "Universität Potsdam logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 29,
+"file": "tools/logos2/berlin_7.webp"
+},
+"berlin/8": {
+"n": "SRH Berlin University of Applied Sciences",
+"q": "Q7392824",
+"src": "commons",
+"f": "Design-Akademie-Berlin-Logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/berlin_8.webp"
+},
+"berlin/9": {
+"n": "Hertie School",
+"q": "Q317156",
+"src": "commons",
+"f": "Hertie School of Governance logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/berlin_9.webp"
+},
+"barcelone/3": {
+"n": "IQS School of Management (Ramon Llull)",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"barcelone/4": {
+"n": "Universitat Politècnica de Catalunya (UPC)",
+"q": "Q1640731",
+"src": "commons",
+"f": "Logo UPC.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/barcelone_4.webp"
+},
+"barcelone/5": {
+"n": "Universitat Autònoma de Barcelona",
+"q": "Q43452",
+"src": "commons",
+"f": "Autonome Universität Barcelona Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/barcelone_5.webp"
+},
+"barcelone/6": {
+"n": "Universitat de Barcelona",
+"q": "Q219615",
+"src": "commons",
+"f": "Universität Barcelona.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/barcelone_6.webp"
+},
+"barcelone/7": {
+"n": "EADA Business School",
+"q": "Q1273818",
+"src": "commons",
+"f": "EADA Business School - Logo Horizontal.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/barcelone_7.webp"
+},
+"barcelone/8": {
+"n": "Universitat Abat Oliba CEU",
+"q": "Q3326342",
+"src": "commons",
+"f": "Logo Universitat Abat Oliba CEU 2025.png",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/barcelone_8.webp"
+},
+"barcelone/9": {
+"n": "ESERP Business School"
+},
+"barcelone/10": {
+"n": "La Salle, Universitat Ramon Llull",
+"src": "site",
+"f": "https://www.salleurl.edu/sites/all/themes/lasalle2016beta/favicons/apple-icon-180x180.png",
+"file": "tools/logos2/barcelone_10.webp"
+},
+"barcelone/11": {
+"n": "ESIC University, Barcelona",
+"src": "site",
+"f": "https://www.esic.edu/sites/default/files/esic_favicon.png",
+"file": "tools/logos2/barcelone_11.webp"
+},
+"barcelone/12": {
+"n": "EAE Business School",
+"q": "Q5322496",
+"src": "commons",
+"f": "EAE Business School logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/barcelone_12.webp"
+},
+"mexico/3": {
+"n": "Universidad Anáhuac México",
+"src": "site",
+"f": "https://www.anahuac.mx/sites/default/files/favIconAnahuac.png",
+"file": "tools/logos2/mexico_3.webp"
+},
+"mexico/4": {
+"n": "Universidad La Salle México",
+"src": "site",
+"f": "https://lasalle.mx/Code/templates/images/global/favicon-36x36.png",
+"err2": "trop petit"
+},
+"mexico/5": {
+"n": "Instituto Politécnico Nacional (IPN)",
+"src": "site",
+"f": "https://www.ipn.mx/assets/files/main/img/template/favicon.ico",
+"err2": "trop petit"
+},
+"mexico/6": {
+"n": "Universidad Iberoamericana",
+"q": "Q689462",
+"src": "commons",
+"f": "Logo Universidad Iberoamericana.svg",
+"dm": true,
+"sim": 1.0,
+"km": 15,
+"file": "tools/logos2/mexico_6.webp"
+},
+"mexico/7": {
+"n": "Universidad Panamericana",
+"q": "Q947259",
+"src": "commons",
+"f": "Universidad Panamericana Logo Dorado.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/mexico_7.webp"
+},
+"mexico/8": {
+"n": "IPADE Business School",
+"q": "Q1002573",
+"src": "commons",
+"f": "IPADE Business School Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/mexico_8.webp"
+},
+"mexico/9": {
+"n": "Universidad de las Américas (UDLA)",
+"err2": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+},
+"mexico/10": {
+"n": "Escuela Bancaria y Comercial (EBC)",
+"src": "site",
+"f": "https://www.ebc.mx/wp-content/uploads/2024/10/cropped-cropped-ebc-2-180x180.png",
+"file": "tools/logos2/mexico_10.webp"
+},
+"mexico/11": {
+"n": "Universidad Autónoma Metropolitana (UAM)",
+"q": "Q972553",
+"src": "commons",
+"f": "Logo de la UAM.svg",
+"dm": true,
+"sim": 1.0,
+"km": 16,
+"file": "tools/logos2/mexico_11.webp"
+},
+"pekin/3": {
+"n": "University of International Business and Economics (UIBE)",
+"src": "site",
+"f": "https://www.uibe.edu.cn/2025/images/favicon.ico",
+"err2": "trop petit"
+},
+"pekin/4": {
+"n": "Renmin University of China",
+"src": "site",
+"f": "https://www.ruc.edu.cn/template/1/out/imgs/favicon.ico",
+"err2": "trop petit"
+},
+"pekin/5": {
+"n": "Beijing Jiaotong University",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"pekin/6": {
+"n": "Beihang University",
+"q": "Q2299797",
+"src": "commons",
+"f": "北京航空航天大学东门 BUAA.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 10,
+"file": "tools/logos2/pekin_6.webp"
+},
+"pekin/7": {
+"n": "Capital University of Economics and Business",
+"err2": "Remote end closed connection without response"
+},
+"pekin/8": {
+"n": "Central University of Finance and Economics (CUFE)"
+},
+"pekin/9": {
+"n": "Cheung Kong Graduate School of Business (CKGSB)",
+"src": "site",
+"f": "https://www.ckgsb.edu.cn/public/ckgsb/html5/img/favicon.ico",
+"err2": "trop petit"
+},
+"pekin/10": {
+"n": "Beijing Institute of Petrochemical Technology"
+},
+"pekin/11": {
+"n": "Beijing University of Technology"
+},
+"pekin/12": {
+"n": "Tsinghua University"
+},
+"pekin/13": {
+"n": "Peking University",
+"src": "site",
+"f": "https://english.pku.edu.cn/Public/favicon.ico",
+"err2": "trop petit"
+},
+"pekin/14": {
+"n": "Beijing Institute of Technology (BIT)"
+},
+"hongkong/1": {
+"n": "HKUST",
+"src": "site",
+"f": "https://hkust.edu.hk/themes/custom/hkust/favicon.ico",
+"file": "tools/logos2/hongkong_1.webp"
+},
+"hongkong/3": {
+"n": "Hong Kong Polytechnic University",
+"src": "site",
+"f": "https://www.polyu.edu.hk/-/media/department/home/setting/favicon.ico?rev=3645ae56c1674f7ba7ff351ec16123df&hash=362CCC9C57A3CEBB5D28EEA507E98503",
+"file": "tools/logos2/hongkong_3.webp"
+},
+"hongkong/4": {
+"n": "City University of Hong Kong",
+"src": "site",
+"f": "https://www.cityu.edu.hk/-/media/project/cityuhk/shared/settings/favicon.ico?rev=76479cdf9a794a2295fe48dedc0753a7",
+"err2": "trop petit"
+},
+"hongkong/5": {
+"n": "Hong Kong Baptist University",
+"src": "site",
+"f": "https://www.hkbu.edu.hk/etc.clientlibs/hongkongbaptistuniversity/clientlibs/clientlib-site/resources/images/favicon/hkbu-favicon.png",
+"file": "tools/logos2/hongkong_5.webp"
+},
+"hongkong/6": {
+"n": "Lingnan University",
+"src": "site",
+"f": "https://www.ln.edu.hk/assets/shared/img/favicon/apple-touch-icon.png",
+"file": "tools/logos2/hongkong_6.webp"
+},
+"hongkong/7": {
+"n": "The Hang Seng University of Hong Kong",
+"src": "site",
+"f": "https://www.hsu.edu.hk/wp-content/uploads/2018/11/cropped-cropped-logo_web_06-3-180x180.png",
+"file": "tools/logos2/hongkong_7.webp"
+},
+"hsinchu/2": {
+"n": "National Central University",
+"q": "Q714891",
+"src": "commons",
+"f": "NCULogo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 29,
+"file": "tools/logos2/hsinchu_2.webp"
+},
+"hsinchu/3": {
+"n": "Yuan Ze University",
+"src": "site",
+"f": "https://www.yzu.edu.tw/favicon.ico",
+"file": "tools/logos2/hsinchu_3.webp"
+},
+"hsinchu/4": {
+"n": "Chung Yuan Christian University (CYCU)"
+},
+"bangkok/3": {
+"n": "Kasetsart University",
+"q": "Q452406",
+"src": "commons",
+"f": "KU Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/bangkok_3.webp"
+},
+"bangkok/4": {
+"n": "University of the Thai Chamber of Commerce",
+"q": "Q1799929",
+"src": "commons",
+"f": "UTCC Sub Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/bangkok_4.webp"
+},
+"bangkok/5": {
+"n": "King Mongkut's University of Technology Thonburi",
+"src": "site",
+"f": "https://www.kmutt.ac.th/wp-content/themes/kmutt/inc/assets/img/icons/kmutt-180x180.png",
+"file": "tools/logos2/bangkok_5.webp"
+},
+"bangkok/6": {
+"n": "Bangkok University"
+},
+"bangkok/7": {
+"n": "Ramkhamhaeng University",
+"q": "Q1185548",
+"src": "commons",
+"f": "Emblem of Ramkhamhaeng University, BW.svg",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/bangkok_7.webp"
+},
+"bangkok/8": {
+"n": "Asian Institute of Technology (AIT)",
+"err2": "HTTP Error 403: Forbidden"
+},
+"bangkok/9": {
+"n": "Assumption University",
+"q": "Q30632505",
+"src": "commons",
+"f": "Assumption greyhounds wmark.png",
+"dm": false,
+"sim": 0.67,
+"km": null,
+"file": "tools/logos2/bangkok_9.webp"
+},
+"bangkok/10": {
+"n": "King Mongkut's Institute of Technology Ladkrabang (KMITL)",
+"q": "Q849209",
+"src": "commons",
+"f": "KMITL Sublogo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 30,
+"file": "tools/logos2/bangkok_10.webp"
+},
+"sydney/3": {
+"n": "Macquarie University",
+"q": "Q741082",
+"src": "commons",
+"f": "Macquarie University International brandmark – Horizontal configuration.svg",
+"dm": true,
+"sim": 1.0,
+"km": 14,
+"file": "tools/logos2/sydney_3.webp"
+},
+"sydney/4": {
+"n": "Western Sydney University",
+"q": "Q1141452",
+"src": "commons",
+"f": "Western Sydney University logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 51,
+"file": "tools/logos2/sydney_4.webp"
+},
+"sydney/5": {
+"n": "S P Jain School of Global Management",
+"src": "site",
+"f": "https://www.spjain.org/hubfs/Logo%201200%20x%201200-1-1-1.jpg",
+"file": "tools/logos2/sydney_5.webp"
+},
+"sydney/6": {
+"n": "Australian Catholic University",
+"q": "Q781371",
+"src": "commons",
+"f": "Logo AustralianCatholicUniversity.svg",
+"dm": true,
+"sim": 1.0,
+"km": 744,
+"file": "tools/logos2/sydney_6.webp"
+},
+"vancouver/3": {
+"n": "University of British Columbia (UBC)",
+"q": "Q391028",
+"src": "commons",
+"f": "British columbia ca univ logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 10,
+"file": "tools/logos2/vancouver_3.webp"
+},
+"newyork/3": {
+"n": "Pace University",
+"q": "Q556098",
+"src": "commons",
+"f": "Pace University Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/newyork_3.webp"
+},
+"newyork/4": {
+"n": "Fordham University",
+"q": "Q130965",
+"src": "commons",
+"f": "Fordham University logo 2025.png",
+"dm": true,
+"sim": 1.0,
+"km": 20,
+"file": "tools/logos2/newyork_4.webp"
+},
+"newyork/5": {
+"n": "Lehman College (CUNY)"
+},
+"newyork/6": {
+"n": "Brooklyn College (CUNY)",
+"q": "Q1446181",
+"src": "commons",
+"f": "HUNTER-LOGO.jpg",
+"dm": true,
+"sim": 0.33,
+"km": 8,
+"file": "tools/logos2/newyork_6.webp"
+},
+"newyork/7": {
+"n": "Hofstra University",
+"q": "Q1623314",
+"src": "commons",
+"f": "Hofstra University logo stacked.svg",
+"dm": true,
+"sim": 1.0,
+"km": 35,
+"file": "tools/logos2/newyork_7.webp"
+},
+"newyork/8": {
+"n": "Stevens Institute of Technology",
+"q": "Q657222",
+"src": "commons",
+"f": "Stevens inst tech textlogo.png",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/newyork_8.webp"
+},
+"buenosaires/3": {
+"n": "Universidad del CEMA (UCEMA)",
+"src": "site",
+"f": "https://ucema.edu.ar/sites/default/files/favicon-fenix-c.ico",
+"err2": "trop petit"
+},
+"buenosaires/4": {
+"n": "Universidad del Salvador",
+"q": "Q3115667",
+"src": "commons",
+"f": "Universidad salvador text logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/buenosaires_4.webp"
+},
+"buenosaires/5": {
+"n": "Instituto Tecnológico de Buenos Aires (ITBA)",
+"q": "Q3068593",
+"src": "commons",
+"f": "Itba bsas logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/buenosaires_5.webp"
+},
+"buenosaires/6": {
+"n": "Universidad Austral",
+"src": "site",
+"f": "https://www.austral.edu.ar/wp-content/uploads/2024/05/cropped-favicon-austral-180x180.png?x71406&x71406",
+"file": "tools/logos2/buenosaires_6.webp"
+},
+"buenosaires/7": {
+"n": "Universidad de Ciencias Empresariales y Sociales (UCES)",
+"q": "Q2887298",
+"src": "commons",
+"f": "Uces logo simple.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/buenosaires_7.webp"
+},
+"buenosaires/8": {
+"n": "Pontificia Universidad Católica Argentina (UCA)",
+"q": "Q973767",
+"src": "commons",
+"f": "Logo-uca.jpeg",
+"dm": true,
+"sim": 1.0,
+"km": 12,
+"file": "tools/logos2/buenosaires_8.webp"
+},
+"buenosaires/9": {
+"n": "Universidad Nacional de San Martín (UNSAM)",
+"q": "Q5733950",
+"src": "commons",
+"f": "Logo UNSAM.png",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/buenosaires_9.webp"
+},
+"buenosaires/10": {
+"n": "Universidad de Belgrano",
+"q": "Q1789101",
+"src": "commons",
+"f": "Univ belgrano logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/buenosaires_10.webp"
+},
+"buenosaires/11": {
+"n": "Universidad de Palermo",
+"q": "Q7896057",
+"src": "commons",
+"f": "Logo-up.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/buenosaires_11.webp"
+},
+"buenosaires/12": {
+"n": "Universidad Argentina de la Empresa (UADE)",
+"q": "Q3028249",
+"src": "commons",
+"f": "Looo UADE.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/buenosaires_12.webp"
+},
+"buenosaires/13": {
+"n": "ESEADE",
+"src": "site",
+"f": "https://www.eseade.edu.ar/wp-content/uploads/2026/11/cropped-favicon1-180x180.jpg",
+"file": "tools/logos2/buenosaires_13.webp"
+},
+"londres/3": {
+"n": "University College London (UCL)",
+"q": "Q193196",
+"src": "commons",
+"f": "UCL Crest.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/londres_3.webp"
+},
+"londres/4": {
+"n": "Bayes Business School",
+"q": "Q125477",
+"src": "commons",
+"f": "Bayes Business School Logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/londres_4.webp"
+},
+"londres/5": {
+"n": "Brunel University of London",
+"q": "Q932411",
+"src": "commons",
+"f": "New Logo 1.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 24,
+"file": "tools/logos2/londres_5.webp"
+},
+"londres/6": {
+"n": "Kingston University",
+"q": "Q2503809",
+"src": "commons",
+"f": "Kingston University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 17,
+"file": "tools/logos2/londres_6.webp"
+},
+"londres/7": {
+"n": "University of Hertfordshire",
+"q": "Q1745633",
+"src": "commons",
+"f": "University of Hertfordshire Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 28,
+"file": "tools/logos2/londres_7.webp"
+},
+"londres/8": {
+"n": "University of Roehampton",
+"q": "Q939607",
+"src": "commons",
+"f": "University of Roehampton logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 10,
+"file": "tools/logos2/londres_8.webp"
+},
+"londres/9": {
+"n": "London Metropolitan University",
+"q": "Q1869028",
+"src": "commons",
+"f": "London Metropolitan University Logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/londres_9.webp"
+},
+"londres/10": {
+"n": "University of Westminster",
+"q": "Q1247544",
+"src": "commons",
+"f": "University of Westminster Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/londres_10.webp"
+},
+"londres/11": {
+"n": "University of East London",
+"q": "Q1345942",
+"src": "commons",
+"f": "University of East London logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/londres_11.webp"
+},
+"londres/12": {
+"n": "London Business School",
+"q": "Q1481050",
+"src": "commons",
+"f": "London Business School logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/londres_12.webp"
+},
+"londres/13": {
+"n": "Regent's University London",
+"err2": "HTTP Error 403: Forbidden"
+},
+"londres/14": {
+"n": "Hult International Business School, London",
+"q": "Q1047226",
+"src": "commons",
+"f": "HULT IBS Logo Outline Black (cropped).png",
+"dm": true,
+"sim": 0.8,
+"km": 5481,
+"file": "tools/logos2/londres_14.webp"
+},
+"amsterdam/3": {
+"n": "Nyenrode Business Universiteit",
+"src": "site",
+"f": "https://www.nyenrode.nl/apple-icon-180x180.png",
+"file": "tools/logos2/amsterdam_3.webp"
+},
+"copenhague/3": {
+"n": "Roskilde University",
+"q": "Q1542386",
+"src": "commons",
+"f": "RUC logo white on black.svg",
+"dm": true,
+"sim": 1.0,
+"km": 27,
+"file": "tools/logos2/copenhague_3.webp"
+},
+"copenhague/4": {
+"n": "Cphbusiness",
+"src": "site",
+"f": "https://www.cphbusiness.dk/images/favicons/apple-touch-icon.png",
+"file": "tools/logos2/copenhague_4.webp"
+},
+"copenhague/5": {
+"n": "IT University of Copenhagen",
+"q": "Q124882",
+"src": "commons",
+"f": "Logo IT University of Copenhagen.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/copenhague_5.webp"
+},
+"milan/3": {
+"n": "Università degli Studi di Milano",
+"q": "Q1073674",
+"src": "commons",
+"f": "Milano-Bicocca University logo on transparent background.svg",
+"dm": false,
+"sim": 0.8,
+"km": 7,
+"file": "tools/logos2/milan_3.webp"
+},
+"milan/4": {
+"n": "Università di Milano-Bicocca",
+"q": "Q1073674",
+"src": "commons",
+"f": "Milano-Bicocca University logo on transparent background.svg",
+"dm": true,
+"sim": 0.6,
+"km": 7,
+"file": "tools/logos2/milan_4.webp"
+},
+"milan/5": {
+"n": "LIUC Università Cattaneo",
+"src": "site",
+"f": "https://www.liuc.it/wp-content/uploads/cropped-liucicon-sfondo-bianco-180x180.png",
+"file": "tools/logos2/milan_5.webp"
+},
+"milan/6": {
+"n": "Università IULM",
+"src": "site",
+"f": "https://www.iulm.it/resources/images/favicon.png",
+"file": "tools/logos2/milan_6.webp"
+},
+"toronto/3": {
+"n": "University of Toronto",
+"q": "Q7896496",
+"src": "commons",
+"f": "UofT Press logo.webp",
+"dm": false,
+"sim": 0.67,
+"km": null,
+"file": "tools/logos2/toronto_3.webp"
+},
+"sanfrancisco/3": {
+"n": "University of California, Berkeley",
+"q": "Q168756",
+"src": "commons",
+"f": "University of California, Berkeley logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 18,
+"file": "tools/logos2/sanfrancisco_3.webp"
+},
+"losangeles/3": {
+"n": "California State University, Northridge",
+"q": "Q1026939",
+"src": "commons",
+"f": "CSU Northridge logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 34,
+"file": "tools/logos2/losangeles_3.webp"
+},
+"losangeles/4": {
+"n": "California State University, Long Beach",
+"q": "Q1026926",
+"src": "commons",
+"f": "CSULB wordmark.png",
+"dm": true,
+"sim": 1.0,
+"km": 32,
+"file": "tools/logos2/losangeles_4.webp"
+},
+"losangeles/5": {
+"n": "University of California, Los Angeles (UCLA)",
+"q": "Q174710",
+"src": "commons",
+"f": "University of California, Los Angeles logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 19,
+"file": "tools/logos2/losangeles_5.webp"
+},
+"losangeles/6": {
+"n": "Caltech",
+"q": "Q161562",
+"src": "commons",
+"f": "Caltech Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 14,
+"file": "tools/logos2/losangeles_6.webp"
+},
+"boston/3": {
+"n": "Bentley University",
+"q": "Q693674",
+"src": "commons",
+"f": "Bentley University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 14,
+"file": "tools/logos2/boston_3.webp"
+},
+"boston/4": {
+"n": "Brandeis University",
+"q": "Q49119",
+"src": "commons",
+"f": "Brandeis University Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 16,
+"file": "tools/logos2/boston_4.webp"
+},
+"boston/5": {
+"n": "University of Massachusetts Boston",
+"q": "Q15144",
+"src": "commons",
+"f": "Umass boston textlogo.png",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/boston_5.webp"
+},
+"boston/6": {
+"n": "Harvard University",
+"q": "Q13371",
+"src": "commons",
+"f": "Harvard University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/boston_6.webp"
+},
+"boston/7": {
+"n": "MIT Sloan School of Management",
+"src": "site",
+"f": "https://mitsloan.mit.edu/favicon.ico",
+"file": "tools/logos2/boston_7.webp"
+},
+"boston/8": {
+"n": "Babson College",
+"src": "site",
+"f": "https://www.babson.edu/media/babson/del326site-assets/del328images/logo/favicon.ico",
+"file": "tools/logos2/boston_8.webp"
+},
+"boston/9": {
+"n": "Tufts University, Fletcher School",
+"q": "Q49120",
+"src": "commons",
+"f": "Tufts University wordmark.svg",
+"dm": true,
+"sim": 0.5,
+"km": 7,
+"file": "tools/logos2/boston_9.webp"
+},
+"boston/10": {
+"n": "Hult International Business School, Boston",
+"q": "Q1047226",
+"src": "commons",
+"f": "HULT IBS Logo Outline Black (cropped).png",
+"dm": true,
+"sim": 0.8,
+"km": 1,
+"file": "tools/logos2/boston_10.webp"
+},
+"boston/11": {
+"n": "Boston University",
+"q": "Q49110",
+"src": "commons",
+"f": "Boston University wordmark.svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/boston_11.webp"
+},
+"boston/12": {
+"n": "Northeastern University",
+"q": "Q37548",
+"src": "commons",
+"f": "Northeastern Wordmark.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/boston_12.webp"
+},
+"boston/13": {
+"n": "Massachusetts Institute of Technology (MIT)",
+"q": "Q49108",
+"src": "commons",
+"f": "MIT 2023 red logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/boston_13.webp"
+},
+"boston/14": {
+"n": "Tufts University",
+"q": "Q49120",
+"src": "commons",
+"f": "Tufts University wordmark.svg",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/boston_14.webp"
+},
+"chicago/3": {
+"n": "Dominican University",
+"q": "Q5290854",
+"src": "commons",
+"f": "Dominican univ il textlogo.png",
+"dm": true,
+"sim": 1.0,
+"km": 16,
+"file": "tools/logos2/chicago_3.webp"
+},
+"chicago/4": {
+"n": "Northwestern University",
+"q": "Q309350",
+"src": "commons",
+"f": "Northwestern University.png",
+"dm": true,
+"sim": 1.0,
+"km": 20,
+"file": "tools/logos2/chicago_4.webp"
+},
+"santiago/3": {
+"n": "Universidad Diego Portales",
+"q": "Q1316229",
+"src": "commons",
+"f": "Logo Universidad Diego Portales.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/santiago_3.webp"
+},
+"santiago/4": {
+"n": "Universidad del Desarrollo",
+"q": "Q1778689",
+"src": "commons",
+"f": "Logo final udd tz.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 17,
+"file": "tools/logos2/santiago_4.webp"
+},
+"santiago/5": {
+"n": "Universidad de los Andes (Chili)",
+"q": "Q940031",
+"src": "commons",
+"f": "Logo uandes.png",
+"dm": true,
+"sim": 1.0,
+"km": 16,
+"file": "tools/logos2/santiago_5.webp"
+},
+"santiago/6": {
+"n": "Universidad Finis Terrae",
+"src": "site",
+"f": "https://finis.cl/wp-content/uploads/2026/01/cropped-escudo-finis-negro-500x500px-180x180.png",
+"file": "tools/logos2/santiago_6.webp"
+},
+"santiago/7": {
+"n": "Universidad Mayor"
+},
+"santiago/8": {
+"n": "Universidad Andrés Bello",
+"src": "site",
+"f": "https://www.unab.cl/assets/uploads/2025/12/cropped-favicon-unab-180x180.png",
+"file": "tools/logos2/santiago_8.webp"
+},
+"santiago/9": {
+"n": "Universidad Alberto Hurtado",
+"q": "Q4712073",
+"src": "commons",
+"f": "Logo-universidad-alberto-hurtado-2013.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/santiago_9.webp"
+},
+"santiago/10": {
+"n": "Universidad San Sebastián",
+"src": "site",
+"f": "https://www.uss.cl/favicon-uss.png",
+"file": "tools/logos2/santiago_10.webp"
+},
+"santiago/11": {
+"n": "Universidad de Santiago de Chile (USACH)",
+"src": "site",
+"f": "https://www.usach.cl/sites/default/files/Usach%20PN.ico",
+"err2": "trop petit"
+},
+"saopaulo/3": {
+"n": "ESPM",
+"src": "site",
+"f": "https://www.espm.br/wp-content/uploads/2020/05/logo-espm-512-300x300.png",
+"file": "tools/logos2/saopaulo_3.webp"
+},
+"saopaulo/4": {
+"n": "Universidade Presbiteriana Mackenzie",
+"q": "Q7894395",
+"src": "commons",
+"f": "UPM.2 horizontal vermelho.png",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/saopaulo_4.webp"
+},
+"saopaulo/5": {
+"n": "FIA Business School",
+"src": "site",
+"f": "https://fia.com.br/wp-content/uploads/2026/01/cropped-FIA_512x512-180x180.png",
+"file": "tools/logos2/saopaulo_5.webp"
+},
+"saopaulo/6": {
+"n": "Universidade Nove de Julho",
+"q": "Q10387854",
+"src": "commons",
+"f": "Logo-uninove.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/saopaulo_6.webp"
+},
+"saopaulo/7": {
+"n": "FAAP",
+"err2": "HTTP Error 403: Forbidden"
+},
+"saopaulo/8": {
+"n": "UNESP",
+"q": "Q1817137",
+"src": "commons",
+"f": "Logo Unesp.svg",
+"dm": true,
+"sim": 0.0,
+"km": 2,
+"file": "tools/logos2/saopaulo_8.webp"
+},
+"rio/3": {
+"n": "IBMEC Rio de Janeiro",
+"src": "site",
+"f": "https://www.ibmec.br/static/favicon-ibmec.png",
+"err2": "trop petit"
+},
+"rio/4": {
+"n": "UERJ",
+"err2": "<urlopen error [Errno 104] Connection reset by peer>"
+},
+"rio/5": {
+"n": "Universidade Federal Fluminense (UFF)",
+"q": "Q280247",
+"src": "commons",
+"f": "Logo UFF (blue).svg",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/rio_5.webp"
+},
+"rio/6": {
+"n": "PUC-Rio",
+"src": "site",
+"f": "https://www.puc-rio.br/imagens/puc_brasao_icone_browser.png",
+"err2": "trop petit"
+},
+"rio/7": {
+"n": "Universidade Federal do Rio de Janeiro (UFRJ)",
+"q": "Q586904",
+"src": "commons",
+"f": "Minerva UFRJ.png",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/rio_7.webp"
+},
+"bogota/3": {
+"n": "Universidad Nacional de Colombia",
+"q": "Q1150419",
+"src": "commons",
+"f": "Logotipo de la Universidad Nacional de Colombia.svg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/bogota_3.webp"
+},
+"bogota/4": {
+"n": "Universidad Externado de Colombia",
+"q": "Q7894273",
+"src": "commons",
+"f": "Uexternado.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/bogota_4.webp"
+},
+"bogota/5": {
+"n": "Universidad de La Salle",
+"q": "Q6465150",
+"src": "commons",
+"f": "Logoinst.png",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/bogota_5.webp"
+},
+"bogota/6": {
+"n": "Universidad de La Sabana",
+"src": "site",
+"f": "https://www.unisabana.edu.co/themes/custom/unisabana/favicon.ico",
+"file": "tools/logos2/bogota_6.webp"
+},
+"bogota/7": {
+"n": "CESA",
+"q": "Q1023380",
+"src": "commons",
+"f": "CESA logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/bogota_7.webp"
+},
+"bogota/8": {
+"n": "Universidad El Bosque",
+"q": "Q517861",
+"src": "commons",
+"f": "Logo de la Universidad El Bosque.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/bogota_8.webp"
+},
+"bogota/9": {
+"n": "Politécnico Grancolombiano",
+"err2": "HTTP Error 403: Forbidden"
+},
+"lima/3": {
+"n": "Universidad de Lima",
+"q": "Q29675",
+"src": "commons",
+"f": "Universidad de Lima logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/lima_3.webp"
+},
+"lima/4": {
+"n": "Universidad San Ignacio de Loyola (USIL)",
+"src": "site",
+"f": "https://d31935m4eumln1.cloudfront.net/wp-content/uploads/2025/07/10202044/usil_favicon-300x300.webp",
+"file": "tools/logos2/lima_4.webp"
+},
+"lima/5": {
+"n": "Universidad Peruana de Ciencias Aplicadas (UPC)",
+"q": "Q5202363",
+"src": "commons",
+"f": "UPC logo transparente.png",
+"dm": true,
+"sim": 1.0,
+"km": 10,
+"file": "tools/logos2/lima_5.webp"
+},
+"lima/6": {
+"n": "Universidad Nacional Mayor de San Marcos",
+"q": "Q270145",
+"src": "commons",
+"f": "UNMSM coatofarms seal.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/lima_6.webp"
+},
+"lima/7": {
+"n": "Universidad Científica del Sur",
+"src": "site",
+"f": "https://www.cientifica.edu.pe/wp-content/uploads/2023/08/cropped-Universidad-Cientifica-del-Sur-180x180.webp",
+"file": "tools/logos2/lima_7.webp"
+},
+"lima/8": {
+"n": "Universidad Ricardo Palma",
+"src": "site",
+"f": "https://drive.urp.edu.pe/img/thumbnails/zc/4/src/22235/n/ico.ico",
+"file": "tools/logos2/lima_8.webp"
+},
+"lima/9": {
+"n": "Universidad Antonio Ruiz de Montoya",
+"src": "site",
+"f": "https://www.uarm.edu.pe/wp-content/uploads/2021/09/cropped-fav-icon-180x180.png",
+"file": "tools/logos2/lima_9.webp"
+},
+"madrid/3": {
+"n": "Universidad Autónoma de Madrid",
+"q": "Q788091",
+"src": "commons",
+"f": "Logo UAM.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 14,
+"file": "tools/logos2/madrid_3.webp"
+},
+"madrid/4": {
+"n": "Universidad Complutense de Madrid",
+"q": "Q219694",
+"src": "commons",
+"f": "Escudo de la Universidad Complutense de Madrid.svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/madrid_4.webp"
+},
+"madrid/5": {
+"n": "Universidad Politécnica de Madrid",
+"q": "Q25864",
+"src": "commons",
+"f": "Logo Universidad Politécnica de Madrid.svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/madrid_5.webp"
+},
+"madrid/6": {
+"n": "ESIC University",
+"src": "site",
+"f": "https://www.esic.edu/sites/default/files/esic_favicon.png",
+"file": "tools/logos2/madrid_6.webp"
+},
+"madrid/7": {
+"n": "Universidad Rey Juan Carlos",
+"q": "Q2000629",
+"src": "commons",
+"f": "URJC logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 17,
+"file": "tools/logos2/madrid_7.webp"
+},
+"madrid/8": {
+"n": "Universidad CEU San Pablo",
+"q": "Q32821",
+"src": "commons",
+"f": "Logo-Universidad CEU San Pablo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/madrid_8.webp"
+},
+"madrid/9": {
+"n": "Universidad de Alcalá",
+"q": "Q1243904",
+"src": "commons",
+"f": "Universidad de Alcalá (2021) acrónimo.png",
+"dm": true,
+"sim": 1.0,
+"km": 29,
+"file": "tools/logos2/madrid_9.webp"
+},
+"madrid/10": {
+"n": "ESERP Business School"
+},
+"madrid/11": {
+"n": "Universidad Villanueva",
+"err2": "HTTP Error 403: Forbidden"
+},
+"madrid/12": {
+"n": "Universidad Alfonso X el Sabio",
+"src": "site",
+"f": "https://www.uax.com/assets/uax/images/favicon/uax-logo-128x128.png",
+"file": "tools/logos2/madrid_12.webp"
+},
+"madrid/13": {
+"n": "CUNEF Universidad",
+"src": "site",
+"f": "https://images.griddo.cunef.edu/f/png/w/180/h/180/af-cunef-naranja",
+"file": "tools/logos2/madrid_13.webp"
+},
+"madrid/14": {
+"n": "Universidad Francisco de Vitoria",
+"q": "Q2495688",
+"src": "commons",
+"f": "Logo UFV.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 12,
+"file": "tools/logos2/madrid_14.webp"
+},
+"rome/3": {
+"n": "Università di Roma Tor Vergata",
+"q": "Q1031803",
+"src": "commons",
+"f": "Tor Vergata University logo.svg",
+"dm": true,
+"sim": 0.67,
+"km": 12,
+"file": "tools/logos2/rome_3.webp"
+},
+"rome/4": {
+"n": "Università Niccolò Cusano",
+"src": "site",
+"f": "https://www.unicusano.it/wp-content/themes/unicusano/assets/img/favicon.png",
+"file": "tools/logos2/rome_4.webp"
+},
+"vienne/3": {
+"n": "FH des BFI Wien",
+"q": "Q1391261",
+"src": "commons",
+"f": "FH Logo Blau klein.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/vienne_3.webp"
+},
+"vienne/4": {
+"n": "BOKU University",
+"q": "Q876520",
+"src": "commons",
+"f": "BOKU Hauptlogo RGB.svg",
+"dm": true,
+"sim": 0.5,
+"km": 4,
+"file": "tools/logos2/vienne_4.webp"
+},
+"vienne/5": {
+"n": "FHWien der WKW",
+"src": "site",
+"f": "https://www.fh-wien.ac.at/wp-content/themes/fhwien/img/favicon-2023-180.png",
+"file": "tools/logos2/vienne_5.webp"
+},
+"vienne/6": {
+"n": "FH Technikum Wien",
+"q": "Q971426",
+"src": "commons",
+"f": "FH Technikum Wien logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/vienne_6.webp"
+},
+"prague/3": {
+"n": "Anglo-American University",
+"q": "Q4763585",
+"src": "commons",
+"f": "Anglo American University logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/prague_3.webp"
+},
+"prague/4": {
+"n": "Czech University of Life Sciences",
+"q": "Q1460141",
+"src": "commons",
+"f": "Logo czu cz.png",
+"dm": true,
+"sim": 0.8,
+"km": null,
+"file": "tools/logos2/prague_4.webp"
+},
+"prague/5": {
+"n": "University of Chemistry and Technology",
+"q": "Q1476341",
+"src": "commons",
+"f": "Official English logo for the University of Chemistry and Technology, Prague (UCT Prague).png",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/prague_5.webp"
+},
+"prague/6": {
+"n": "Metropolitan University Prague",
+"src": "site",
+"f": "https://www.mup.cz/favicon.ico",
+"err2": "trop petit"
+},
+"budapest/3": {
+"n": "International Business School (IBS)",
+"src": "site",
+"f": "https://www.ibs-b.hu/static/default/asset/img/favicon/apple-touch-icon.png",
+"file": "tools/logos2/budapest_3.webp"
+},
+"budapest/4": {
+"n": "Budapest Business University (BGE)",
+"src": "site",
+"f": "https://uni-bge.hu/favicon.ico",
+"err2": "trop petit"
+},
+"budapest/5": {
+"n": "Budapest Metropolitan University",
+"src": "site",
+"f": "https://www.metropolitan.hu/favicon.ico",
+"err2": "trop petit"
+},
+"varsovie/1": {
+"n": "Kozminski University",
+"src": "site",
+"f": "https://www.kozminski.edu.pl/sites/leon/files/favicon-192x192.png",
+"file": "tools/logos2/varsovie_1.webp"
+},
+"varsovie/3": {
+"n": "Warsaw University of Technology",
+"q": "Q1718656",
+"src": "commons",
+"f": "Politechnika Warszawska.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/varsovie_3.webp"
+},
+"varsovie/4": {
+"n": "Helena Chodkowska University of Technology and Economics",
+"src": "site",
+"f": "https://www.uth.edu.pl/assets/images/huh_pwa/app_icons/1c74cd67772d1e79300f5165826fd4bc_180x180.png",
+"file": "tools/logos2/varsovie_4.webp"
+},
+"helsinki/3": {
+"n": "Uniarts Helsinki",
+"src": "site",
+"f": "https://www.uniarts.fi/app/uploads/2023/01/8163e18f-cropped-dfe92296-10v-juhlafavicon-180x180.png",
+"file": "tools/logos2/helsinki_3.webp"
+},
+"helsinki/4": {
+"n": "Metropolia Business School",
+"src": "site",
+"f": "https://www.metropolia.fi/themes/custom/metropolia/favicon/apple-touch-icon.png?v1",
+"file": "tools/logos2/helsinki_4.webp"
+},
+"helsinki/5": {
+"n": "Haaga-Helia University of Applied Sciences",
+"src": "site",
+"f": "https://www.haaga-helia.fi/themes/custom/hh/images/favicons/apple-icon-180x180.png",
+"file": "tools/logos2/helsinki_5.webp"
+},
+"helsinki/6": {
+"n": "Arcada University of Applied Sciences",
+"src": "site",
+"f": "https://www.arcada.fi/themes/custom/arcada/img/apple-touch-icon.png",
+"file": "tools/logos2/helsinki_6.webp"
+},
+"helsinki/7": {
+"n": "Aalto University",
+"q": "Q300980",
+"src": "commons",
+"f": "Aalto-yliopiston logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/helsinki_7.webp"
+},
+"munich/3": {
+"n": "Hochschule München",
+"q": "Q314089",
+"src": "commons",
+"f": "HM Logo RGB.png",
+"dm": true,
+"sim": 0.33,
+"km": 10,
+"file": "tools/logos2/munich_3.webp"
+},
+"munich/4": {
+"n": "Technical University of Munich (TUM)",
+"q": "Q157808",
+"src": "commons",
+"f": "TU Muenchen Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/munich_4.webp"
+},
+"zurich/3": {
+"n": "ZHAW (ingénierie)",
+"q": "Q2605554",
+"src": "commons",
+"f": "ZHAW Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 20,
+"file": "tools/logos2/zurich_3.webp"
+},
+"edimbourg/3": {
+"n": "University of Edinburgh",
+"src": "site",
+"f": "https://www.ed.ac.uk/themes/upstream/wpp_theme/images/favicon.ico",
+"file": "tools/logos2/edimbourg_3.webp"
+},
+"lecap/0": {
+"n": "University of Cape Town, GSB",
+"src": "site",
+"f": "https://www.gsb.uct.ac.za/favicon.ico",
+"err2": "trop petit"
+},
+"casablanca/3": {
+"n": "ISCAE",
+"src": "site",
+"f": "https://groupeiscae.ma/wp-content/uploads/2026/06/favicon-32x32-1.png",
+"err2": "trop petit"
+},
+"casablanca/4": {
+"n": "HEM Business School",
+"err2": "HTTP Error 429: Too Many Requests"
+},
+"casablanca/5": {
+"n": "ENCG Casablanca",
+"src": "site",
+"f": "https://www.encgcasa.ma/static/encg/assets/img/favicon.png",
+"file": "tools/logos2/casablanca_5.webp"
+},
+"casablanca/6": {
+"n": "École Marocaine des Sciences de l'Ingénieur (EMSI)"
+},
+"casablanca/7": {
+"n": "École Hassania des Travaux Publics (EHTP)",
+"q": "Q3577670",
+"src": "commons",
+"f": "École Hassania des Travaux Publics Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/casablanca_7.webp"
+},
+"istanbul/3": {
+"n": "Istanbul University",
+"q": "Q6065437",
+"src": "commons",
+"f": "İstanbul Tıp Fakültesi Logo.png",
+"dm": true,
+"sim": 0.5,
+"km": 4,
+"file": "tools/logos2/istanbul_3.webp"
+},
+"istanbul/4": {
+"n": "Istanbul Technical University (ITU)",
+"src": "site",
+"f": "https://www.itu.edu.tr/lib/img/itu1773.ico",
+"file": "tools/logos2/istanbul_4.webp"
+},
+"istanbul/5": {
+"n": "Bilgi University",
+"err2": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+},
+"istanbul/6": {
+"n": "Galatasaray University",
+"q": "Q1491731",
+"src": "commons",
+"f": "Galatasaray Üniversitesi.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/istanbul_6.webp"
+},
+"istanbul/7": {
+"n": "Özyeğin University",
+"q": "Q8079161",
+"src": "commons",
+"f": "Özyeğin University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/istanbul_7.webp"
+},
+"istanbul/8": {
+"n": "Istanbul Commerce University",
+"q": "Q3073363",
+"src": "commons",
+"f": "İstanbul Ticaret Üniversitesi Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/istanbul_8.webp"
+},
+"istanbul/9": {
+"n": "Yıldız Technical University",
+"src": "site",
+"f": "https://www.yildiz.edu.tr/themes/custom/ytu/favicon.ico",
+"file": "tools/logos2/istanbul_9.webp"
+},
+"istanbul/10": {
+"n": "Yeditepe University",
+"err2": "HTTP Error 403: Forbidden"
+},
+"istanbul/11": {
+"n": "Istanbul Okan University",
+"src": "site",
+"f": "https://www.okan.edu.tr/theme/img/favicon.png?v=3",
+"file": "tools/logos2/istanbul_11.webp"
+},
+"istanbul/12": {
+"n": "Maltepe University",
+"src": "site",
+"f": "https://www.maltepe.edu.tr/Content/Media/Seo/15072024122522291-maltepe-cut_0.png",
+"file": "tools/logos2/istanbul_12.webp"
+},
+"istanbul/13": {
+"n": "Istanbul Aydın University",
+"q": "Q6088582",
+"src": "commons",
+"f": "Istanbul Aydın University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 15,
+"file": "tools/logos2/istanbul_13.webp"
+},
+"dubai/2": {
+"n": "Ajman University"
+},
+"dubai/3": {
+"n": "Institute of Management Technology Dubai",
+"src": "site",
+"f": "https://www.imt.ac.ae/assets/images/fav_icon.png",
+"err2": "trop petit"
+},
+"tunis/1": {
+"n": "Mediterranean School of Business (MSB)",
+"src": "site",
+"f": "https://www.smu.tn/themes/smu/assets/images/favicon/apple-icon-180x180.png",
+"file": "tools/logos2/tunis_1.webp"
+},
+"tunis/2": {
+"n": "Université Européenne de Tunis"
+},
+"tunis/3": {
+"n": "IHET, Institut des Hautes Études de Tunis",
+"src": "site",
+"f": "https://ihet.ens.tn/wp-content/uploads/2024/10/cropped-image001-180x180.png",
+"file": "tools/logos2/tunis_3.webp"
+},
+"tunis/4": {
+"n": "Paris Dauphine-PSL Tunis",
+"src": "site",
+"f": "https://static1.dauphine.psl.eu/_assets/4ad852879daddd0ddb4f19951dc58cb9/assets/img/logo/favicon.ico",
+"file": "tools/logos2/tunis_4.webp"
+},
+"tunis/5": {
+"n": "Université Centrale de Tunis"
+},
+"tunis/6": {
+"n": "Université Libre de Tunis",
+"src": "site",
+"f": "https://bouebdelli-university.com/wp-content/uploads/2025/05/cropped-Logo-ULT-1-1-1-180x180.webp",
+"file": "tools/logos2/tunis_6.webp"
+},
+"tunis/7": {
+"n": "École Nationale d'Ingénieurs de Tunis (ENIT)",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"tunis/8": {
+"n": "INSAT (Université de Carthage)",
+"err2": "<urlopen error timed out>"
+},
+"brisbane/3": {
+"n": "Australian Catholic University, Brisbane",
+"q": "Q781371",
+"src": "commons",
+"f": "Logo AustralianCatholicUniversity.svg",
+"dm": true,
+"sim": 0.75,
+"km": 12,
+"file": "tools/logos2/brisbane_3.webp"
+},
+"kualalumpur/0": {
+"n": "Universiti Malaya",
+"src": "site",
+"f": "https://www.um.edu.my/logoum.ico",
+"err2": "trop petit"
+},
+"kualalumpur/2": {
+"n": "Sunway University",
+"src": "site",
+"f": "https://sunwayuniversity.edu.my/themes/custom/sunway/favicon.ico",
+"file": "tools/logos2/kualalumpur_2.webp"
+},
+"kualalumpur/3": {
+"n": "Universiti Kebangsaan Malaysia (UKM)"
+},
+"kualalumpur/4": {
+"n": "Heriot-Watt University Malaysia",
+"src": "site",
+"f": "https://www.hw.ac.uk/_Z8mtzw_8a4cb924-02a8-492e-99cc-cc6978e20855/static/icon/favicon-180x180.png",
+"file": "tools/logos2/kualalumpur_4.webp"
+},
+"kualalumpur/5": {
+"n": "Universiti Kuala Lumpur (UniKL)",
+"src": "site",
+"f": "https://www.unikl.edu.my/wp-content/uploads/2020/02/Untitled-design-2-300x300.png",
+"file": "tools/logos2/kualalumpur_5.webp"
+},
+"kualalumpur/6": {
+"n": "Monash University Malaysia",
+"err2": "HTTP Error 403: Forbidden"
+},
+"kualalumpur/7": {
+"n": "INCEIF University",
+"src": "site",
+"f": "https://inceif.edu.my/wp-content/uploads/2024/05/favicon-1.png",
+"err2": "trop petit"
+},
+"kualalumpur/8": {
+"n": "Universiti Putra Malaysia",
+"src": "site",
+"f": "https://www.upm.edu.my/assets/images/favicon.png",
+"err2": "trop petit"
+},
+"kualalumpur/9": {
+"n": "Asia Pacific University (APU)"
+},
+"kualalumpur/10": {
+"n": "Management and Science University",
+"src": "site",
+"f": "https://www.msu.edu.my//theme/global_assets/images/favicon_msu.png",
+"err2": "trop petit"
+},
+"kualalumpur/11": {
+"n": "Universiti Teknologi Malaysia (Kuala Lumpur)",
+"src": "site",
+"f": "https://www.utm.my/wp-content/uploads/2020/08/cropped-UTMsiteicon-180x180.png",
+"file": "tools/logos2/kualalumpur_11.webp"
+},
+"hochiminh/3": {
+"n": "Ton Duc Thang University",
+"src": "site",
+"f": "https://www.tdtu.edu.vn/sites/www/files/favicon.ico",
+"file": "tools/logos2/hochiminh_3.webp"
+},
+"hochiminh/4": {
+"n": "Hoa Sen University",
+"q": "Q1002930",
+"src": "commons",
+"f": "HSU-B-ENG.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/hochiminh_4.webp"
+},
+"hochiminh/5": {
+"n": "University of Economics and Finance (UEF)",
+"src": "site",
+"f": "https://www.uef.edu.vn/favicon.ico?201707190827",
+"err2": "trop petit"
+},
+"hochiminh/6": {
+"n": "CFVG",
+"src": "site",
+"f": "https://www.cfvg.org/themes/cfvg/images/favicon.ico",
+"err2": "trop petit"
+},
+"osaka/3": {
+"n": "Kwansei Gakuin University",
+"q": "Q1036470",
+"src": "commons",
+"f": "Kwansei Gakuin University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 16,
+"file": "tools/logos2/osaka_3.webp"
+},
+"valence/2": {
+"n": "EDEM Escuela de Empresarios",
+"src": "site",
+"f": "https://edem.eu/wp-content/uploads/2020/01/cropped-favicon_edem-1-180x180.png",
+"file": "tools/logos2/valence_2.webp"
+},
+"valence/3": {
+"n": "ESIC University, Valencia",
+"src": "site",
+"f": "https://www.esic.edu/sites/default/files/esic_favicon.png",
+"file": "tools/logos2/valence_3.webp"
+},
+"valence/4": {
+"n": "Florida Universitària",
+"src": "site",
+"f": "https://www.floridauniversitaria.es/wp-content/uploads/2022/09/favicon-newmarcha.jpg",
+"file": "tools/logos2/valence_4.webp"
+},
+"bruxelles/5": {
+"n": "UC Leuven-Limburg",
+"src": "site",
+"f": "https://www.ucll.be/themes/custom/calibr8_easytheme/bookmark-icons/android-chrome-512x512.png",
+"file": "tools/logos2/bruxelles_5.webp"
+},
+"bruxelles/6": {
+"n": "UCLouvain Saint-Louis Bruxelles",
+"q": "Q1391752",
+"src": "commons",
+"f": "UCLouvain Saint-Louis - Bruxelles.png",
+"dm": false,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/bruxelles_6.webp"
+},
+"bruxelles/7": {
+"n": "Université libre de Bruxelles (École polytechnique)",
+"q": "Q574606",
+"src": "commons",
+"f": "Université libre de Bruxelles logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/bruxelles_7.webp"
+},
+"bruxelles/8": {
+"n": "UCLouvain (École polytechnique de Louvain)",
+"q": "Q378134",
+"src": "commons",
+"f": "UCLouvain logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 27,
+"file": "tools/logos2/bruxelles_8.webp"
+},
+"bruxelles/9": {
+"n": "Vrije Universiteit Brussel (VUB)",
+"q": "Q612665",
+"src": "commons",
+"f": "Vrije Universiteit Brussel logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/bruxelles_9.webp"
+},
+"lausanne/2": {
+"n": "IMD",
+"q": "Q667972",
+"src": "commons",
+"f": "IMD logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/lausanne_2.webp"
+},
+"cracovie/3": {
+"n": "Józef Tischner European University",
+"src": "site",
+"f": "https://wse.krakow.pl/wp-content/uploads/2026/09/cropped-favicon-512-180x180.png",
+"file": "tools/logos2/cracovie_3.webp"
+},
+"shenzhen/1": {
+"n": "Peking University HSBC Business School"
+},
+"jakarta/2": {
+"n": "Universitas Pertamina",
+"src": "site",
+"f": "https://universitaspertamina.ac.id/common/images/favicon.png",
+"file": "tools/logos2/jakarta_2.webp"
+},
+"bangalore/3": {
+"n": "IBMR Business School",
+"err2": "<urlopen error [Errno -2] Name or service not known>"
+},
+"bangalore/4": {
+"n": "St Joseph's Institute of Management",
+"src": "site",
+"f": "https://www.sjim.edu.in/assets/img/SJIM_logo.png",
+"file": "tools/logos2/bangalore_4.webp"
+},
+"bangalore/5": {
+"n": "Acharya Institutes",
+"src": "site",
+"f": "https://www.acharya.ac.in/assets/img/favicon.png",
+"file": "tools/logos2/bangalore_5.webp"
+},
+"bangalore/6": {
+"n": "Presidency University",
+"src": "site",
+"f": "https://presidencyuniversity.in/assets/images/favicon.ico",
+"err2": "trop petit"
+},
+"bangalore/7": {
+"n": "Srishti Manipal Institute",
+"src": "site",
+"f": "https://srishtimanipalinstitute.in/wp-content/uploads/2024/03/Srishti-Manipal-Icon.png",
+"file": "tools/logos2/bangalore_7.webp"
+},
+"quebec/1": {
+"n": "ENAP",
+"q": "Q1339423",
+"src": "commons",
+"f": "ENAP-CABECERA.jpg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/quebec_1.webp"
+},
+"atlanta/3": {
+"n": "Oglethorpe University",
+"q": "Q4400868",
+"src": "commons",
+"f": "Oglethorpe univ textlogo.png",
+"dm": true,
+"sim": 1.0,
+"km": 15,
+"file": "tools/logos2/atlanta_3.webp"
+},
+"vilnius/0": {
+"n": "Vilnius University (VU)",
+"q": "Q658192",
+"src": "commons",
+"f": "VU-logotype.png",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/vilnius_0.webp"
+},
+"vilnius/1": {
+"n": "ISM University of Management and Economics",
+"q": "Q1626754",
+"src": "commons",
+"f": "ISM logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/vilnius_1.webp"
+},
+"vilnius/2": {
+"n": "Vilnius Gediminas Technical University (VILNIUS TECH)",
+"q": "Q123481579",
+"src": "commons",
+"f": "VILNIUS TECH FMF logo.png",
+"dm": true,
+"sim": 0,
+"km": null,
+"file": "tools/logos2/vilnius_2.webp"
+},
+"vilnius/3": {
+"n": "Mykolas Romeris University",
+"q": "Q1247342",
+"src": "commons",
+"f": "MRU-logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/vilnius_3.webp"
+},
+"vilnius/4": {
+"n": "Baltic Management Institute (BMI)",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"vilnius/5": {
+"n": "European Humanities University (EHU)",
+"q": "Q1377393",
+"src": "commons",
+"f": "Лагатып Еўрапейскага гуманітарнага ўніверсітэта.jpg",
+"dm": false,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/vilnius_5.webp"
+},
+"athenes/0": {
+"n": "Athens University of Economics and Business (AUEB)",
+"q": "Q1474656",
+"src": "commons",
+"f": "Hermes-aueblogo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/athenes_0.webp"
+},
+"athenes/1": {
+"n": "University of Piraeus",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"athenes/2": {
+"n": "National and Kapodistrian University of Athens",
+"err2": "HTTP Error 403: Forbidden"
+},
+"athenes/3": {
+"n": "National Technical University of Athens (NTUA)",
+"src": "site",
+"f": "https://www.ntua.gr/templates/jm-university/images/favicon.ico",
+"file": "tools/logos2/athenes_3.webp"
+},
+"athenes/4": {
+"n": "University of West Attica",
+"src": "site",
+"f": "https://16836c80.delivery.rocketcdn.me/wp-content/uploads/2018/11/logo-pada.png",
+"file": "tools/logos2/athenes_4.webp"
+},
+"athenes/5": {
+"n": "ALBA Graduate Business School (The American College of Greece)",
+"src": "site",
+"f": "https://www.acg.edu/wp-content/plugins/phpsword-favicon-manager/favicons/ACG_logo_800.png",
+"file": "tools/logos2/athenes_5.webp"
+},
+"hanoi/0": {
+"n": "National Economics University (NEU)"
+},
+"hanoi/1": {
+"n": "Centre Franco-Vietnamien de Formation à la Gestion (CFVG)",
+"src": "site",
+"f": "https://cfvg.org/themes/cfvg/images/favicon.ico",
+"err2": "trop petit"
+},
+"hanoi/2": {
+"n": "Foreign Trade University (FTU)",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"hanoi/3": {
+"n": "Vietnam National University, Hanoi (VNU)",
+"q": "Q1076729",
+"src": "commons",
+"f": "Vietnam National University Hanoi logo.svg",
+"dm": true,
+"sim": 0.75,
+"km": 7,
+"file": "tools/logos2/hanoi_3.webp"
+},
+"hanoi/4": {
+"n": "Hanoi University of Science and Technology (HUST)",
+"src": "site",
+"f": "https://hust.edu.vn/uploads/sys/android-icon-36x36.png",
+"err2": "trop petit"
+},
+"hanoi/5": {
+"n": "Academy of Finance",
+"err2": "HTTP Error 503: Service Unavailable"
+},
+"hanoi/6": {
+"n": "Thuongmai University",
+"src": "site",
+"f": "https://tmu.edu.vn/upload/setting/thumb_60x0/website-favicon-img-1781838594.png",
+"file": "tools/logos2/hanoi_6.webp"
+},
+"hanoi/7": {
+"n": "FPT University",
+"q": "Q610220",
+"src": "commons",
+"f": "Logo fpt university.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 34,
+"file": "tools/logos2/hanoi_7.webp"
+},
+"hanoi/8": {
+"n": "RMIT University Vietnam",
+"q": "Q7277005",
+"src": "commons",
+"f": "RMIT University Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1146,
+"file": "tools/logos2/hanoi_8.webp"
+},
+"hanoi/9": {
+"n": "VinUniversity"
+},
+"hanoi/10": {
+"n": "USTH",
+"src": "site",
+"f": "https://usth.edu.vn/wp-content/themes/caia/images/favicon.ico",
+"err2": "trop petit"
+},
+"hanoi/11": {
+"n": "Hanoi University of Civil Engineering (HUCE)",
+"src": "site",
+"f": "https://huce.edu.vn/dist/img/favicon.ico",
+"err2": "trop petit"
+},
+"hanoi/12": {
+"n": "University of Transport and Communications",
+"src": "site",
+"f": "https://utc.edu.vn/Assets/images/apple-icon-180x180.png",
+"file": "tools/logos2/hanoi_12.webp"
+},
+"sherbrooke/0": {
+"n": "Université de Sherbrooke",
+"q": "Q2579532",
+"src": "commons",
+"f": "Université de Sherbrooke (logo) (2).svg",
+"dm": true,
+"sim": 1.0,
+"km": 4,
+"file": "tools/logos2/sherbrooke_0.webp"
+},
+"sherbrooke/1": {
+"n": "Bishop's University",
+"q": "Q3094403",
+"src": "commons",
+"f": "BUathletic.jpg",
+"dm": false,
+"sim": 0.75,
+"km": null,
+"file": "tools/logos2/sherbrooke_1.webp"
+},
+"bratislava/0": {
+"n": "University of Economics in Bratislava",
+"src": "site",
+"f": "https://euba.sk/www_write/images/favicon/apple-touch-icon.png",
+"file": "tools/logos2/bratislava_0.webp"
+},
+"bratislava/1": {
+"n": "Comenius University Bratislava",
+"err2": "HTTP Error 403: Forbidden"
+},
+"riga/0": {
+"n": "University of Latvia",
+"q": "Q498407",
+"src": "commons",
+"f": "LU logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/riga_0.webp"
+},
+"riga/1": {
+"n": "RISEBA University of Applied Sciences",
+"src": "site",
+"f": "https://riseba.lv/wp-content/themes/riseba-theme/img/favicon/apple-touch-icon.png",
+"file": "tools/logos2/riga_1.webp"
+},
+"riga/2": {
+"n": "Riga Technical University (RTU)",
+"err2": "HTTP Error 403: Forbidden"
+},
+"riga/3": {
+"n": "Stockholm School of Economics in Riga",
+"src": "site",
+"f": "https://www.sseriga.edu/themes/custom/sseriga/assets/images/icon.png",
+"file": "tools/logos2/riga_3.webp"
+},
+"riga/4": {
+"n": "Turība University",
+"src": "site",
+"f": "https://www.turiba.lv/favicons/apple-touch-icon-152x152.png",
+"file": "tools/logos2/riga_4.webp"
+},
+"tallinn/0": {
+"n": "Tallinn University of Technology (TalTech)",
+"q": "Q604487",
+"src": "commons",
+"f": "Technische Universität Tallinn Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/tallinn_0.webp"
+},
+"tallinn/1": {
+"n": "Estonian Business School (EBS)"
+},
+"tallinn/2": {
+"n": "Estonian Academy of Arts",
+"q": "Q1370318",
+"src": "commons",
+"f": "Estonian Academy of Arts Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/tallinn_2.webp"
+},
+"porto/0": {
+"n": "University of Porto, Faculty of Economics (FEP)",
+"err2": "HTTP Error 403: Forbidden"
+},
+"porto/1": {
+"n": "Católica Porto Business School",
+"src": "site",
+"f": "https://www.ucp.pt/themes/custom/hydra_theme/build/public/img/apple-touch-icon.png",
+"file": "tools/logos2/porto_1.webp"
+},
+"porto/2": {
+"n": "Porto Business School"
+},
+"porto/3": {
+"n": "Polytechnic of Porto (P.PORTO)",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"porto/4": {
+"n": "Universidade do Porto (FEUP)",
+"q": "Q1422903",
+"src": "commons",
+"f": "Logoup.jpg",
+"dm": false,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/porto_4.webp"
+},
+"rotterdam/0": {
+"n": "Erasmus University Rotterdam (RSM)",
+"q": "Q5479224",
+"src": "commons",
+"f": "RSM standard logo square.png",
+"dm": true,
+"sim": 0.6,
+"km": null,
+"file": "tools/logos2/rotterdam_0.webp"
+},
+"rotterdam/1": {
+"n": "Rotterdam University of Applied Sciences",
+"src": "site",
+"f": "https://www.rotterdamuas.com/images/favicons/apple-touch-icon-180x180.png",
+"file": "tools/logos2/rotterdam_1.webp"
+},
+"rotterdam/2": {
+"n": "Inholland University of Applied Sciences",
+"q": "Q38881",
+"src": "commons",
+"f": "Official logo of Inholland University of Applied Sciences.jpg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/rotterdam_2.webp"
+},
+"rotterdam/3": {
+"n": "TU Delft",
+"q": "Q752663",
+"src": "commons",
+"f": "Zegel Technische Universiteit Delft.svg",
+"dm": true,
+"sim": 1.0,
+"km": 11,
+"file": "tools/logos2/rotterdam_3.webp"
+},
+"grenade/0": {
+"n": "Universidad de Granada",
+"src": "site",
+"f": "https://www.ugr.es/themes/custom/ugr/icon/apple-touch-icon.png",
+"file": "tools/logos2/grenade_0.webp"
+},
+"monterrey/0": {
+"n": "Tecnológico de Monterrey (EGADE Business School)",
+"src": "site",
+"f": "https://tec.mx/sites/default/files/favicon.ico",
+"file": "tools/logos2/monterrey_0.webp"
+},
+"monterrey/1": {
+"n": "Universidad de Monterrey (UDEM)",
+"q": "Q286744",
+"src": "commons",
+"f": "Universidad de Monterrey (logotipo).png",
+"dm": true,
+"sim": 1.0,
+"km": 11,
+"file": "tools/logos2/monterrey_1.webp"
+},
+"monterrey/2": {
+"n": "Universidad Regiomontana (U-ERRE)",
+"src": "site",
+"f": "https://cdn.prod.website-files.com/66672e98f3e2ec3719893714/66f59cbbd782cd0c65a795f5_u-webclip.png",
+"file": "tools/logos2/monterrey_2.webp"
+},
+"monterrey/3": {
+"n": "Tecnológico de Monterrey (campus Monterrey)",
+"src": "site",
+"f": "https://tec.mx/sites/default/files/favicon.ico",
+"file": "tools/logos2/monterrey_3.webp"
+},
+"monterrey/4": {
+"n": "Universidad Autónoma de Nuevo León (UANL)",
+"q": "Q29716",
+"src": "commons",
+"f": "Logo de la UANL.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/monterrey_4.webp"
+},
+"montevideo/0": {
+"n": "Universidad de Montevideo",
+"src": "site",
+"f": "https://um.edu.uy/sites/default/files/favicon_1.ico",
+"file": "tools/logos2/montevideo_0.webp"
+},
+"montevideo/1": {
+"n": "Universidad Católica del Uruguay",
+"q": "Q3291440",
+"src": "commons",
+"f": "UCU.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/montevideo_1.webp"
+},
+"montevideo/2": {
+"n": "Universidad ORT Uruguay",
+"src": "site",
+"f": "https://www.ort.edu.uy/innovafront/theme/si2/favicon.ico",
+"err2": "trop petit"
+},
+"montevideo/3": {
+"n": "Universidad de la República (UdelaR)",
+"src": "site",
+"f": "https://udelar.edu.uy/profiles/kadabra/themes/custom/udelar/favicon.ico",
+"err2": "trop petit"
+},
+"lappeenranta/0": {
+"n": "LUT University",
+"q": "Q1809949",
+"src": "commons",
+"f": "LUT University Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/lappeenranta_0.webp"
+},
+"lappeenranta/1": {
+"n": "Saimaa University of Applied Sciences (LAB)",
+"src": "site",
+"f": "https://lab.fi/themes/custom/lab/favicon.ico",
+"file": "tools/logos2/lappeenranta_1.webp"
+},
+"newdelhi/0": {
+"n": "Management Development Institute (MDI) Gurgaon",
+"src": "site",
+"f": "https://mdi.ac.in/resources/assets/images/mdi-favicon.png",
+"file": "tools/logos2/newdelhi_0.webp"
+},
+"newdelhi/1": {
+"n": "International Management Institute (IMI) New Delhi",
+"src": "site",
+"f": "https://www.imi.edu/images/favicon.png",
+"file": "tools/logos2/newdelhi_1.webp"
+},
+"newdelhi/2": {
+"n": "Indian Institute of Foreign Trade (IIFT)",
+"src": "site",
+"f": "https://www.iift.ac.in/assets/images/favicon.png",
+"err2": "trop petit"
+},
+"newdelhi/3": {
+"n": "Faculty of Management Studies, University of Delhi"
+},
+"newdelhi/4": {
+"n": "IILM Institute of Higher Education",
+"src": "site",
+"f": "https://iilm.edu/wp-content/uploads/2025/12/favicon.png",
+"file": "tools/logos2/newdelhi_4.webp"
+},
+"newdelhi/5": {
+"n": "Ashoka University",
+"err2": "HTTP Error 403: Forbidden"
+},
+"newdelhi/6": {
+"n": "IIT Delhi",
+"src": "site",
+"f": "https://home.iitd.ac.in/images/apple-touch-icon-144x144.png",
+"file": "tools/logos2/newdelhi_6.webp"
+},
+"nagoya/0": {
+"n": "NUCB Business School",
+"src": "site",
+"f": "https://mba.nucba.ac.jp/apple-touch-icon.png",
+"file": "tools/logos2/nagoya_0.webp"
+},
+"nagoya/1": {
+"n": "Nagoya University",
+"q": "Q1191132",
+"src": "commons",
+"f": "Nagoya University logo, type 1.svg",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/nagoya_1.webp"
+},
+"nagoya/2": {
+"n": "Nagoya Institute of Technology",
+"src": "site",
+"f": "https://www.nitech.ac.jp/assets/imgs/common/favicon.ico",
+"err2": "trop petit"
+},
+"nagoya/3": {
+"n": "Nagoya University of Foreign Studies",
+"q": "Q4284371",
+"src": "commons",
+"f": "NufsLogo.gif",
+"dm": true,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/nagoya_3.webp"
+},
+"nagoya/4": {
+"n": "Chukyo University",
+"src": "site",
+"f": "https://www.chukyo-u.ac.jp/images/apple-touch-icon.png",
+"file": "tools/logos2/nagoya_4.webp"
+},
+"gand/0": {
+"n": "Ghent University",
+"q": "Q1137665",
+"src": "commons",
+"f": "Universiteit Gent logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/gand_0.webp"
+},
+"gand/1": {
+"n": "Vlerick Business School",
+"q": "Q1853320",
+"src": "commons",
+"f": "Vlerick Business School Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/gand_1.webp"
+},
+"gand/2": {
+"n": "HOGENT",
+"q": "Q1313163",
+"src": "commons",
+"f": "Nieuw logo Hogent 2018.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/gand_2.webp"
+},
+"gand/3": {
+"n": "Artevelde University of Applied Sciences",
+"src": "site",
+"f": "https://www.arteveldehogeschool.be/themes/custom/calibr8_easytheme/bookmark-icons/apple-touch-icon.png",
+"file": "tools/logos2/gand_3.webp"
+},
+"linkoping/0": {
+"n": "Linköping University",
+"q": "Q782600",
+"src": "commons",
+"f": "Linkoping University Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/linkoping_0.webp"
+},
+"pampelune/0": {
+"n": "Universidad de Navarra",
+"q": "Q926068",
+"src": "commons",
+"f": "Logotipo Universidad de Navarra negro sobre blanco-SVG.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/pampelune_0.webp"
+},
+"pampelune/1": {
+"n": "Universidad Pública de Navarra",
+"q": "Q3179598",
+"src": "commons",
+"f": "Lgotipo UPNA.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/pampelune_1.webp"
+},
+"cologne/0": {
+"n": "University of Cologne",
+"q": "Q54096",
+"src": "commons",
+"f": "Siegel Uni Köln (grau).svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/cologne_0.webp"
+},
+"cologne/1": {
+"n": "Cologne Business School",
+"q": "Q1110267",
+"src": "commons",
+"f": "Logo CBS International Business School.png",
+"dm": false,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/cologne_1.webp"
+},
+"cologne/2": {
+"n": "International School of Management (ISM) Cologne",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+},
+"cologne/3": {
+"n": "TH Köln",
+"q": "Q54166",
+"src": "commons",
+"f": "TH Koeln Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/cologne_3.webp"
+},
+"valparaiso/0": {
+"n": "Pontificia Universidad Católica de Valparaíso (PUCV)",
+"src": "site",
+"f": "https://www.pucv.cl/favicon.ico",
+"err2": "trop petit"
+},
+"valparaiso/1": {
+"n": "Universidad Adolfo Ibáñez (campus Viña del Mar)",
+"q": "Q611995",
+"src": "commons",
+"f": "Escude de la Universidad Adolfo Ibañez.png",
+"dm": true,
+"sim": 1.0,
+"km": 113,
+"file": "tools/logos2/valparaiso_1.webp"
+},
+"valparaiso/2": {
+"n": "Universidad de Valparaíso",
+"q": "Q1546014",
+"src": "commons",
+"f": "Logo Universidad de Valparaíso 2023.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/valparaiso_2.webp"
+},
+"valparaiso/3": {
+"n": "Universidad Viña del Mar",
+"src": "site",
+"f": "https://www.uvm.cl/apple-touch-icon.png",
+"file": "tools/logos2/valparaiso_3.webp"
+},
+"valparaiso/4": {
+"n": "Universidad Técnica Federico Santa María (UTFSM)",
+"q": "Q457793",
+"src": "commons",
+"f": "Logo UTFSM.png",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/valparaiso_4.webp"
+},
+"puebla/0": {
+"n": "Universidad de las Américas Puebla (UDLAP)",
+"q": "Q1514597",
+"src": "commons",
+"f": "EscudoUDLAP.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/puebla_0.webp"
+},
+"puebla/1": {
+"n": "Benemérita Universidad Autónoma de Puebla (BUAP)",
+"src": "site",
+"f": "https://www.buap.mx/sites/all/themes/omega/omega/apple-touch-icon-precomposed-144x144.png",
+"file": "tools/logos2/puebla_1.webp"
+},
+"puebla/2": {
+"n": "Universidad Popular Autónoma del Estado de Puebla (UPAEP)",
+"src": "site",
+"f": "https://upaep.mx/favicon.ico",
+"err2": "trop petit"
+},
+"puebla/3": {
+"n": "Universidad Anáhuac Puebla",
+"src": "site",
+"f": "https://www.anahuac.mx/puebla/themes/anahuac/images/favicon.ico",
+"file": "tools/logos2/puebla_3.webp"
+},
+"puebla/4": {
+"n": "Universidad Iberoamericana Puebla"
+},
+"maastricht/0": {
+"n": "Maastricht University (School of Business and Economics)",
+"q": "Q1137652",
+"src": "commons",
+"f": "Logo UniMaastricht.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/maastricht_0.webp"
+},
+"maastricht/1": {
+"n": "Zuyd University of Applied Sciences",
+"src": "site",
+"f": "https://www.zuyd.nl/themes/custom/zuyd/favicon/apple-touch-icon.png",
+"file": "tools/logos2/maastricht_1.webp"
+},
+"maastricht/2": {
+"n": "Maastricht University",
+"q": "Q1137652",
+"src": "commons",
+"f": "Logo UniMaastricht.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/maastricht_2.webp"
+},
+"liege/0": {
+"n": "HEC Liège (Université de Liège)",
+"q": "Q3124820",
+"src": "commons",
+"f": "HEC-Liège logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/liege_0.webp"
+},
+"liege/1": {
+"n": "Haute École de la Province de Liège",
+"src": "site",
+"f": "https://www.hepl.be/themes/custom/hepl/favicon.ico",
+"err2": "trop petit"
+},
+"liege/2": {
+"n": "Université de Liège",
+"q": "Q1334582",
+"src": "commons",
+"f": "University of Liège logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/liege_2.webp"
+},
+"bucarest/0": {
+"n": "Bucharest University of Economic Studies (ASE)",
+"src": "site",
+"f": "https://ase.ro/app/themes/ase/public/images/favicon/apple-touch-icon.png",
+"file": "tools/logos2/bucarest_0.webp"
+},
+"bucarest/1": {
+"n": "University Politehnica of Bucharest",
+"src": "site",
+"f": "https://upb.ro/wp-content/uploads/2016/11/favicon.png",
+"file": "tools/logos2/bucarest_1.webp"
+},
+"bucarest/2": {
+"n": "University of Bucharest",
+"q": "Q608338",
+"src": "commons",
+"f": "Logo Universitatea din București.png",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/bucarest_2.webp"
+},
+"bucarest/3": {
+"n": "Romanian-American University",
+"src": "site",
+"f": "https://www.rau.ro/wp-content/uploads/Favicon.png",
+"err2": "trop petit"
+},
+"zagreb/0": {
+"n": "University of Zagreb, Faculty of Economics and Business",
+"src": "site",
+"f": "https://www.efzg.unizg.hr/favicons/apple-touch-icon.png",
+"file": "tools/logos2/zagreb_0.webp"
+},
+"zagreb/1": {
+"n": "Zagreb School of Economics and Management (ZSEM)",
+"q": "Q3514601",
+"src": "commons",
+"f": "Zagreb School of Economics and Management Logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/zagreb_1.webp"
+},
+"zagreb/2": {
+"n": "Baltazar University of Applied Sciences",
+"src": "site",
+"f": "https://www.bak.hr/wp-content/uploads/2023/07/cropped-Baltazar-logo-shadow-180x180.png",
+"file": "tools/logos2/zagreb_2.webp"
+},
+"zagreb/3": {
+"n": "University of Zagreb",
+"src": "site",
+"f": "https://www.unizg.hr/fileadmin/cms/templates/favicon.ico",
+"err2": "trop petit"
+},
+"mayence/0": {
+"n": "Johannes Gutenberg University Mainz",
+"q": "Q161982",
+"src": "commons",
+"f": "Johannes Gutenberg-Universität Mainz logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/mayence_0.webp"
+},
+"mayence/1": {
+"n": "Hochschule Mainz",
+"q": "Q459724",
+"src": "commons",
+"f": "Logo Hochschule Mainz.svg",
+"dm": true,
+"sim": 0.33,
+"km": 2,
+"file": "tools/logos2/mayence_1.webp"
+},
+"mayence/2": {
+"n": "Hochschule RheinMain (Wiesbaden Business School)",
+"q": "Q542415",
+"src": "commons",
+"f": "Logo-Hochschule-RheinMain.svg",
+"dm": true,
+"sim": 0.2,
+"km": 10,
+"file": "tools/logos2/mayence_2.webp"
+},
+"mayence/3": {
+"n": "EBS Universität",
+"q": "Q316272",
+"src": "commons",
+"f": "EBS Universität für Wirtschaft und Recht Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 14,
+"file": "tools/logos2/mayence_3.webp"
+},
+"francfort/0": {
+"n": "Goethe University Frankfurt",
+"q": "Q50662",
+"src": "commons",
+"f": "Logo-Goethe-University-Frankfurt-am-Main.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/francfort_0.webp"
+},
+"francfort/1": {
+"n": "Frankfurt University of Applied Sciences",
+"q": "Q812648",
+"src": "commons",
+"f": "Logo-fu@2x.png",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/francfort_1.webp"
+},
+"francfort/2": {
+"n": "Frankfurt School of Finance & Management",
+"q": "Q1444899",
+"src": "commons",
+"f": "Frankfurt School of Finance & Management Official Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/francfort_2.webp"
+},
+"francfort/3": {
+"n": "TU Darmstadt",
+"src": "site",
+"f": "https://www.tu-darmstadt.de/media/resources/images_1/favicon_80x80.png",
+"file": "tools/logos2/francfort_3.webp"
+},
+"groningue/0": {
+"n": "University of Groningen (Faculty of Economics and Business)",
+"src": "site",
+"f": "https://www.rug.nl/_definition/shared/images/favicons/apple-touch-icon-152x152.png",
+"file": "tools/logos2/groningue_0.webp"
+},
+"groningue/1": {
+"n": "Hanze University of Applied Sciences",
+"src": "site",
+"f": "https://www.hanze.nl/webfiles/1796296467373/static/default/favicon/apple-touch-icon-1024x1024.png",
+"file": "tools/logos2/groningue_1.webp"
+},
+"groningue/2": {
+"n": "University of Groningen",
+"src": "site",
+"f": "https://www.rug.nl/_definition/shared/images/favicons/apple-touch-icon-152x152.png",
+"file": "tools/logos2/groningue_2.webp"
+},
+"odense/0": {
+"n": "University of Southern Denmark (SDU)",
+"src": "site",
+"f": "https://www.sdu.dk/resources/images/sdu/icon152.png",
+"file": "tools/logos2/odense_0.webp"
+},
+"odense/1": {
+"n": "Lillebaelt Academy of Professional Higher Education",
+"src": "site",
+"f": "https://www.eal.dk/apple-icon-180x180.png",
+"file": "tools/logos2/odense_1.webp"
+},
+"turku/0": {
+"n": "University of Turku (Turku School of Economics)",
+"err2": "HTTP Error 503: Service Temporarily Unavailable"
+},
+"turku/1": {
+"n": "Åbo Akademi University",
+"q": "Q917874",
+"src": "commons",
+"f": "Åbo Akademi logo (English).svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/turku_1.webp"
+},
+"venise/0": {
+"n": "Università Ca' Foscari Venezia (Venice School of Management)",
+"q": "Q1546906",
+"src": "commons",
+"f": "Logo Università Ca' Foscari Venezia.svg",
+"dm": true,
+"sim": 0.75,
+"km": 0,
+"file": "tools/logos2/venise_0.webp"
+},
+"curitiba/0": {
+"n": "Pontifícia Universidade Católica do Paraná (PUCPR)",
+"q": "Q1131088",
+"src": "commons",
+"f": "PUCPRbrasão.png",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/curitiba_0.webp"
+},
+"curitiba/1": {
+"n": "Universidade Federal do Paraná (UFPR)",
+"q": "Q1232831",
+"src": "commons",
+"f": "Logo oficial da UFPR (fundo branco).svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/curitiba_1.webp"
+},
+"curitiba/2": {
+"n": "Universidade Positivo",
+"err2": "HTTP Error 403: Forbidden"
+},
+"curitiba/3": {
+"n": "Universidade Tecnológica Federal do Paraná (UTFPR)",
+"q": "Q1131055",
+"src": "commons",
+"f": "Utfpr.gif",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/curitiba_3.webp"
+},
+"cali/0": {
+"n": "Universidad Icesi",
+"q": "Q5969511",
+"src": "commons",
+"f": "Logo universidad icesi.svg",
+"dm": true,
+"sim": 1.0,
+"km": 12,
+"file": "tools/logos2/cali_0.webp"
+},
+"cali/1": {
+"n": "Pontificia Universidad Javeriana Cali",
+"src": "site",
+"f": "https://www.javerianacali.edu.co/sites/default/files/favicon_0.ico",
+"file": "tools/logos2/cali_1.webp"
+},
+"sofia/0": {
+"n": "Sofia University St. Kliment Ohridski",
+"src": "site",
+"f": "https://www.uni-sofia.bg/extension/ezwebin/design/ezwebin/images/favicon.ico",
+"file": "tools/logos2/sofia_0.webp"
+},
+"sofia/1": {
+"n": "University of National and World Economy (UNWE)",
+"q": "Q1029504",
+"src": "commons",
+"f": "Logo UNWE Sofia.png",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/sofia_1.webp"
+},
+"sofia/2": {
+"n": "Technical University of Sofia",
+"q": "Q2303775",
+"src": "commons",
+"f": "Tu-sofia-logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/sofia_2.webp"
+},
+"sofia/3": {
+"n": "New Bulgarian University",
+"q": "Q370968",
+"src": "commons",
+"f": "NBUBG-logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/sofia_3.webp"
+},
+"sofia/4": {
+"n": "ESFAM (Faculté de management francophone)"
+},
+"bilbao/0": {
+"n": "Universidad de Deusto (Deusto Business School)",
+"err2": "HTTP Error 403: Forbidden"
+},
+"bilbao/1": {
+"n": "Universidad del País Vasco (UPV/EHU)",
+"q": "Q1232428",
+"src": "commons",
+"f": "EHU logoa - letra gabe.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/bilbao_1.webp"
+},
+"ljubljana/0": {
+"n": "University of Ljubljana, School of Economics and Business",
+"src": "site",
+"f": "https://www.ef.uni-lj.si/_resources/themes/ef/images/favicon/apple-touch-icon.png?m=1724612321",
+"file": "tools/logos2/ljubljana_0.webp"
+},
+"ljubljana/1": {
+"n": "GEA College",
+"src": "site",
+"f": "https://gea-college.si/wp-content/themes/gea-college/assets/images/favicon-96x96.png",
+"file": "tools/logos2/ljubljana_1.webp"
+},
+"ljubljana/2": {
+"n": "University of Ljubljana",
+"src": "site",
+"f": "https://www.uni-lj.si/_resources/themes/uni/images/favicon/apple-touch-icon.png?m=1709547504",
+"file": "tools/logos2/ljubljana_2.webp"
+},
+"innsbruck/0": {
+"n": "MCI Management Center Innsbruck",
+"q": "Q684775",
+"src": "commons",
+"f": "Management Center Innsbruck Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/innsbruck_0.webp"
+},
+"innsbruck/1": {
+"n": "University of Innsbruck",
+"q": "Q875788",
+"src": "commons",
+"f": "LFU unilog.gif",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/innsbruck_1.webp"
+},
+"bochum/0": {
+"n": "Hochschule Bochum",
+"q": "Q1622078",
+"src": "commons",
+"f": "Hochschule Bochum Logo 2007.svg",
+"dm": true,
+"sim": 0.2,
+"km": 5,
+"file": "tools/logos2/bochum_0.webp"
+},
+"bochum/1": {
+"n": "International School of Management (ISM)",
+"q": "Q1665159",
+"src": "commons",
+"f": "ISM logo monochrome.png",
+"dm": false,
+"sim": 1.0,
+"km": 13,
+"file": "tools/logos2/bochum_1.webp"
+},
+"bochum/2": {
+"n": "Fachhochschule Dortmund",
+"q": "Q1324675",
+"src": "commons",
+"f": "FH Dortmund-logo.svg",
+"dm": true,
+"sim": 0.2,
+"km": 17,
+"file": "tools/logos2/bochum_2.webp"
+},
+"cork/0": {
+"n": "University College Cork (UCC)",
+"src": "site",
+"f": "https://www.ucc.ie/en/media/2017siteassets/favicon/apple-touch-icon.png",
+"file": "tools/logos2/cork_0.webp"
+},
+"cork/1": {
+"n": "Munster Technological University (ex Cork Institute of Technology)",
+"src": "site",
+"f": "https://www.mtu.ie/media/mtu-website/site-assets/favicon/apple-touch-icon.png",
+"file": "tools/logos2/cork_1.webp"
+},
+"munster/0": {
+"n": "University of Münster (School of Business and Economics)",
+"q": "Q168426",
+"src": "commons",
+"f": "Logo Universität Münster.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/munster_0.webp"
+},
+"munster/1": {
+"n": "FH Münster (Münster School of Business)",
+"q": "Q554425",
+"src": "commons",
+"f": "Logo of Fachhochschule Münster.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/munster_1.webp"
+},
+"glasgow/0": {
+"n": "University of Strathclyde (Strathclyde Business School)",
+"q": "Q16258750",
+"src": "commons",
+"f": "StrathEng.jpg",
+"dm": true,
+"sim": 0.5,
+"km": null,
+"file": "tools/logos2/glasgow_0.webp"
+},
+"glasgow/1": {
+"n": "University of Glasgow (Adam Smith Business School)",
+"src": "site",
+"f": "https://www.gla.ac.uk/3t4/img/hd_hi.png",
+"file": "tools/logos2/glasgow_1.webp"
+},
+"glasgow/2": {
+"n": "Glasgow Caledonian University",
+"q": "Q1353139",
+"src": "commons",
+"f": "GCUlogo 251px.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/glasgow_2.webp"
+},
+"glasgow/3": {
+"n": "University of the West of Scotland",
+"q": "Q1296153",
+"src": "commons",
+"f": "University of the West of Scotland Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 14,
+"file": "tools/logos2/glasgow_3.webp"
+},
+"glasgow/4": {
+"n": "University of Strathclyde",
+"q": "Q16258750",
+"src": "commons",
+"f": "StrathEng.jpg",
+"dm": true,
+"sim": 0.5,
+"km": null,
+"file": "tools/logos2/glasgow_4.webp"
+},
+"limerick/0": {
+"n": "University of Limerick (Kemmy Business School)",
+"src": "site",
+"f": "https://www.ul.ie/themes/custom/ul_lite/assets/favicon.ico",
+"file": "tools/logos2/limerick_0.webp"
+},
+"limerick/1": {
+"n": "Technological University of the Shannon (TUS)",
+"src": "site",
+"f": "https://tus.ie/app/themes/app-theme/assets/main/fav/apple-touch-icon.png",
+"file": "tools/logos2/limerick_1.webp"
+},
+"limerick/2": {
+"n": "University of Limerick",
+"src": "site",
+"f": "https://www.ul.ie/themes/custom/ul_lite/assets/favicon.ico",
+"file": "tools/logos2/limerick_2.webp"
+},
+"bergen/0": {
+"n": "NHH Norwegian School of Economics",
+"src": "site",
+"f": "https://www.nhh.no/apple-touch-icon.png",
+"file": "tools/logos2/bergen_0.webp"
+},
+"oulu/0": {
+"n": "University of Oulu (Oulu Business School)",
+"src": "site",
+"f": "https://www.oulu.fi/sites/default/files/favicons/apple-touch-icon.png",
+"file": "tools/logos2/oulu_0.webp"
+},
+"oulu/1": {
+"n": "Oulu University of Applied Sciences",
+"src": "site",
+"f": "https://oamk.fi/wp-content/uploads/2023/12/cropped-oamk-ikoni-180x180.jpg",
+"file": "tools/logos2/oulu_1.webp"
+},
+"guadalajara/0": {
+"n": "ITESO, Universidad Jesuita de Guadalajara",
+"src": "site",
+"f": "https://www.iteso.mx/o/ITESO/images/favicon.ico",
+"err2": "trop petit"
+},
+"guadalajara/1": {
+"n": "Universidad de Guadalajara",
+"src": "site",
+"f": "https://www.udg.mx/sites/default/files/favicon.ico",
+"err2": "trop petit"
+},
+"guadalajara/2": {
+"n": "Tecnológico de Monterrey, Campus Guadalajara",
+"src": "site",
+"f": "https://tec.mx/sites/default/files/favicon.ico",
+"file": "tools/logos2/guadalajara_2.webp"
+},
+"guadalajara/3": {
+"n": "Universidad Panamericana",
+"q": "Q947259",
+"src": "commons",
+"f": "Universidad Panamericana Logo Dorado.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 458,
+"file": "tools/logos2/guadalajara_3.webp"
+},
+"taichung/0": {
+"n": "Tunghai University",
+"q": "Q707948",
+"src": "commons",
+"f": "東海大學標準字.png",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/taichung_0.webp"
+},
+"taichung/1": {
+"n": "Feng Chia University",
+"src": "site",
+"f": "https://www.fcu.edu.tw/wp-content/themes/project-theme/src/img/ico/apple-icon-180x180.png",
+"file": "tools/logos2/taichung_1.webp"
+},
+"taichung/2": {
+"n": "National Chung Hsing University",
+"src": "site",
+"f": "https://www.nchu.edu.tw/favicon.ico",
+"file": "tools/logos2/taichung_2.webp"
+},
+"taichung/3": {
+"n": "Providence University",
+"src": "site",
+"f": "https://www.pu.edu.tw/var/file/0/1000/msys_1000_5150459_40816.ico",
+"file": "tools/logos2/taichung_3.webp"
+},
+"taichung/4": {
+"n": "National Taichung University of Education",
+"src": "site",
+"f": "https://www.ntcu.edu.tw/img/favicon.png",
+"err2": "trop petit"
+},
+"rabat/0": {
+"n": "Rabat Business School (Université Internationale de Rabat)",
+"src": "site",
+"f": "https://rbs.uir.ac.ma/wp-content/uploads/2023/07/cropped-icon-rbs-site-180x180.jpg",
+"file": "tools/logos2/rabat_0.webp"
+},
+"rabat/1": {
+"n": "Université Mohammed VI Polytechnique (UM6P)",
+"q": "Q61931430",
+"src": "commons",
+"f": "UM6P-Université-Mohamed-VI-polytechnique.png",
+"dm": true,
+"sim": 1.0,
+"km": 225,
+"file": "tools/logos2/rabat_1.webp"
+},
+"rabat/2": {
+"n": "École Mohammadia d'Ingénieurs (EMI)",
+"q": "Q3577687",
+"src": "commons",
+"f": "EMILogo.gif",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/rabat_2.webp"
+},
+"daejeon/0": {
+"n": "KAIST",
+"q": "Q39949",
+"src": "commons",
+"f": "KAIST logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/daejeon_0.webp"
+},
+"daejeon/1": {
+"n": "SolBridge International School of Business (Woosong University)"
+},
+"daejeon/2": {
+"n": "Chungnam National University",
+"src": "site",
+"f": "https://plus.cnu.ac.kr/favicon.ico?ver=20220726",
+"err2": "trop petit"
+},
+"malaga/0": {
+"n": "Universidad de Málaga",
+"q": "Q958650",
+"src": "commons",
+"f": "Universidad de Málaga.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/malaga_0.webp"
+},
+"halifax/0": {
+"n": "Dalhousie University (Rowe School of Business)",
+"q": "Q579321",
+"src": "commons",
+"f": "Dalhousie University Wordmark 2014.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/halifax_0.webp"
+},
+"halifax/1": {
+"n": "Saint Mary's University (Sobey School of Business)",
+"q": "Q2212977",
+"src": "commons",
+"f": "St mary univ halifax textlogo.png",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/halifax_1.webp"
+},
+"hambourg/0": {
+"n": "Universität Hamburg",
+"q": "Q156725",
+"src": "commons",
+"f": "UHH Universität Hamburg Logo mit Schrift 2010 Farbe CMYK.svg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/hambourg_0.webp"
+},
+"hambourg/1": {
+"n": "Kühne Logistics University (KLU)",
+"q": "Q1683524",
+"src": "commons",
+"f": "Kuehne Logistics University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/hambourg_1.webp"
+},
+"hambourg/2": {
+"n": "EBC Hochschule",
+"q": "Q1262310",
+"src": "commons",
+"f": "Ebc-hochschule-logo.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/hambourg_2.webp"
+},
+"hambourg/3": {
+"n": "TU Hamburg",
+"q": "Q1060",
+"src": "commons",
+"f": "Technische Universität Hamburg (TUHH) logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 10,
+"file": "tools/logos2/hambourg_3.webp"
+},
+"anvers/0": {
+"n": "University of Antwerp (Faculty of Business and Economics)",
+"q": "Q175241",
+"src": "commons",
+"f": "Universiteit Antwerpen nieuw logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/anvers_0.webp"
+},
+"anvers/1": {
+"n": "Karel de Grote Hogeschool",
+"q": "Q1991003",
+"src": "commons",
+"f": "Kdg-university-of-applied-sciences-and-arts-logo.svg",
+"dm": true,
+"sim": 0.4,
+"km": null,
+"file": "tools/logos2/anvers_1.webp"
+},
+"anvers/2": {
+"n": "Thomas More",
+"src": "site",
+"f": "https://www.thomasmore.be/themes/custom/tm/assets/images/favicon/favicon.ico",
+"file": "tools/logos2/anvers_2.webp"
+},
+"anvers/3": {
+"n": "AP Hogeschool Antwerpen",
+"q": "Q13430595",
+"src": "commons",
+"f": "Logo Artesis Plantijn Hogeschool Antwerpen.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/anvers_3.webp"
+},
+"saintgall/0": {
+"n": "University of St. Gallen (HSG)",
+"q": "Q673354",
+"src": "commons",
+"f": "HSG Logo DE RGB.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/saintgall_0.webp"
+},
+"saintgall/1": {
+"n": "OST, Eastern Switzerland University of Applied Sciences",
+"src": "site",
+"f": "https://www.ost.ch/_assets/Icons/Favicon/apple-touch-icon.png",
+"file": "tools/logos2/saintgall_1.webp"
+},
+"nuremberg/0": {
+"n": "FAU Erlangen-Nürnberg (School of Business, Economics and Society)",
+"q": "Q40025",
+"src": "commons",
+"f": "Friedrich-Alexander-Universität Erlangen-Nürnberg logo.svg",
+"dm": true,
+"sim": 0.5,
+"km": 17,
+"file": "tools/logos2/nuremberg_0.webp"
+},
+"nuremberg/1": {
+"n": "Technische Hochschule Nürnberg Georg Simon Ohm",
+"q": "Q1503440",
+"src": "commons",
+"f": "Technische Hochschule Nürnberg Georg Simon Ohm logo.svg",
+"dm": true,
+"sim": 0.71,
+"km": null,
+"file": "tools/logos2/nuremberg_1.webp"
+},
+"nuremberg/2": {
+"n": "FAU Erlangen-Nürnberg (ingénierie)",
+"q": "Q40025",
+"src": "commons",
+"f": "Friedrich-Alexander-Universität Erlangen-Nürnberg logo.svg",
+"dm": true,
+"sim": 0.5,
+"km": 17,
+"file": "tools/logos2/nuremberg_2.webp"
+},
+"tilburg/0": {
+"n": "Tilburg University (Tilburg School of Economics and Management)",
+"q": "Q595668",
+"src": "commons",
+"f": "Tilburg University logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/tilburg_0.webp"
+},
+"tilburg/1": {
+"n": "Fontys University of Applied Sciences",
+"src": "site",
+"f": "https://fontys.nl/static/design/FA845701-BD71-466E-9B3D-38580DFAD5B4-fsm/rel/icon/android-chrome-512x512.png?random=D6D6",
+"file": "tools/logos2/tilburg_1.webp"
+},
+"tilburg/2": {
+"n": "Avans University of Applied Sciences",
+"q": "Q2643409",
+"src": "commons",
+"f": "Avans Hogeschool Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 20,
+"file": "tools/logos2/tilburg_2.webp"
+},
+"tilburg/3": {
+"n": "Breda University of Applied Sciences",
+"err2": "HTTP Error 403: Forbidden"
+},
+"sheffield/0": {
+"n": "Sheffield Hallam University (Sheffield Business School)",
+"q": "Q1752117",
+"src": "commons",
+"f": "Sheffield Hallam University logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/sheffield_0.webp"
+},
+"sheffield/1": {
+"n": "University of Sheffield",
+"q": "Q823917",
+"src": "commons",
+"f": "Shield of the University of Sheffield.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/sheffield_1.webp"
+},
+"salamanque/0": {
+"n": "Universidad de Salamanca",
+"q": "Q308963",
+"src": "commons",
+"f": "Logotipo Universidad de Salamanca.svg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/salamanque_0.webp"
+},
+"iasi/0": {
+"n": "Alexandru Ioan Cuza University of Iași",
+"src": "site",
+"f": "https://www.uaic.ro/wp-content/uploads/2013/12/cropped-siteidentityuaic-180x180.jpg",
+"file": "tools/logos2/iasi_0.webp"
+},
+"kozhikode/0": {
+"n": "Indian Institute of Management Kozhikode (IIM K)"
+},
+"vallendar/0": {
+"n": "WHU, Otto Beisheim School of Management",
+"q": "Q316595",
+"src": "commons",
+"f": "WHU Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/vallendar_0.webp"
+},
+"vallendar/1": {
+"n": "Hochschule Koblenz",
+"q": "Q1622117",
+"src": "commons",
+"f": "Hochschule Koblenz.gif",
+"dm": true,
+"sim": 0.2,
+"km": 8,
+"file": "tools/logos2/vallendar_1.webp"
+},
+"kaohsiung/0": {
+"n": "National Sun Yat-sen University (NSYSU)",
+"src": "site",
+"f": "https://www.nsysu.edu.tw/var/file/0/1000/img/84/touch-icon-iphone-retina.png",
+"file": "tools/logos2/kaohsiung_0.webp"
+},
+"kaohsiung/1": {
+"n": "National Kaohsiung University of Science and Technology (NKUST)",
+"src": "site",
+"f": "https://www.nkust.edu.tw/var/file/0/1000/msys_1000_5641621_64001.ico",
+"err2": "trop petit"
+},
+"kaohsiung/2": {
+"n": "I-Shou University",
+"src": "site",
+"f": "https://www.isu.edu.tw/favicon.ico",
+"err2": "trop petit"
+},
+"kaohsiung/3": {
+"n": "Wenzao Ursuline University of Languages",
+"src": "site",
+"f": "https://b002.wzu.edu.tw/assets/page/images/favicon.ico",
+"file": "tools/logos2/kaohsiung_3.webp"
+},
+"canton/0": {
+"n": "Sun Yat-sen University (Lingnan College)",
+"q": "Q178972",
+"src": "commons",
+"f": "National Sun Yat-sen University Canton.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/canton_0.webp"
+},
+"canton/1": {
+"n": "South China University of Technology (School of Business Administration)",
+"err2": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+},
+"canton/2": {
+"n": "Guangdong University of Foreign Studies",
+"src": "site",
+"f": "https://www.gdufs.edu.cn/images/app-icon72x72@2x.png",
+"file": "tools/logos2/canton_2.webp"
+},
+"wuhan/0": {
+"n": "Wuhan University (Economics and Management School)"
+},
+"wuhan/1": {
+"n": "Huazhong University of Science and Technology (HUST)"
+},
+"wuhan/2": {
+"n": "Zhongnan University of Economics and Law"
+},
+"wuhan/3": {
+"n": "Wuhan University of Technology",
+"err2": "<urlopen error timed out>"
+},
+"wuhan/4": {
+"n": "Wuchang Institute of Technology",
+"src": "site",
+"f": "https://www.wit.edu.cn/images/log.png",
+"file": "tools/logos2/wuhan_4.webp"
+},
+"perth/0": {
+"n": "University of Western Australia (UWA)",
+"src": "site",
+"f": "https://www.uwa.edu.au/_assets/favicon512.png",
+"file": "tools/logos2/perth_0.webp"
+},
+"perth/1": {
+"n": "Curtin University (Curtin Business School)",
+"q": "Q1145497",
+"src": "commons",
+"f": "CurtinUni Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/perth_1.webp"
+},
+"perth/2": {
+"n": "Edith Cowan University",
+"src": "site",
+"f": "https://www.ecu.edu.au/__data/assets/image/0008/1024694/favicon-64x64.png",
+"file": "tools/logos2/perth_2.webp"
+},
+"perth/3": {
+"n": "Curtin University",
+"q": "Q1145497",
+"src": "commons",
+"f": "CurtinUni Logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 7,
+"file": "tools/logos2/perth_3.webp"
+},
+"canberra/0": {
+"n": "Australian National University (ANU)",
+"src": "site",
+"f": "https://d1zkbwgd2iyy9p.cloudfront.net/themes/custom/webstyle/favicon.ico",
+"file": "tools/logos2/canberra_0.webp"
+},
+"canberra/1": {
+"n": "University of Canberra",
+"q": "Q1640648",
+"src": "commons",
+"f": "Logo der University of Canberra.svg",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/canberra_1.webp"
+},
+"jyvaskyla/0": {
+"n": "University of Jyväskylä (School of Business and Economics)",
+"src": "site",
+"f": "https://www.jyu.fi/themes/custom/jyu/images/icons/favicons/apple-touch-icon.png",
+"file": "tools/logos2/jyvaskyla_0.webp"
+},
+"jyvaskyla/1": {
+"n": "JAMK University of Applied Sciences"
+},
+"jyvaskyla/2": {
+"n": "University of Jyväskylä",
+"src": "site",
+"f": "https://www.jyu.fi/themes/custom/jyu/images/icons/favicons/apple-touch-icon.png",
+"file": "tools/logos2/jyvaskyla_2.webp"
+},
+"vaasa/0": {
+"n": "University of Vaasa",
+"src": "site",
+"f": "https://www.uwasa.fi/themes/custom/univaasa/images/uwasa.ico",
+"file": "tools/logos2/vaasa_0.webp"
+},
+"vaasa/1": {
+"n": "Hanken School of Economics (campus de Vaasa)",
+"src": "site",
+"f": "https://www.hanken.fi/themes/custom/hanken_bootstrap/favicon.ico",
+"file": "tools/logos2/vaasa_1.webp"
+},
+"sanjose/0": {
+"n": "ULACIT",
+"err2": "HTTP Error 403: Forbidden"
+},
+"sanjose/1": {
+"n": "Universidad de Costa Rica",
+"q": "Q1305486",
+"src": "commons",
+"f": "Logo de la Universidad de Costa Rica.svg",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/sanjose_1.webp"
+},
+"sanjose/2": {
+"n": "Lead University",
+"err2": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
+},
+"macao/0": {
+"n": "University of Macau (Faculty of Business Administration)",
+"q": "Q1563050",
+"src": "commons",
+"f": "University of Macau logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 8,
+"file": "tools/logos2/macao_0.webp"
+},
+"macao/1": {
+"n": "Macau University of Science and Technology",
+"src": "site",
+"f": "https://www.must.edu.mo/must/image/favicon.ico",
+"err2": "trop petit"
+},
+"nicosie/0": {
+"n": "University of Cyprus",
+"q": "Q1520608",
+"src": "commons",
+"f": "University of Cyprus.svg",
+"dm": true,
+"sim": 1.0,
+"km": 3,
+"file": "tools/logos2/nicosie_0.webp"
+},
+"nicosie/1": {
+"n": "University of Nicosia",
+"q": "Q338645",
+"src": "commons",
+"f": "University of Nicosia (logo).svg",
+"dm": true,
+"sim": 1.0,
+"km": 6,
+"file": "tools/logos2/nicosie_1.webp"
+},
+"nicosie/2": {
+"n": "European University Cyprus",
+"q": "Q1377090",
+"src": "commons",
+"f": "Euc-logo-en.png",
+"dm": true,
+"sim": 1.0,
+"km": 5,
+"file": "tools/logos2/nicosie_2.webp"
+},
+"nicosie/3": {
+"n": "Frederick University",
+"err2": "HTTP Error 503: Service Unavailable"
+},
+"nicosie/4": {
+"n": "CDA College"
+},
+"birmingham/0": {
+"n": "University of Birmingham (Birmingham Business School)",
+"src": "site",
+"f": "https://www.birmingham.ac.uk/_s1t51Q_0fc9f59e-14dd-42b8-8c9f-763ca07e1552/static/img/icons/favicon-512x512.png",
+"file": "tools/logos2/birmingham_0.webp"
+},
+"birmingham/1": {
+"n": "Aston University (Aston Business School)",
+"q": "Q750066",
+"src": "commons",
+"f": "Aston University Logo.png",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/birmingham_1.webp"
+},
+"birmingham/2": {
+"n": "Birmingham City University",
+"src": "site",
+"f": "https://bcucdn.azureedge.net/cdl/v1.5/favicons/apple-touch-icon-152x152.png",
+"file": "tools/logos2/birmingham_2.webp"
+},
+"birmingham/3": {
+"n": "University of Birmingham",
+"src": "site",
+"f": "https://www.birmingham.ac.uk/_s1t51Q_0fc9f59e-14dd-42b8-8c9f-763ca07e1552/static/img/icons/favicon-512x512.png",
+"file": "tools/logos2/birmingham_3.webp"
+},
+"leipzig/0": {
+"n": "HHL Leipzig Graduate School of Management",
+"src": "site",
+"f": "https://www.hhl.de/app/uploads/2018/10/New-Project-1.png",
+"file": "tools/logos2/leipzig_0.webp"
+},
+"leipzig/1": {
+"n": "Universität Leipzig",
+"q": "Q154804",
+"src": "commons",
+"f": "Universität Leipzig logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/leipzig_1.webp"
+},
+"lund/0": {
+"n": "Lund University (School of Economics and Management)",
+"q": "Q218506",
+"src": "commons",
+"f": "Logotyp Lunds universitet (vit).png",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/lund_0.webp"
+},
+"lund/1": {
+"n": "Lund University (LTH)",
+"q": "Q218506",
+"src": "commons",
+"f": "Logotyp Lunds universitet (vit).png",
+"dm": false,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos2/lund_1.webp"
+},
+"trondheim/0": {
+"n": "NTNU (Norwegian University of Science and Technology)",
+"q": "Q314536",
+"src": "commons",
+"f": "NTNU-logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/trondheim_0.webp"
+},
+"graz/0": {
+"n": "Universität Graz",
+"q": "Q622683",
+"src": "commons",
+"f": "Universität Graz logo.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/graz_0.webp"
+},
+"graz/1": {
+"n": "FH Joanneum",
+"q": "Q1388308",
+"src": "commons",
+"f": "Logo FHJ rgb.jpg",
+"dm": true,
+"sim": 1.0,
+"km": 2,
+"file": "tools/logos2/graz_1.webp"
+},
+"graz/2": {
+"n": "TU Graz",
+"q": "Q689775",
+"src": "commons",
+"f": "TU Graz.svg",
+"dm": true,
+"sim": 1.0,
+"km": 1,
+"file": "tools/logos2/graz_2.webp"
+},
+"poznan/0": {
+"n": "Poznań University of Economics and Business",
+"src": "site",
+"f": "https://ue.poznan.pl/wp-content/themes/uep-2022/assets/favicons/apple-touch-icon.png",
+"file": "tools/logos2/poznan_0.webp"
+},
+"poznan/1": {
+"n": "Poznań University of Technology",
+"src": "site",
+"f": "https://put.poznan.pl/sites/default/files/pp_logo.png",
+"file": "tools/logos2/poznan_1.webp"
+},
+"newcastle/0": {
+"n": "Newcastle University (Business School)"
+},
+"newcastle/1": {
+"n": "Northumbria University (Newcastle Business School)",
+"src": "site",
+"f": "https://www.northumbria.ac.uk/favicon.ico",
+"err2": "trop petit"
+},
+"S/IAE_AIX": {
+"n": "IAE Aix-Marseille"
+},
+"S/IAE_BORD": {
+"n": "IAE Bordeaux"
+},
+"S/IAE_CAEN": {
+"n": "IAE Caen"
+},
+"S/IAE_CLE": {
+"n": "IAE Clermont"
+},
+"S/IAE_DIJO": {
+"n": "IAE Dijon"
+},
+"S/IAE_GREN": {
+"n": "IAE Grenoble"
+},
+"S/IAE_LR": {
+"n": "IAE La Rochelle"
+},
+"S/IAE_LILL": {
+"n": "IAE Lille",
+"q": "Q3151898",
+"src": "commons",
+"f": "IAE VERSION1 RVB.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_IAE_LILL.webp"
+},
+"S/IAE_LYO": {
+"n": "IAE Lyon"
+},
+"S/IAE_METZ": {
+"n": "IAE Metz"
+},
+"S/IAE_MONT": {
+"n": "IAE Montpellier"
+},
+"S/IAE_NANC": {
+"n": "IAE Nancy"
+},
+"S/IAE_NANT": {
+"n": "IAE Nantes"
+},
+"S/IAE_NICE": {
+"n": "IAE Nice",
+"q": "Q3151895",
+"src": "commons",
+"f": "Logo IAE Nice.gif",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_IAE_NICE.webp"
+},
+"S/IAE_ORLA": {
+"n": "IAE Orléans"
+},
+"S/IAE_PE": {
+"n": "IAE Paris-Est",
+"q": "Q3151883",
+"src": "commons",
+"f": "Logo-english.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_IAE_PE.webp"
+},
+"S/IAE_PS": {
+"n": "IAE Paris-Sorbonne",
+"q": "Q3151899",
+"src": "commons",
+"f": "Logo IAE Paris Sorbonne 2026.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_IAE_PS.webp"
+},
+"S/IAE_PAU": {
+"n": "IAE Pau-Bayonne"
+},
+"S/IAE_PERP": {
+"n": "IAE Perpignan"
+},
+"S/IAE_POIT": {
+"n": "IAE Poitiers"
+},
+"S/IAE_RENN": {
+"n": "IAE Rennes"
+},
+"S/IAE_ROU": {
+"n": "IAE Rouen"
+},
+"S/IAE_STE": {
+"n": "IAE Saint-Étienne"
+},
+"S/IAE_SMB": {
+"n": "IAE Savoie Mont-Blanc"
+},
+"S/IAE_TOU": {
+"n": "IAE Tours"
+},
+"S/IAE_VALE": {
+"n": "IAE Valenciennes"
+},
+"S/IAE_VER": {
+"n": "IAE Versailles"
+},
+"S/IAE_BRES": {
+"n": "IAE Brest"
+},
+"S/IAE_BRET": {
+"n": "IAE Bretagne Sud"
+},
+"S/DAUPH": {
+"n": "Paris-Dauphine",
+"q": "Q1546437",
+"src": "commons",
+"f": "Dauphine logo 2019 - Bleu.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_DAUPH.webp"
+},
+"S/PONTS": {
+"n": "École des Ponts",
+"q": "Q273523",
+"src": "commons",
+"f": "Logo de l'Ecole des Ponts ParisTech (avec bordure).svg",
+"dm": false,
+"sim": 0.67,
+"km": null,
+"file": "tools/logos2/S_PONTS.webp"
+},
+"S/ECM": {
+"n": "Centrale Méditerranée",
+"q": "Q273454",
+"src": "commons",
+"f": "Logo ECM BLEU rect 2018.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ECM.webp"
+},
+"S/EPITA": {
+"n": "EPITA"
+},
+"S/IPSA": {
+"n": "IPSA"
+},
+"S/ECAM": {
+"n": "ECAM LaSalle",
+"q": "Q3577727",
+"src": "commons",
+"f": "ECAM LaSalle.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ECAM.webp"
+},
+"S/ESILV": {
+"n": "ESILV",
+"q": "Q3578408",
+"src": "commons",
+"f": "Logo esilv png blanc.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ESILV.webp"
+},
+"S/TPT": {
+"n": "Télécom Paris"
+},
+"S/UTC": {
+"n": "UTC Compiègne"
+},
+"S/ENSTA": {
+"n": "ENSTA",
+"q": "Q838454",
+"src": "commons",
+"f": "Logo ENSTA Paris.jpg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ENSTA.webp"
+},
+"S/X": {
+"n": "Polytechnique (X)",
+"q": "Q273626",
+"src": "commons",
+"f": "École polytechnique signature.svg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_X.webp"
+},
+"S/ECLI": {
+"n": "Centrale Lille",
+"q": "Q273461",
+"src": "commons",
+"f": "Logo École Centrale de Lille.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ECLI.webp"
+},
+"S/CS": {
+"n": "CentraleSupélec",
+"q": "Q19203245",
+"src": "commons",
+"f": "Ecole Centrale Supelec logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_CS.webp"
+},
+"S/ESTP": {
+"n": "ESTP",
+"q": "Q273483",
+"src": "commons",
+"f": "ESTP Logo.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ESTP.webp"
+},
+"S/ISAE": {
+"n": "ISAE-Supaero"
+},
+"S/ECL": {
+"n": "Centrale Lyon"
+},
+"S/ECN": {
+"n": "Centrale Nantes"
+},
+"S/MINES": {
+"n": "Mines Paris",
+"q": "Q1189954",
+"src": "commons",
+"f": "Logo Mines Paris - PSL.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_MINES.webp"
+},
+"S/INSAT": {
+"n": "INSA Toulouse",
+"q": "Q858979",
+"src": "commons",
+"f": "Logo INSAToulouse-RVB.jpg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_INSAT.webp"
+},
+"S/INSAR": {
+"n": "INSA Rennes",
+"q": "Q1934614",
+"src": "commons",
+"f": "Insa-rennes-logo.svg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_INSAR.webp"
+},
+"S/INSACVL": {
+"n": "INSA Centre Val de Loire"
+},
+"S/UTT": {
+"n": "UTT Troyes"
+},
+"S/UTBM": {
+"n": "UTBM"
+},
+"S/EPF": {
+"n": "EPF"
+},
+"S/JUNIA": {
+"n": "Junia"
+},
+"S/ISEP": {
+"n": "ISEP",
+"q": "Q3152860",
+"src": "commons",
+"f": "Isep-logo.png",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ISEP.webp"
+},
+"S/ESTACA": {
+"n": "ESTACA",
+"q": "Q3578506",
+"src": "commons",
+"f": "ESTACA, Ecole d'ingénieurs.jpg",
+"dm": false,
+"sim": 1.0,
+"km": null,
+"file": "tools/logos2/S_ESTACA.webp"
+}
+}
