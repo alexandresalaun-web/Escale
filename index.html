@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-RDYDM4I5BHz9XcAvQRCTzNZHKzRHJb4lGjzV4y0Tqmc=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-T+rKl6mKs7GBoUDXiM4QWB1FMdZ6CXqwcMTotE4JcTk=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -26,6 +26,13 @@
 <link rel="preload" href="fonts/archivo-l.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope-l.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Archivo;font-style:normal;font-display:swap;font-weight:500 900;font-stretch:100% 125%;src:url(fonts/archivo-l.woff2) format('woff2');unicode-range:U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2039,U+20AC,U+2212}@font-face{font-family:Archivo;font-style:normal;font-display:swap;font-weight:500 900;font-stretch:100% 125%;src:url(fonts/archivo-x.woff2) format('woff2');unicode-range:U+0101,U+0105,U+010C-010D,U+0110-0111,U+011B,U+011F,U+012B,U+0130,U+0141-0142,U+0144,U+014D,U+0151,U+0159-015B,U+015F-0161,U+0169,U+017B,U+017D-017E,U+01A1,U+20A9}@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/manrope-l.woff2) format('woff2');unicode-range:U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026,U+2039,U+20AC,U+2212}@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/manrope-x.woff2) format('woff2');unicode-range:U+0101,U+0105,U+010C-010D,U+0110-0111,U+011B,U+011F,U+012B,U+0130,U+0141-0142,U+0144,U+014D,U+0151,U+0159-015B,U+015F-0161,U+0169,U+017B,U+017D-017E,U+01A1,U+20A9}#srch{transition:opacity .2s ease,visibility .2s}body.hs-on #srch{opacity:0;visibility:hidden;pointer-events:none}
+.udd{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
+.udd small{width:100%;font-size:12px;font-weight:800;color:light-dark(#0b7a55,#5ee0a8)}
+.udd i{font-style:normal;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:light-dark(#e3f6ee,rgba(94,224,168,.16));color:light-dark(#0b5c41,#b8f3d9)}
+.udd i em{font-style:normal;font-weight:600;opacity:.75}
+.udd i.me{background:light-dark(#0b7a55,#2bb886);color:#fff}
+.ddn{margin:0 0 14px;padding:12px 14px;border-radius:14px;background:light-dark(#e3f6ee,rgba(94,224,168,.12));color:light-dark(#0b4a35,#cdeee0);font-size:14px;line-height:1.45}
+.ddn b{color:light-dark(#0b5c41,#7fe9bb)}
 </style>
 <style>[hidden]{display:none!important}
 /* VOICE everyday travel and study, airy and sure of itself, like an airline's best product page
@@ -2776,11 +2783,11 @@ const POP=["lisbonne","barcelone","seoul","montreal","berlin","tokyo","madrid","
 const F={max:1800,reg:"",clim:"",pvt:false,direct:false,en:false,part:true,sort:"pop"};
 const thumbs={};
 function renderCards(){
- const SCH=window.__school;let L=C.filter(c=>(!F.part||!SCH||!window.__npart||window.__npart(c,SCH)>0)&&rangeOf(c)[0]<=F.max&&(!F.reg||c.reg===F.reg)&&(!F.clim||climCat(c)===F.clim)&&(!F.pvt||c.pvt)&&(!F.direct||c.direct)&&(!F.en||c.en)&&(!F.fav||(window.__favs&&window.__favs().has(c.id))));
+ const SCH=window.__school;let L=C.filter(c=>(!F.part||!SCH||!window.__npart||window.__npart(c,SCH)>0)&&rangeOf(c)[0]<=F.max&&(!F.reg||c.reg===F.reg)&&(!F.clim||climCat(c)===F.clim)&&(!F.pvt||c.pvt)&&(!F.direct||c.direct)&&(!F.en||c.en)&&(!F.fav||(window.__favs&&window.__favs().has(c.id)))&&(!F.dd||(window.__dd&&window.__dd(c,SCH))));
  L.sort(F.sort==="sun"?(a,b)=>(b.sunny??b.sun)-(a.sunny??a.sun):F.sort==="time"?(a,b)=>a.h-b.h:F.sort==="fly"?(a,b)=>a.fly[0]-b.fly[0]:F.sort==="pop"?(a,b)=>PR(a.id)-PR(b.id)||total(a)-total(b):(a,b)=>total(a)-total(b));
  const more=window.__more;window.__more=false;const lim=more?(window.__lim||12):12;window.__lim=lim;
  const cd=$("cards");if(!more){cd.classList.remove("flip");void cd.offsetWidth;cd.classList.add("flip")}
- $("count").textContent=L.length+(L.length>1?" destinations":" destination")+(F.fav?" en favoris":"")+(SCH&&F.part&&ECON[SCH]?" partenaires de "+ECON[SCH]:"");
+ $("count").textContent=L.length+(L.length>1?" destinations":" destination")+(F.fav?" en favoris":"")+(F.dd?" en double diplôme":"")+(SCH&&F.part&&ECON[SCH]?(F.dd?" avec ":" partenaires de ")+ECON[SCH]:"");
  $("cards").innerHTML=L.length?L.slice(0,lim).map(c=>cardHTML(c)).join(""):`<div class="empty">${F.fav?"Pas encore de favori. Ouvre une fiche et touche le cœur pour garder une ville ici.":"Aucune destination ne correspond. Monte le budget ou enlève un filtre."}</div>`;
  const rest=L.length-lim;$("cmore").innerHTML=rest>0?`<button type="button" class="cmorebtn">Voir ${Math.min(12,rest)} destination${Math.min(12,rest)>1?"s":""} de plus<small>${rest} restante${rest>1?"s":""}</small></button>`:"";
 }
@@ -3134,7 +3141,7 @@ const QZ=[
  {k:"lang",q:"Côté langue, tu veux…",o:[["en","Que l’anglais suffise"],["es","Pratiquer l’espagnol"],["fr","Rester en français"],["any","Peu importe"]]},
  {k:"far",q:"Partir loin, ça te tente ?",o:[["near","Pas plus de 3 h d’avion"],["mid","Quelques heures, ça va"],["far","Le bout du monde"],["any","Peu importe"]]},
  {k:"vibe",q:"Ta ville idéale ressemble à…",o:[["big","Une mégapole qui ne dort jamais"],["stud","Une ville étudiante à taille humaine"],["sea","Une ville au bord de la mer"],["any","Peu importe"]]},
- {k:"plus",q:"Le petit plus qui compte ?",o:[["stud","Une vraie vie étudiante"],["uni","Une école bien classée"],["tour","Une ville touristique à découvrir"],["safe","Me sentir en sécurité"],["pvt","Pouvoir rester bosser après (PVT)"],["cheap","Des sorties pas chères"],["any","Peu importe"]]},
+ {k:"plus",q:"Le petit plus qui compte ?",o:[["stud","Une vraie vie étudiante"],["uni","Une école bien classée"],["tour","Une ville touristique à découvrir"],["safe","Me sentir en sécurité"],["pvt","Pouvoir rester bosser après (PVT)"],["cheap","Des sorties pas chères"],["dd","Un double diplôme"],["any","Peu importe"]]},
  {k:"ecole",q:"Ton école ?",sub:"Pour ne garder que les villes où elle a des partenaires."}
 ];
 const VT={"shanghai":"b","taipei":"b","seoul":"b","tokyo":"b","singapour":"bm","melbourne":"bum","montreal":"bu","dublin":"u","lisbonne":"bum","berlin":"b","barcelone":"bm","mexico":"b","pekin":"b","hongkong":"bm","hsinchu":"u","bangkok":"b","sydney":"bm","vancouver":"bm","newyork":"b","buenosaires":"b","londres":"b","amsterdam":"b","copenhague":"b","milan":"b","toronto":"b","sanfrancisco":"bm","losangeles":"bm","boston":"bu","chicago":"b","santiago":"b","saopaulo":"b","rio":"bm","bogota":"b","lima":"bm","madrid":"b","seville":"u","rome":"b","vienne":"b","prague":"u","budapest":"b","varsovie":"b","stockholm":"b","helsinki":"","munich":"b","zurich":"","edimbourg":"u","lecap":"bm","casablanca":"bm","istanbul":"bm","dubai":"bm","doha":"bm","nairobi":"b","tunis":"m","brisbane":"b","auckland":"m","kualalumpur":"b","hochiminh":"b","osaka":"b","ottawa":"u","turin":"u","valence":"um","bruxelles":"","lausanne":"u","oslo":"","bologne":"u","cracovie":"u","kyoto":"u","shenzhen":"bm","manille":"b","jakarta":"b","bangalore":"b","quebec":"u","atlanta":"b","vilnius":"u","athenes":"bm","hanoi":"b","sherbrooke":"u","bratislava":"u","riga":"u","tallinn":"u","porto":"um","rotterdam":"u","grenade":"u","monterrey":"b","montevideo":"m","lappeenranta":"u","newdelhi":"b","nagoya":"b","gand":"u","linkoping":"u","pampelune":"u","cologne":"u","valparaiso":"um","puebla":"u","maastricht":"u","liege":"u","bucarest":"b","zagreb":"u","mayence":"u","francfort":"","groningue":"u","odense":"u","turku":"u","venise":"um","curitiba":"","cali":"","sofia":"","bilbao":"m","ljubljana":"u","innsbruck":"u","bochum":"u","cork":"u","munster":"u","glasgow":"u","limerick":"u","bergen":"u","oulu":"u","guadalajara":"b","taichung":"","rabat":"m","daejeon":"u","malaga":"m","halifax":"um","hambourg":"b","anvers":"","saintgall":"u","nuremberg":"","tilburg":"u","sheffield":"u","salamanque":"u","iasi":"u","kozhikode":"m","vallendar":"u","kaohsiung":"m","canton":"b","wuhan":"b","perth":"bm","canberra":"u","jyvaskyla":"u","vaasa":"u","sanjose":"","macao":"m","nicosie":"","birmingham":"","leipzig":"u","lund":"u","trondheim":"u","graz":"u","poznan":"u","newcastle":"u"};
@@ -3151,11 +3158,11 @@ function sc(c,a){const r=[];let s=0,w=0;const add=(k,v,why)=>{s+=W[k]*v;w+=W[k];
  if(a.lang&&a.lang!=="any"){const L=c.lang;let v=1,why="";if(a.lang==="en"){v=c.en?1:/anglais/i.test(L)?.5:0;why="L’anglais suffit"}else if(a.lang==="es"){v=/^Espagnol/.test(L)?1:0;why="On y parle espagnol"}else if(a.lang==="fr"){v=/[Ff]rançais/.test(L)?1:0;why="On y parle français"}add("lang",v,why)}
  if(a.far&&a.far!=="any"){const h=c.h;let v=a.far==="near"?(h<=3?1:h<=4.5?.4:0):a.far==="mid"?(h>3&&h<=9?1:h<=3?.5:.4):(h>=10?1:h>=7?.5:0);add("far",v,fmtH(h)+" de vol depuis Paris")}
  if(a.vibe&&a.vibe!=="any"){const tg=VT[c.id];let v=tg!==undefined?(tg.includes({big:"b",stud:"u",sea:"m"}[a.vibe])?1:0):(RX[a.vibe].test(txt)?1:0);add("vibe",v,{big:"Grande ville qui bouge",stud:"Ville étudiante",sea:"La mer pas loin"}[a.vibe])}
- if(a.plus&&a.plus!=="any"){let v=0,why="";if(a.plus==="safe"){v=/^Très faible/.test(c.safety)?1:/^Faible/.test(c.safety)?.6:0;why="Très sûr"}else if(a.plus==="pvt"){v=c.pvt?1:0;why="PVT possible après"}else if(a.plus==="cheap"){v=c.resto<=12?1:c.resto<=18?.6:.2;why="Resto vers "+c.resto+" €"}else if(a.plus==="stud"){const tg=VT[c.id]||"";v=tg.includes("u")?1:/étudiant|Erasmus/i.test(c.vibe+" "+((c.life||{}).comm||""))?.6:.15;why="Vraie vie étudiante"}else if(a.plus==="tour"){v=TOUR.has(c.id)?1:.15;why="Ville très touristique"}else if(a.plus==="uni"){const bu=bestUni(c),b=bu?bu.r:99999;v=b<=20?1:b<=50?.93:b<=100?.86:b<=200?.75:b<=400?.55:b<=800?.3:0;why=bu?bu.n+" : "+rkWhy(bu.n):""}add("plus",v,why)}
+ if(a.plus&&a.plus!=="any"){let v=0,why="";if(a.plus==="safe"){v=/^Très faible/.test(c.safety)?1:/^Faible/.test(c.safety)?.6:0;why="Très sûr"}else if(a.plus==="pvt"){v=c.pvt?1:0;why="PVT possible après"}else if(a.plus==="cheap"){v=c.resto<=12?1:c.resto<=18?.6:.2;why="Resto vers "+c.resto+" €"}else if(a.plus==="stud"){const tg=VT[c.id]||"";v=tg.includes("u")?1:/étudiant|Erasmus/i.test(c.vibe+" "+((c.life||{}).comm||""))?.6:.15;why="Vraie vie étudiante"}else if(a.plus==="tour"){v=TOUR.has(c.id)?1:.15;why="Ville très touristique"}else if(a.plus==="dd"){const s=a.ecole,dd=window.__dd;v=dd&&s&&dd(c,s)?1:dd&&dd(c)?(s?.35:1):0;why=s&&dd&&dd(c,s)?"Double diplôme avec ton école":"Double diplôme possible"}else if(a.plus==="uni"){const bu=bestUni(c),b=bu?bu.r:99999;v=b<=20?1:b<=50?.93:b<=100?.86:b<=200?.75:b<=400?.55:b<=800?.3:0;why=bu?bu.n+" : "+rkWhy(bu.n):""}add("plus",v,why)}
  const pop=POP.indexOf(c.id);s+=pop<0?0:(1-pop/POP.length)*.04*(w||1);
  return {c,p:Math.round(Math.min(.98,s/(w||1))*100),r:r.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).slice(0,3)}}
 function bestUni(c){let b=null;c.unis.forEach((u,i)=>{const r=rkBest(u[0]);if(r&&(!b||r[0]<b.r))b={i,n:u[0],r:r[0]}});return b}
-{const _rfq=renderFiche;renderFiche=function(c){_rfq(c);const g=window.__goUni;if(g&&g.city===c.id){window.__goUni=null;setTimeout(()=>{try{setTab("unis")}catch(_){}const li=document.querySelector('#fUnis li[data-i="'+g.i+'"]');if(li){li.scrollIntoView({block:"center",behavior:"smooth"});li.classList.add("qz-flash");setTimeout(()=>li.classList.remove("qz-flash"),2600)}},350)}}}
+window.__goUniRun=()=>{const g=window.__goUni;if(!g||!sel||g.city!==sel.id)return;window.__goUni=null;setTimeout(()=>{try{setTab("unis")}catch(_){}const li=document.querySelector('#fUnis li[data-i="'+g.i+'"]');if(li){li.scrollIntoView({block:"center",behavior:"smooth"});li.classList.add("qz-flash");setTimeout(()=>li.classList.remove("qz-flash"),2600)}},350)};{const _rfq=renderFiche;renderFiche=function(c){_rfq(c);window.__goUniRun()}}
 const el=document.getElementById("quiz");if(el){
  let step=0,ans={};const body=el.querySelector(".qz-b");
  const resPhoto=c=>`img/${c.id}.jpg`;
@@ -3171,7 +3178,7 @@ const el=document.getElementById("quiz");if(el){
  let top=[];
  function res(){const S=ans.ecole,np=c=>S&&window.__npart?window.__npart(c,S):0;let all=C.map(c=>{const r=sc(c,ans);r.part=np(c)>0;return r}).sort((a,b)=>b.p-a.p);if(S)all=[...all.filter(x=>x.part),...all.filter(x=>!x.part)];top=all.slice(0,3);for(let i=1;i<top.length;i++)top[i].p=Math.min(top[i].p,top[i-1].p-1);const [a,...o]=top;if(S){try{localStorage.setItem("escale-school",S)}catch(_){}}
   body.innerHTML=`<p class="qz-k">Ta ville idéale</p><div class="qz-win"><div class="qz-ph" style="background-image:url(${resPhoto(a.c)})"></div><div class="qz-wt"><span class="qz-pc num">${a.p} % compatible</span><h3>${esc(a.c.city)}<small>${esc(a.c.country)}</small></h3><ul>${a.r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${S?(a.part?`<p class="qz-pt ok">Partenaire de ${esc(ECON[S])}</p>`:`<p class="qz-pt">Pas encore de partenaire connu de ${esc(ECON[S])} ici, demande à ton service international</p>`):""}<div class="qz-act">${(()=>{const bu=bestUni(a.c);return ans.plus==="uni"&&bu?`<a class="btn qz-u" href="#${a.c.id}" data-u="${bu.i}">Voir ${esc(bu.n)}</a>`:""})()}<a class="btn" href="#${a.c.id}">Voir la fiche</a><button type="button" class="btn qz-sh">Partager mon résultat</button></div></div></div><p class="qz-k">Tu pourrais aussi aimer</p><div class="qz-alt">${o.map(x=>`<a href="#${x.c.id}"><span class="qz-ph" style="background-image:url(${resPhoto(x.c)})"></span><b>${esc(x.c.city)}${S&&x.part?`<small>Partenaire</small>`:""}</b><span class="num">${x.p} %</span></a>`).join("")}</div><button type="button" class="qz-re">Refaire le test</button>`;
-  {const g=body.querySelector(".qz-u");if(g)g.onclick=()=>{window.__goUni={city:a.c.id,i:+g.dataset.u}}}body.querySelector(".qz-re").onclick=()=>{step=0;ans={};q()};body.querySelector(".qz-sh").onclick=share;
+  {const g=body.querySelector(".qz-u");if(g)g.onclick=()=>{window.__goUni={city:a.c.id,i:+g.dataset.u};setTimeout(()=>window.__goUniRun(),500)}}body.querySelector(".qz-re").onclick=()=>{step=0;ans={};q()};body.querySelector(".qz-sh").onclick=share;
   el.scrollIntoView({block:"start"});if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"/quiz/resultat/"+a.c.id,event:true})}
  async function card(){const a=top[0],cv=document.createElement("canvas");cv.width=1080;cv.height=1920;const x=cv.getContext("2d");
   x.fillStyle="#0b1433";x.fillRect(0,0,1080,1920);
@@ -3367,6 +3374,80 @@ function upd(){const on=sel&&S.has(sel.id);if(fb){fb.innerHTML=HEART+`<span>${on
 const _rf4=renderFiche;renderFiche=function(c){_rf4(c);upd()};upd();
 /* petit cœur sur les cartes */
 {const _ch2=cardHTML;cardHTML=function(c){const h=_ch2(c);return S.has(c.id)?h.replace('<span class="thumb">','<span class="thumb"><span class="cfav" aria-label="Dans tes favoris">'+HEART+'</span>'):h}}
+}
+
+/* doubles diplômes, d'après les listes publiées par les écoles (vérifié en décembre 2026) */
+{
+const DD={
+ santiago:{"Universidad del Desarrollo":[["RSB","M"]]},
+ shanghai:{"Tongji University, SEM":[["RSB","M"],["KEDGE","M"],["KEDGE","B"],["IESEG","M"],["NEOMA","M"],["emlyon","M"]],"China Europe International Business School (CEIBS)":[["emlyon","M"],["SKEMA","M"]]},
+ nagoya:{"NUCB Business School":[["RSB","M"],["NEOMA","M"],["emlyon","M"]]},
+ hsinchu:{"NYCU":[["RSB","M"]],"National Tsing Hua University":[["NEOMA","M"]]},
+ limerick:{"University of Limerick (Kemmy Business School)":[["RSB","M"],["NEOMA","M"]],"University of Limerick":[["KEDGE","B"]]},
+ berlin:{"Berlin School of Economics and Law (HWR)":[["RSB","M"]]},
+ zurich:{"ZHAW School of Management":[["RSB","M"]]},
+ bogota:{"Universidad de La Sabana":[["RSB","B"]],"Universidad del Rosario":[["IESEG","B"]]},
+ rabat:{"Rabat Business School (Université Internationale de Rabat)":[["RSB","B"],["NEOMA","M"]]},
+ helsinki:{"Metropolia Business School":[["RSB","B"]]},
+ munster:{"FH Münster (Münster School of Business)":[["RSB","B"]]},
+ barcelone:{"IQS School of Management (Ramon Llull)":[["RSB","B"]]},
+ vilnius:{"ISM University of Management and Economics":[["KEDGE","M"]]},
+ quebec:{"Université Laval":[["KEDGE","M"]]},
+ hongkong:{"Hong Kong Baptist University":[["KEDGE","M"],["emlyon","M"]]},
+ taipei:{"Fu Jen Catholic University":[["KEDGE","M"]],"National Chengchi University":[["IESEG","M"],["emlyon","M"]],"National Taipei University (NTPU)":[["NEOMA","M"]],"Chang Gung University":[["NEOMA","M"]]},
+ bangalore:{"Indian Institute of Management Bangalore":[["KEDGE","M"]]},
+ vaasa:{"University of Vaasa":[["KEDGE","M"],["IESEG","M"]]},
+ porto:{"University of Porto, Faculty of Economics (FEP)":[["KEDGE","M"]],"Católica Porto Business School":[["NEOMA","M"]]},
+ birmingham:{"University of Birmingham (Birmingham Business School)":[["KEDGE","M"]],"Aston University (Aston Business School)":[["KEDGE","M"],["emlyon","M"]]},
+ kaohsiung:{"National Sun Yat-sen University (NSYSU)":[["KEDGE","M"],["NEOMA","M"]]},
+ brisbane:{"University of Queensland":[["KEDGE","M"],["ESSEC","M"]],"Queensland University of Technology (QUT)":[["IESEG","M"]]},
+ hanoi:{"Centre Franco-Vietnamien de Formation à la Gestion (CFVG)":[["KEDGE","M"],["IESEG","M"],["NEOMA","M"]]},
+ hochiminh:{"CFVG":[["IESEG","M"],["NEOMA","M"]]},
+ valence:{"Universitat de València":[["KEDGE","B"]],"Universitat Politècnica de València":[["IESEG","B"]]},
+ montreal:{"HEC Montréal":[["IESEG","M"],["emlyon","M"]]},
+ tokyo:{"Rikkyo University":[["IESEG","M"],["NEOMA","M"]],"Keio University":[["ESSEC","M"]]},
+ milan:{"LIUC Università Cattaneo":[["IESEG","M"]],"Università Bocconi":[["ESSEC","M"]],"Politecnico di Milano":[["NEOMA","M"]]},
+ lima:{"ESAN":[["IESEG","M"],["NEOMA","M"]]},
+ monterrey:{"Tecnológico de Monterrey (EGADE Business School)":[["ESSEC","M"]]},
+ pekin:{"Peking University, Guanghua":[["ESSEC","M"]]},
+ singapour:{"NTU Singapore":[["ESSEC","M"]]},
+ seoul:{"Seoul National University":[["ESSEC","M"]]},
+ kualalumpur:{"INCEIF University":[["NEOMA","M"]]},
+ puebla:{"Universidad de las Américas Puebla (UDLAP)":[["NEOMA","M"]]},
+ newyork:{"Columbia University":[["NEOMA","M"]],"Stevens Institute of Technology":[["emlyon","M"]]},
+ bologne:{"Università di Bologna, campus de Forlì":[["NEOMA","M"]]},
+ innsbruck:{"MCI Management Center Innsbruck":[["NEOMA","M"]]},
+ ljubljana:{"University of Ljubljana, School of Economics and Business":[["NEOMA","M"]]},
+ dublin:{"Dublin City University (DCU)":[["NEOMA","M"]]},
+ vallendar:{"WHU, Otto Beisheim School of Management":[["emlyon","M"]]},
+ bangkok:{"Asian Institute of Technology (AIT)":[["emlyon","M"]]}
+};
+const LV={M:"master",B:"bachelor"};
+const ddOf=(c,n)=>(DD[c.id]||{})[n]||[];
+window.__ddOf=ddOf;
+/* un double diplôme suppose un accord : on complète la liste des partenaires */
+for(const c of C)c.unis.forEach((u,i)=>{const L=ddOf(c,u[0]);if(!L.length)return;const k=c.id+"/"+i;PART[k]=[...new Set([...(PART[k]||[]),...L.map(x=>x[0])])]});
+/* villes où un double diplôme existe (avec ton école si tu en as choisi une) */
+window.__dd=(c,s)=>c.unis.some(u=>ddOf(c,u[0]).some(x=>!s||x[0]===s));
+/* sur la fiche : mention sous chaque université concernée */
+window.__deco=()=>deco(sel);
+function deco(c){if(!c)return;
+ const me=window.__school;let n=0;
+ document.querySelectorAll("#fUnis li[data-i]").forEach(li=>{const u=c.unis[+li.dataset.i];if(!u)return;const L=ddOf(c,u[0]);if(!L.length)return;n++;
+  const box=li.firstElementChild;if(!box||box.querySelector(".udd"))return;
+  const s=[...L].sort((a,b)=>(b[0]===me)-(a[0]===me));
+  box.insertAdjacentHTML("beforeend",`<span class="udd"><small>Double diplôme possible avec</small>${s.map(x=>`<i class="${x[0]===me?"me":""}">${esc(ECON[x[0]]||x[0])} <em>${LV[x[1]]}</em></i>`).join("")}</span>`);
+  li.classList.add("isdd")});
+ const ul=$("fUnis");let nt=document.getElementById("ddNote");
+ if(n){if(!nt){nt=document.createElement("p");nt.id="ddNote";nt.className="ddn";ul.parentNode.insertBefore(nt,ul)}
+  nt.innerHTML=`<b>${n>1?n+" universités proposent":"Une université propose"} un double diplôme ici.</b> D'après les listes publiées par les écoles (Rennes SB, KEDGE, IÉSEG, ESSEC, NEOMA, emlyon, SKEMA), vérifiées en décembre 2026. Les places changent chaque année, confirme toujours avec ton service international.`}
+ else if(nt)nt.remove()}
+try{deco(sel)}catch(_){}
+{const ul=$("fUnis");if(ul)new MutationObserver(()=>{if(!ul.querySelector(".udd"))deco(sel)}).observe(ul,{childList:true})}
+/* filtre dans Toutes les destinations */
+const tEn=document.getElementById("tEn");
+if(tEn){const b=document.createElement("button");b.className="chip plain";b.id="tDD";b.setAttribute("aria-pressed","false");b.textContent="Double diplôme";tEn.after(b);
+ b.addEventListener("click",()=>{F.dd=!F.dd;b.setAttribute("aria-pressed",F.dd);renderCards()})}
 }
 
 /* vues : accueil, fiche ville, mon année, comparer, écoles, campus */
