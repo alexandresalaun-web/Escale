@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ULdgJn9P+kqFqLaT24a4+qONbFvWYe+0EQWazKiyCrQ=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QYUGbY7w2VjgxeFQCzFWWde5mT0DEUyNQT/UFiDNZ3s=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -1102,6 +1102,9 @@ html{scroll-padding-top:76px}
 .uqs.top i{background:var(--pink);color:#fff}
 .uqs small{color:var(--mute);font-size:12px;font-weight:600}
 .uqs.no{color:var(--mute);font-size:12px;font-weight:600}
+
+#fUnis li.qz-flash{outline:2px solid var(--pink);outline-offset:3px;border-radius:18px;transition:outline-color .6s}
+.qz-act .qz-u{background:var(--blue)}
 </style>
 </head>
 <body class="m">
@@ -2817,7 +2820,7 @@ function renderSub(c){
  $("fUnis").innerHTML=qsOrder(c).map(i=>{const u=c.unis[i];const f=LG[i],href=X&&X.unis[i],m=`<span class="um">${esc(mono(u[0]))}</span>`;
   const logo=`<span class="ul">${f&&LOGOF[f]?`<img data-lg="${esc(f)}" alt="Logo ${esc(u[0])}" decoding="async">`:""}${m}</span>`;
   const ps=PART[c.id+"/"+i]||[],me=window.__school,inner=`<b>${esc(u[0])}</b>${logo}<span class="us">${esc(u[1])}</span>${qsBadge(u[0])}${ps.length?`<span class="up"><small>Accord d'échange avec</small>${(me&&ps.includes(me)?[me,...ps.filter(p=>p!==me)]:ps).slice(0,8).map(p=>`<i class="${p===me?"me":""}">${esc(ECON[p])}</i>`).join("")}${ps.length>8?`<i class="more">+${ps.length-8} autres</i>`:""}</span>`:""}`;
-  return `<li class="uc${live&&f?" has":""}">${href?`<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(u[0])}, site officiel">${inner}</a>`:`<div>${inner}</div>`}</li>`}).join("");
+  return `<li class="uc${live&&f?" has":""}" data-i="${i}">${href?`<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(u[0])}, site officiel">${inner}</a>`:`<div>${inner}</div>`}</li>`}).join("");
  $("fUnis").querySelectorAll(".ul img").forEach(im=>{const ok=()=>{if(im.naturalWidth>8)im.parentNode.parentNode.parentNode.classList.add("ok");else im.remove()};(im.complete&&im.getAttribute("src"))?ok():(im.onload=ok,im.onerror=()=>im.remove())})}
  const vids=[["Vlog d'étudiant en échange à "+c.city,`exchange student ${c.city==="Séoul"?"Seoul":c.city==="Pékin"?"Beijing":c.city==="Lisbonne"?"Lisbon":c.city==="Barcelone"?"Barcelona":c.city==="Copenhague"?"Copenhagen":c.city==="Londres"?"London":c.city==="Singapour"?"Singapore":c.city==="Mexico"?"Mexico City":c.city} vlog`,`img/${c.id}-v.jpg`],["Visite de campus : "+c.unis[0][0],`${c.unis[0][0]} campus tour`,`img/${c.id}-s.jpg`],["Visite de logement étudiant",`student apartment tour ${c.city}`,`img/${c.id}-home.jpg`],["Que manger à "+c.city+" ?",`street food ${c.city}`,`img/${c.id}-food.jpg`]];
  {const VL={l:"Vie étudiante",c:"Coût de la vie",g:"Découvrir la ville"},live=location.hostname.endsWith("github.io"),vs=VIDS[c.id]||[];
@@ -3137,6 +3140,8 @@ function sc(c,a){const r=[];let s=0,w=0;const add=(k,v,why)=>{s+=W[k]*v;w+=W[k];
  if(a.plus&&a.plus!=="any"){let v=0,why="";if(a.plus==="safe"){v=/^Très faible/.test(c.safety)?1:/^Faible/.test(c.safety)?.6:0;why="Très sûr"}else if(a.plus==="pvt"){v=c.pvt?1:0;why="PVT possible après"}else if(a.plus==="cheap"){v=c.resto<=12?1:c.resto<=18?.6:.2;why="Resto vers "+c.resto+" €"}else if(a.plus==="stud"){const tg=VT[c.id]||"";v=tg.includes("u")?1:/étudiant|Erasmus/i.test(c.vibe+" "+((c.life||{}).comm||""))?.6:.15;why="Vraie vie étudiante"}else if(a.plus==="tour"){v=TOUR.has(c.id)?1:.15;why="Ville très touristique"}else if(a.plus==="uni"){const b=Math.min(...c.unis.map(u=>QSR[u[0]]?qsN(QSR[u[0]][0]):9999));v=b<=20?1:b<=50?.93:b<=100?.86:b<=200?.75:b<=400?.55:b<=800?.3:0;why=b<9999?"Une fac classée "+b+"e mondiale (QS 2027)":""}add("plus",v,why)}
  const pop=POP.indexOf(c.id);s+=pop<0?0:(1-pop/POP.length)*.04*(w||1);
  return {c,p:Math.round(Math.min(.98,s/(w||1))*100),r:r.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).slice(0,3)}}
+function bestUni(c){let b=null;c.unis.forEach((u,i)=>{const r=QSR[u[0]];if(r&&(!b||qsN(r[0])<b.r))b={i,n:u[0],r:qsN(r[0])}});return b}
+{const _rfq=renderFiche;renderFiche=function(c){_rfq(c);const g=window.__goUni;if(g&&g.city===c.id){window.__goUni=null;setTimeout(()=>{try{setTab("unis")}catch(_){}const li=document.querySelector('#fUnis li[data-i="'+g.i+'"]');if(li){li.scrollIntoView({block:"center",behavior:"smooth"});li.classList.add("qz-flash");setTimeout(()=>li.classList.remove("qz-flash"),2600)}},350)}}}
 const el=document.getElementById("quiz");if(el){
  let step=0,ans={};const body=el.querySelector(".qz-b");
  const resPhoto=c=>`img/${c.id}.jpg`;
@@ -3151,8 +3156,8 @@ const el=document.getElementById("quiz");if(el){
   const bk=body.querySelector(".qz-back");if(bk)bk.onclick=()=>{step--;q()};const f=body.querySelector(".qz-o button,.qz-sch select");if(f)f.focus({preventScroll:true})}
  let top=[];
  function res(){const S=ans.ecole,np=c=>S&&window.__npart?window.__npart(c,S):0;let all=C.map(c=>{const r=sc(c,ans);r.part=np(c)>0;return r}).sort((a,b)=>b.p-a.p);if(S)all=[...all.filter(x=>x.part),...all.filter(x=>!x.part)];top=all.slice(0,3);for(let i=1;i<top.length;i++)top[i].p=Math.min(top[i].p,top[i-1].p-1);const [a,...o]=top;if(S){try{localStorage.setItem("escale-school",S)}catch(_){}}
-  body.innerHTML=`<p class="qz-k">Ta ville idéale</p><div class="qz-win"><div class="qz-ph" style="background-image:url(${resPhoto(a.c)})"></div><div class="qz-wt"><span class="qz-pc num">${a.p} % compatible</span><h3>${esc(a.c.city)}<small>${esc(a.c.country)}</small></h3><ul>${a.r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${S?(a.part?`<p class="qz-pt ok">Partenaire de ${esc(ECON[S])}</p>`:`<p class="qz-pt">Pas encore de partenaire connu de ${esc(ECON[S])} ici, demande à ton service international</p>`):""}<div class="qz-act"><a class="btn" href="#${a.c.id}">Voir la fiche</a><button type="button" class="btn qz-sh">Partager mon résultat</button></div></div></div><p class="qz-k">Tu pourrais aussi aimer</p><div class="qz-alt">${o.map(x=>`<a href="#${x.c.id}"><span class="qz-ph" style="background-image:url(${resPhoto(x.c)})"></span><b>${esc(x.c.city)}${S&&x.part?`<small>Partenaire</small>`:""}</b><span class="num">${x.p} %</span></a>`).join("")}</div><button type="button" class="qz-re">Refaire le test</button>`;
-  body.querySelector(".qz-re").onclick=()=>{step=0;ans={};q()};body.querySelector(".qz-sh").onclick=share;
+  body.innerHTML=`<p class="qz-k">Ta ville idéale</p><div class="qz-win"><div class="qz-ph" style="background-image:url(${resPhoto(a.c)})"></div><div class="qz-wt"><span class="qz-pc num">${a.p} % compatible</span><h3>${esc(a.c.city)}<small>${esc(a.c.country)}</small></h3><ul>${a.r.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${S?(a.part?`<p class="qz-pt ok">Partenaire de ${esc(ECON[S])}</p>`:`<p class="qz-pt">Pas encore de partenaire connu de ${esc(ECON[S])} ici, demande à ton service international</p>`):""}<div class="qz-act">${(()=>{const bu=bestUni(a.c);return ans.plus==="uni"&&bu?`<a class="btn qz-u" href="#${a.c.id}" data-u="${bu.i}">Voir ${esc(bu.n)}</a>`:""})()}<a class="btn" href="#${a.c.id}">Voir la fiche</a><button type="button" class="btn qz-sh">Partager mon résultat</button></div></div></div><p class="qz-k">Tu pourrais aussi aimer</p><div class="qz-alt">${o.map(x=>`<a href="#${x.c.id}"><span class="qz-ph" style="background-image:url(${resPhoto(x.c)})"></span><b>${esc(x.c.city)}${S&&x.part?`<small>Partenaire</small>`:""}</b><span class="num">${x.p} %</span></a>`).join("")}</div><button type="button" class="qz-re">Refaire le test</button>`;
+  {const g=body.querySelector(".qz-u");if(g)g.onclick=()=>{window.__goUni={city:a.c.id,i:+g.dataset.u}}}body.querySelector(".qz-re").onclick=()=>{step=0;ans={};q()};body.querySelector(".qz-sh").onclick=share;
   el.scrollIntoView({block:"start"});if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"/quiz/resultat/"+a.c.id,event:true})}
  async function card(){const a=top[0],cv=document.createElement("canvas");cv.width=1080;cv.height=1920;const x=cv.getContext("2d");
   x.fillStyle="#0b1433";x.fillRect(0,0,1080,1920);
