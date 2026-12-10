@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9SQYRax5uglC6QuU0gP1aCcDULjZl+0LpcXolXOs3/Q=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ix/y9WXRvwwr1VT1S2yAd4rQKGXnncNkPRVuEjwxHrY=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -3578,7 +3578,9 @@ const EUID=new Set(["Suisse","Lituanie","Lettonie","Estonie","Grèce","Slovaquie
 const MO=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
 const goTab=(t,id)=>`<a href="#" class="ck-l" data-tab="${t}"${id?` data-id="${id}"`:""}>`;
-function items(c,an){
+const TENSE=new Set(["lisbonne","porto","barcelone","madrid","milan","berlin","copenhague","stockholm","amsterdam","rotterdam","dublin","cork","munich","toronto","vancouver","londres","edimbourg","sydney","melbourne"]);
+const QC=new Set(["montreal","quebec","sherbrooke"]);
+function items(c,an,M){
  const K=(typeof CTRY!=="undefined"&&CTRY[c.country])||{},V=K.visa||{},f=V.f||[0,0],fee=an?f[1]:f[0];
  const eu=EUID.has(c.country),vt=(an?V.y:V.s)||"";
  const L=[];
@@ -3591,7 +3593,13 @@ function items(c,an){
  /* 3 mois avant */
  if(fee>0||!/^Pas de visa/i.test(vt))add(3,"visa",`Demande ton visa${fee>0?` (environ ${fee} €)`:""}`,vt+(V.u?` <a href="${esc(V.u)}" target="_blank" rel="noopener">Site officiel</a>`:""));
  else add(3,"visa","Pas de visa à demander",vt);
- add(3,"logement","Trouve ton logement",`Les résidences universitaires ferment vite, inscris-toi dès ton admission. ${goTab("logement","s-scam")}Vérifier une annonce</a> avant de payer quoi que ce soit.`);
+ const R=((c.house||{}).room||[0])[0],tense=R>=700||TENSE.has(c.id);
+ if(tense)add(6,"logement",`Cherche ton logement dès ton admission`,`Le marché est très tendu à ${esc(c.city)}${R>=700?` (une chambre coûte déjà ${R} € et plus)`:""} : les bonnes offres partent des mois à l'avance. Inscris-toi tout de suite en résidence universitaire. ${goTab("logement","s-scam")}Vérifier une annonce</a> avant de payer quoi que ce soit.`);
+ else add(3,"logement","Trouve ton logement",`Les résidences universitaires ferment vite, inscris-toi dès ton admission. ${goTab("logement","s-scam")}Vérifier une annonce</a> avant de payer quoi que ce soit.`);
+ if(QC.has(c.id)&&an)add(6,"caq","Demande ton CAQ avant le permis d'études","Au Québec, il faut d'abord le Certificat d'acceptation du Québec, puis le permis d'études fédéral. Compte plusieurs semaines pour chacun.");
+ if(c.temps&&M){const st=Array.from({length:an?10:5},(_,i)=>(M-1+i)%12),lo=Math.min(...st.map(i=>c.temps[i])),hi=Math.max(...st.map(i=>c.temps[i]));
+  if(lo<=2)add(1,"froid","Prévois l'équipement grand froid",`Pendant ton séjour, il fait jusqu'à ${lo}° de moyenne à ${esc(c.city)}. Manteau chaud, bonnes chaussures, gants : souvent moins cher à acheter sur place.`);
+  else if(hi>=29)add(1,"chaleur","Prévois la chaleur",`Jusqu'à ${hi}° de moyenne pendant ton séjour à ${esc(c.city)}. Vêtements légers, crème solaire, et vérifie si ton logement a la clim.`)}
  if(K.ins&&K.ins[0])add(3,"sante","Organise ton assurance santé",K.ins[0]+(eu?"":" Vérifie aussi que ton assurance couvre le rapatriement."));
  add(3,"vol","Réserve ton billet d'avion",`Réserver 2 à 3 mois avant coûte en général moins cher. ${goTab("apercu","s-vol")}Voir le prix du billet</a>`);
  /* 1 mois avant */
@@ -3611,7 +3619,7 @@ function guessDep(c){const K=(typeof CTRY!=="undefined"&&CTRY[c.country])||{},m=
 function render(c){const box=$("fCheck");if(!box||!c)return;
  const st=ls.get("escale-check",{}),me=st[c.id]||{};
  const an=me.an===true,dep=me.dep||(()=>{const d=new Date(),m=guessDep(c);let y=d.getFullYear();if(m<=d.getMonth())y++;return y+"-"+String(m+1).padStart(2,"0")})();
- const [Y,M]=dep.split("-").map(Number),L=items(c,an),done=me.done||{},n=L.filter(x=>done[x.id]).length;
+ const [Y,M]=dep.split("-").map(Number),L=items(c,an,M),done=me.done||{},n=L.filter(x=>done[x.id]).length;
  const when=w=>{if(!w)return "";const d=new Date(Y,M-1-w,1);return "d'ici "+MO[d.getMonth()]+" "+d.getFullYear()};
  const opts=(()=>{const d=new Date(),o=[];for(let i=0;i<24;i++){const x=new Date(d.getFullYear(),d.getMonth()+i,1),v=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0");o.push(`<option value="${v}"${v===dep?" selected":""}>${MO[x.getMonth()]} ${x.getFullYear()}</option>`)}return o.join("")})();
  box.innerHTML=`<div class="ck-top"><label>Départ<select class="ck-dep">${opts}</select></label><div class="ck-seg" role="group" aria-label="Durée"><button type="button" data-an="0" aria-pressed="${!an}">Un semestre</button><button type="button" data-an="1" aria-pressed="${an}">Une année</button></div>
