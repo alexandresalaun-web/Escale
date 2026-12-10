@@ -1,0 +1,14 @@
+name: Vérif témoignages
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          U=https://escale-temoignages.contact-escale-app.workers.dev
+          echo "recents: $(curl -s $U/recents)"
+          echo "ville: $(curl -s "$U/ville?c=lisbonne")"
+          echo "admin: $(curl -s -o /dev/null -w '%{http_code}' $U/admin)"
+          echo "envoi sans origine: $(curl -s -X POST -H 'Content-Type: application/json' -d '{}' $U/envoyer)"
+          echo "envoi incomplet: $(curl -s -X POST -H 'Content-Type: application/json' -H 'Origin: https://alexandresalaun-web.github.io' -d '{"c":"lisbonne"}' $U/envoyer)"
+          echo "admin sans cle: $(curl -s -X POST $U/admin/liste)"
