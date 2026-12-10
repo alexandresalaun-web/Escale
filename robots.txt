@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alexandresalaun-web.github.io/Escale/sitemap.xml
+Sitemap: https://goescale.com/sitemap.xml

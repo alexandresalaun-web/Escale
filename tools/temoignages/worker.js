@@ -2,7 +2,7 @@
 // À relier dans le tableau de bord :
 //   - un espace KV, nom de variable TEMO
 //   - un secret ADMIN_KEY (ton mot de passe de modération, choisi par toi)
-const ORIGINS = ["https://alexandresalaun-web.github.io"];
+const ORIGINS = ["https://goescale.com", "https://www.goescale.com", "https://alexandresalaun-web.github.io"];
 const MAX_PAR_HEURE = 3;
 
 const txt = (v, n) => String(v ?? "").replace(/[\u0000-\u001f]/g, " ").trim().slice(0, n);

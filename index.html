@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-N3nPJ/jPDgeRZaufDP695UfWA2+q2ynNljInzVQwKac=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0qgpAVNb9XMnTdSpRHIGcQLu9qwp4bU6Vh9d36O6wUc=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -11,14 +11,14 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="artifact-thumbnail" href="og.jpg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="canonical" href="https://alexandresalaun-web.github.io/Escale/">
+<link rel="canonical" href="https://goescale.com/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Escale">
 <meta property="og:title" content="Escale, choisis où partir étudier">
 <meta property="og:description" content="Compare 150 villes pour ton semestre ou ton année à l'étranger : budget réel, logement, climat, vols, démarches et universités partenaires. Données vérifiées.">
-<meta property="og:url" content="https://alexandresalaun-web.github.io/Escale/">
-<meta property="og:image" content="https://alexandresalaun-web.github.io/Escale/og.jpg">
+<meta property="og:url" content="https://goescale.com/">
+<meta property="og:image" content="https://goescale.com/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Page d'accueil d'Escale : filtres et villes proposées">
@@ -2692,7 +2692,7 @@ function renderQMap(c){const G=GEO[c.id],X=EXTRA[c.id],box=$("qMap");if(!G||!X||
  qs.forEach((q,i)=>{const a=pr(q.ll);s+=`<g class="qp" data-q="${i}"><circle cx="${a[0].toFixed(1)}" cy="${a[1].toFixed(1)}" r="16" class="qh" style="fill:${LVC[q.lv-1]}"/><circle cx="${a[0].toFixed(1)}" cy="${a[1].toFixed(1)}" r="8" style="fill:${LVC[q.lv-1]}"/><text x="${ql[i][0].toFixed(1)}" y="${ql[i][1].toFixed(1)}">${esc(q.n.split(" (")[0])}</text></g>`});
  s+=`<g class="qs"><line x1="20" y1="${H-22}" x2="${(20+bw).toFixed(1)}" y2="${H-22}"/><text x="20" y="${H-30}">${String(step).replace(".",",")} km</text></g>`;
  s+=`<g class="qleg">${LVT.map((t,i)=>`<circle cx="${(W>500?W-250:20)+i*86}" cy="${W>500?H-26:22}" r="5" style="fill:${LVC[i]}"/><text x="${(W>500?W-240:30)+i*86}" y="${W>500?H-22:26}">${t}</text>`).join("")}</g></svg>`;
- if(!location.hostname.endsWith("github.io"))s+=`<a class="qlive" href="https://alexandresalaun-web.github.io/Escale/#${c.id}" target="_blank" rel="noopener">Plan simplifié ici. Voir la vraie carte sur le site en ligne</a>`;
+ if(!/(github\.io|goescale\.com)$/.test(location.hostname))s+=`<a class="qlive" href="https://goescale.com/#${c.id}" target="_blank" rel="noopener">Plan simplifié ici. Voir la vraie carte sur le site en ligne</a>`;
  box.innerHTML=s;box.querySelectorAll(".qp").forEach(e=>e.addEventListener("mouseenter",()=>hi(e.dataset.q)));
 }
 const $=id=>document.getElementById(id);
