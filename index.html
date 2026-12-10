@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-T+rKl6mKs7GBoUDXiM4QWB1FMdZ6CXqwcMTotE4JcTk=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pw6VEF0dCNvI0jahPg3vl1QaQXOE/497ebu3WmueRYM=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -33,6 +33,20 @@
 .udd i.me{background:light-dark(#0b7a55,#2bb886);color:#fff}
 .ddn{margin:0 0 14px;padding:12px 14px;border-radius:14px;background:light-dark(#e3f6ee,rgba(94,224,168,.12));color:light-dark(#0b4a35,#cdeee0);font-size:14px;line-height:1.45}
 .ddn b{color:light-dark(#0b5c41,#7fe9bb)}
+.tm-in{color:var(--mute);margin:0 0 14px}.tm-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-bottom:6px}
+.tm-c{background:var(--soft2);border:1px solid var(--line);border-radius:16px;padding:14px 16px}.tm-h{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.tm-st{color:#ffb020;letter-spacing:1px;font-size:15px}.tm-st i{font-style:normal;opacity:.25}.tm-u{font-weight:700;margin:8px 0 2px;font-size:14px}.tm-t{margin:6px 0;line-height:1.5}.tm-s{font-size:14px;color:var(--mute);margin:6px 0}
+.tm-n{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12px;color:var(--mute)}.tm-n b{display:block;font-size:15px;color:var(--ink)}.tm-0{color:var(--mute);margin:0 0 6px}
+.tm-go{width:auto;margin-top:8px}
+.tm-d{border:0;padding:0;border-radius:22px;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.tm-d::backdrop{background:rgba(5,8,30,.6)}.tm-f{padding:20px 22px 24px;display:grid;gap:14px}.tm-f h2{margin:0;font-size:22px}
+.tm-top{display:flex;justify-content:space-between;align-items:center}.tm-x{border:0;background:var(--soft);color:var(--ink);width:40px;height:40px;border-radius:50%;font-size:24px;line-height:1;cursor:pointer}
+.tm-f label{display:grid;gap:6px;font-size:14px;font-weight:700}.tm-f select,.tm-f input:not([type=radio]):not([type=checkbox]),.tm-f textarea{font:inherit;font-weight:400;font-size:16px;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--soft2);color:var(--ink);width:100%;box-sizing:border-box}
+.tm-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:480px){.tm-2{grid-template-columns:1fr}}
+.tm-r{border:0;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap}.tm-r legend{font-size:14px;font-weight:700;margin-bottom:6px;padding:0}.tm-r label{display:flex;align-items:center;gap:6px;font-weight:600;background:var(--soft2);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer}
+.tm-r label:has(input:checked){border-color:var(--blue2);background:var(--soft)}.tm-r label{min-height:42px;padding:0 16px;box-sizing:border-box}.tm-note input{position:absolute;opacity:0}.tm-note label{min-width:44px;justify-content:center}
+.tm-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}.tm-ok{display:flex!important;gap:10px;align-items:flex-start;font-weight:500!important;color:var(--mute)}.tm-ok input{margin-top:3px;width:18px;height:18px;flex:none}
+.tm-e{color:var(--pink2);margin:0;min-height:0;font-weight:600}.tm-e:empty{display:none}.tm-send{width:100%;margin-top:0}.tm-done p{margin:0;line-height:1.5}
 </style>
 <style>[hidden]{display:none!important}
 /* VOICE everyday travel and study, airy and sure of itself, like an airline's best product page
@@ -1193,7 +1207,7 @@ html{scroll-padding-top:76px}
 <div class="panel" data-tab="apercu" id="s-food"><div class="ill" id="fFoodIll"></div><h3><svg><use href="#i-bowl"/></svg>Nourriture</h3><div id="fFood"></div></div>
 <div class="panel s2" data-tab="apercu" id="s-climat"><h3><svg><use href="#i-sun"/></svg>Climat</h3><div class="clim" id="fClim" role="img"></div><div class="legend"><span><svg class="r" width="12" height="12" style="stroke:var(--blue2);fill:none;stroke-width:2"><use href="#i-drop"/></svg>mois pluvieux</span><span id="climLeg">température moyenne du mois</span></div><p class="climtxt" id="fClimTxt"></p><p class="src" id="climSrc"></p></div>
 <div class="panel" data-tab="unis" id="s-unis"><h3><svg><use href="#i-cap"/></svg>Universités</h3><p class="qs-in">Triées selon leur meilleur classement : QS 2027 et Times Higher Education 2027 pour les universités, Financial Times 2026 (masters en management) pour les écoles de commerce. FT : Financial Times. THE : Times Higher Education.</p><ul class="list" id="fUnis"></ul><p class="note2">Accords relevés en novembre 2026 sur les sites des écoles (listes, cartes et brochures officielles). La liste d'Audencia est reconstituée à partir de sources publiques. Audencia, GEM, TBS, MBS, ICN, UTC et les écoles Centrale ne publient pas leur liste complète. Les places changent chaque année : vérifie auprès du service international de ton école.</p></div>
-<div class="panel full lifep" data-tab="vie" id="s-vie"><div class="night" id="fNight"></div><div><h3><svg><use href="#i-people"/></svg>Vie étudiante</h3><div class="life" id="fLife"></div></div></div>
+<div class="panel full" data-tab="vie" id="s-temo"><h3><svg><use href="#i-people"/></svg>Témoignages d'étudiants</h3><div id="temo"></div></div><div class="panel full lifep" data-tab="vie" id="s-vie"><div class="night" id="fNight"></div><div><h3><svg><use href="#i-people"/></svg>Vie étudiante</h3><div class="life" id="fLife"></div></div></div>
 <div class="panel" data-tab="apercu logement" id="s-carte"><h3><svg><use href="#i-pin"/></svg>Carte des quartiers</h3><div class="qmap"><div class="qmv" id="qMap"></div><ol class="qlist" id="qzList"></ol></div><p class="note2">Loyer estimé pour une chambre en colocation, selon le quartier. Distances à vol d'oiseau jusqu'au campus le plus proche.</p></div><div class="panel full" data-tab="apercu vie" id="s-trans"><h3><svg><use href="#i-bus"/></svg>Transports</h3><div id="fTrans"></div></div><div class="panel" data-tab="logement" id="s-quart"><h3><svg><use href="#i-pin"/></svg>Quartiers où loger</h3><ul class="list" id="fQuart"></ul></div>
 <div class="panel full" data-tab="logement" id="s-scam"><h3><svg><use href="#i-home"/></svg>Cette annonce est-elle une arnaque ?</h3><p class="scam-in">Tu as trouvé une annonce ? Coche tout ce qui correspond, le risque s’affiche en direct.</p><div id="scam"><div class="scam-q"></div><div class="scam-r" aria-live="polite"></div></div></div><div class="panel full" data-tab="logement" id="s-hlinks"><h3><svg><use href="#i-home"/></svg>Où chercher un logement</h3><div class="links" id="fHLinks"></div></div>
 <div class="panel full calc" data-tab="budget" id="s-calc"><h3><svg><use href="#i-wallet"/></svg>Calcule ton budget</h3><div class="calcg"><form class="cform" id="cForm"><label>Logement<select id="cHouse"><option value="room">Chambre en colocation</option><option value="studio">Studio</option><option value="dorm">Résidence universitaire</option><option value="host">Chez l'habitant</option></select></label><label>Repas<select id="cFood"><option value=".8">Je cuisine surtout moi-même</option><option value="1" selected>Un mélange des deux</option><option value="1.6">Je mange souvent dehors</option></select></label><label>Sorties<select id="cOut"><option value=".6">Plutôt calme</option><option value="1" selected>Normal</option><option value="1.7">Très festif</option></select></label><label>Durée du séjour<select id="cMonths"><option value="5">Un semestre (5 mois)</option><option value="10" selected>Une année (10 mois)</option><option value="12">12 mois</option></select></label><label>Voyages dans la région <output id="cTripsOut">4</output><input type="range" id="cTrips" min="0" max="10" value="4"></label><label class="chk"><input type="checkbox" id="cAmi"> Je suis boursier CROUS (AMI, 400 € par mois, 10 mois max)</label><label class="chk"><input type="checkbox" id="cEra"> Je pars avec une bourse Erasmus+</label><label>Autres aides par mois (bourse, région, parents)<input type="number" id="cAid" min="0" step="50" value="0" inputmode="numeric"></label></form><div class="cres" id="cRes"></div></div></div>
@@ -1276,7 +1290,7 @@ html{scroll-padding-top:76px}
 
 <footer class="band">
 <div class="wrap">
-<p>Chiffres indicatifs 2026, vérifiés en novembre 2026 : à confirmer auprès de ton école et des sites officiels avant de partir. <a href="sources.html">Sources et méthode</a> · <a href="sources.html#mentions">Mentions légales et confidentialité</a> · <a href="destinations/">Toutes les destinations</a></p>
+<p>Chiffres indicatifs 2026, vérifiés en novembre 2026 : à confirmer auprès de ton école et des sites officiels avant de partir. <a href="sources.html">Sources et méthode</a> · <a href="sources.html#mentions">Mentions légales et confidentialité</a> · <a href="destinations/">Toutes les destinations</a> · <a href="#raconte">Raconte ton échange</a></p>
 <p>© 2026 Escale · <a href="mailto:contact.escale.app@gmail.com">Contact</a></p>
 </div>
 <div class="wrap"><details class="credits"><summary>Crédits photos</summary><p>Photos libres de droits provenant d'Unsplash. Merci à <span id="credits"></span></p><p>Photos de Wikimedia Commons sous licences Creative Commons, avec leur auteur et leur licence : <span id="credits2"></span></p></details></div>
@@ -3448,6 +3462,77 @@ try{deco(sel)}catch(_){}
 const tEn=document.getElementById("tEn");
 if(tEn){const b=document.createElement("button");b.className="chip plain";b.id="tDD";b.setAttribute("aria-pressed","false");b.textContent="Double diplôme";tEn.after(b);
  b.addEventListener("click",()=>{F.dd=!F.dd;b.setAttribute("aria-pressed",F.dd);renderCards()})}
+}
+
+/* témoignages d'étudiants : envoi, puis publication après modération */
+{
+const TEMO_URL="https://escale-temoignages.contact-escale-app.workers.dev";
+const LOG={coloc:"Colocation",res:"Résidence étudiante",studio:"Studio",famille:"Famille d'accueil",autre:"Autre"};
+const cache={};
+const stars=n=>`<span class="tm-st" aria-label="${n} sur 5">${"★".repeat(n)}<i>${"★".repeat(5-n)}</i></span>`;
+const fmt=n=>Number(n).toLocaleString("fr-FR")+" €";
+function card(t){
+ const meta=[t.ecole,t.per,t.type==="dd"?"double diplôme":""].filter(Boolean).join(" · ");
+ const nums=[t.loyer?`<span><b>${fmt(t.loyer)}</b>de loyer</span>`:"",t.budget?`<span><b>${fmt(t.budget)}</b>par mois en tout</span>`:"",t.log?`<span><b>${esc(LOG[t.log]||"")}</b>logement</span>`:""].join("");
+ return `<article class="tm-c"><div class="tm-h">${stars(t.note)}<span>${esc(t.prenom||"Anonyme")}${meta?" · "+esc(meta):""}</span></div>${t.uni?`<p class="tm-u">${esc(t.uni)}</p>`:""}<p class="tm-t">${esc(t.conseil)}</p>${t.savoir?`<p class="tm-s"><b>Ce que j'aurais aimé savoir :</b> ${esc(t.savoir)}</p>`:""}${nums?`<div class="tm-n">${nums}</div>`:""}</article>`}
+async function show(c){const box=$("temo");if(!box||!c)return;
+ const cta=`<button type="button" class="btn tm-go">Tu es parti à ${esc(c.city)} ? Raconte</button>`;
+ box.innerHTML=`<p class="tm-in">Les avis d'étudiants partis à ${esc(c.city)}, relus avant publication.</p><div class="tm-l" aria-live="polite"></div>${cta}`;
+ box.querySelector(".tm-go").onclick=()=>open(c);
+ let L=cache[c.id];
+ if(!L){try{const r=await fetch(TEMO_URL+"/ville?c="+c.id);L=r.ok?(await r.json()).items||[]:[]}catch(_){L=[]}cache[c.id]=L}
+ if(sel!==c)return;
+ const l=box.querySelector(".tm-l");
+ l.innerHTML=L.length?L.slice(0,12).map(card).join(""):`<p class="tm-0">Pas encore de témoignage pour ${esc(c.city)}. Si tu y es allé, le tien sera le premier.</p>`}
+/* formulaire */
+const dlg=document.createElement("dialog");dlg.id="tmDlg";dlg.className="tm-d";document.body.appendChild(dlg);
+const years=(()=>{const d=new Date(),y=d.getFullYear(),o=[];for(let a=y;a>=y-4;a--){if(a<y||d.getMonth()>=7)o.push("Automne "+a);o.push("Printemps "+a)}return o})();
+function open(c0){
+ const cs=[...C].sort((a,b)=>a.city.localeCompare(b.city,"fr"));
+ const ecs=ECOL.map(e=>e[1]).sort((a,b)=>a.localeCompare(b,"fr"));
+ dlg.innerHTML=`<form class="tm-f" novalidate><div class="tm-top"><h2>Raconte ton échange</h2><button type="button" class="tm-x" aria-label="Fermer">×</button></div>
+ <p class="tm-in">3 minutes pour aider ceux qui hésitent. Ton témoignage est relu avant d'être publié, sans ton nom si tu ne le donnes pas.</p>
+ <label>Ville<select name="c" required>${cs.map(c=>`<option value="${c.id}"${c0&&c0.id===c.id?" selected":""}>${esc(c.city)} (${esc(c.country)})</option>`).join("")}</select></label>
+ <label>Université<select name="uni"></select></label>
+ <div class="tm-2"><label>Ton école<select name="ecole"><option value="">Je préfère ne pas dire</option>${ecs.map(n=>`<option>${esc(n)}</option>`).join("")}<option>Autre</option></select></label>
+ <label>Quand<select name="per">${years.map(p=>`<option>${p}</option>`).join("")}</select></label></div>
+ <fieldset class="tm-r"><legend>C'était</legend><label><input type="radio" name="type" value="ech" checked> Un échange</label><label><input type="radio" name="type" value="dd"> Un double diplôme</label></fieldset>
+ <fieldset class="tm-r tm-note"><legend>Ta note globale</legend>${[1,2,3,4,5].map(n=>`<label><input type="radio" name="note" value="${n}"${n===4?" checked":""}><span>${n}</span></label>`).join("")}</fieldset>
+ <div class="tm-2"><label>Logement<select name="log"><option value="">Choisir</option>${Object.entries(LOG).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select></label>
+ <label>Loyer par mois (€)<input name="loyer" type="number" inputmode="numeric" min="50" max="5000" placeholder="ex. 450"></label></div>
+ <label>Budget total par mois, loyer compris (€)<input name="budget" type="number" inputmode="numeric" min="100" max="10000" placeholder="ex. 950"></label>
+ <label>Ton conseil pour la personne qui part<textarea name="conseil" rows="4" minlength="20" maxlength="700" required placeholder="Le quartier où vivre, la galère à éviter, le meilleur souvenir…"></textarea></label>
+ <label>Ce que tu aurais aimé savoir avant (facultatif)<textarea name="savoir" rows="2" maxlength="500"></textarea></label>
+ <label>Prénom (facultatif)<input name="prenom" maxlength="30" autocomplete="given-name"></label>
+ <label class="tm-hp" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
+ <label class="tm-ok"><input type="checkbox" name="ok" required> J'accepte que ce témoignage soit publié sur Escale, avec mon prénom si je l'ai donné. Je peux demander à le retirer à tout moment (<a href="sources.html#mentions" target="_blank">mentions et contact</a>).</label>
+ <p class="tm-e" role="alert"></p><button class="btn tm-send" type="submit">Envoyer mon témoignage</button></form>`;
+ const f=dlg.querySelector("form"),err=dlg.querySelector(".tm-e");
+ const fillU=()=>{const c=C.find(x=>x.id===f.c.value);f.uni.innerHTML=`<option value="">Choisir</option>${(c?c.unis:[]).map(u=>`<option>${esc(u[0])}</option>`).join("")}<option>Autre</option>`};
+ fillU();f.c.onchange=fillU;
+ dlg.querySelector(".tm-x").onclick=()=>dlg.close();
+ f.onsubmit=async ev=>{ev.preventDefault();err.textContent="";
+  const d=Object.fromEntries(new FormData(f));
+  if((d.conseil||"").trim().length<20){err.textContent="Écris au moins une ou deux phrases de conseil.";f.conseil.focus();return}
+  if(!f.ok.checked){err.textContent="Coche la case d'accord pour publier.";return}
+  const c=C.find(x=>x.id===d.c);d.ville=c?c.city:"";delete d.ok;
+  const b=f.querySelector(".tm-send");b.disabled=true;b.textContent="Envoi…";
+  try{const r=await fetch(TEMO_URL+"/envoyer",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});
+   if(r.status===429)throw "trop";if(!r.ok)throw "ko";
+   dlg.innerHTML=`<div class="tm-f tm-done"><h2>Merci !</h2><p>Ton témoignage sur ${esc(d.ville)} est bien reçu. Il sera en ligne dès qu'il aura été relu.</p><p>Tu connais quelqu'un qui est parti ailleurs ? Envoie-lui ce lien :<br><b>${esc(location.origin+location.pathname)}#raconte</b></p><button type="button" class="btn tm-x2">Fermer</button></div>`;
+   dlg.querySelector(".tm-x2").onclick=()=>dlg.close();
+   if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"temoignage-envoye",event:true})}
+  catch(x){b.disabled=false;b.textContent="Envoyer mon témoignage";err.textContent=x==="trop"?"Trop d'envois d'un coup, réessaie dans une heure.":"L'envoi n'a pas marché. Vérifie ta connexion et réessaie."}};
+ dlg.showModal();setTimeout(()=>f.c.focus(),50)}
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+window.__temoOpen=open;
+/* sur la fiche, onglet Vie étudiante */
+const ul=$("temo");
+if(ul){let last=null;const tick=()=>{if(sel&&sel!==last){last=sel;show(sel)}};
+ const u=$("fUnis");if(u)new MutationObserver(tick).observe(u,{childList:true});tick()}
+/* lien direct à partager : #raconte */
+const hr=()=>{if(location.hash==="#raconte"){open(null);history.replaceState(null,"",location.pathname)}};
+addEventListener("hashchange",hr);setTimeout(hr,300);
 }
 
 /* vues : accueil, fiche ville, mon année, comparer, écoles, campus */
