@@ -1,0 +1,31 @@
+{
+"pekin/99": {
+"n": "Beijing Foreign Studies University (BFSU)",
+"q": "Q1144682",
+"src": "commons",
+"f": "北京外国语大学.jpeg",
+"dm": true,
+"sim": 1.0,
+"km": 0,
+"file": "tools/logos4/pekin_99.webp"
+},
+"taipei/99": {
+"n": "National Taiwan University of Science and Technology (Taiwan Tech)",
+"src": "sitelogo",
+"f": "https://www.ntust.edu.tw/var/file/0/1000/img/2340/logo_20191108.png",
+"file": "tools/logos4/taipei_99.webp"
+},
+"bangkok/99": {
+"n": "Sasin School of Management (Chulalongkorn)",
+"src": "sitelogo",
+"f": "https://www.sasin.edu/images/sasin-logo.svg",
+"file": "tools/logos4/bangkok_99.webp"
+},
+"istanbul/99": {
+"n": "Bahçeşehir University",
+"src": "site",
+"f": "https://bau.edu.tr/assets/brand/bau/bau-favicon.png",
+"err_sitelogo": "trop petit",
+"file": "tools/logos4/istanbul_99.webp"
+}
+}
