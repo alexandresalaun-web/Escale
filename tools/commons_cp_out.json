@@ -1,101 +1,431 @@
 {
-"cp-nanjing": {
+"tt-lisbonne": {
 "main": [
 {
-"f": "tools/cm/cp-nanjing/1.jpg",
-"t": "File:Skyline in Nanjing (20250325).jpg",
-"a": "Fumikas Sagisavas",
+"f": "tools/cm/tt-lisbonne/1.jpg",
+"t": "File:Tram 28 Lisbon Portuguese.jpg",
+"a": "Ввласенко",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Tram_28_Lisbon_Portuguese.jpg",
+"q": "Lisbon tram 28 incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/2.jpg",
+"t": "File:Number 28 tram, Calçada de São Francisco, Lisbon, Portugal julesvernex2.jpg",
+"a": "Jules Verne Times Two\n\nhttp://julesvernex2.com",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Number_28_tram,_Cal%C3%A7ada_de_S%C3%A3o_Francisco,_Lisbon,_Portugal_julesvernex2.jpg",
+"q": "Lisbon tram 28 incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/3.jpg",
+"t": "File:Tram of line 28E on Rua Augusto Rosa in Lisbon, 20250603 2011 9033.jpg",
+"a": "Jakub Hałun",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Tram_of_line_28E_on_Rua_Augusto_Rosa_in_Lisbon,_20250603_2011_9033.jpg",
+"q": "Lisbon tram 28 incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/4.jpg",
+"t": "File:Lisbon BW 2018-10-03 13-34-55.jpg",
+"a": "Berthold Werner",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lisbon_BW_2018-10-03_13-34-55.jpg",
+"q": "Lisbon tram 28 incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/5.jpg",
+"t": "File:View from Balcón de Europa in Nerja 2014.jpg",
+"a": "Tuxyso",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg",
+"q": "Elétrico 28 Lisboa incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/6.jpg",
+"t": "File:01-พระที่นั่งคูหาคฤหาสน์.jpg",
+"a": "BerryJ",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:01-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B9%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A4%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%8C.jpg",
+"q": "Elétrico 28 Lisboa incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/7.jpg",
+"t": "File:Tramway place Cathédrale Lisbonne 6.jpg",
+"a": "Chabe01",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Tramway_place_Cath%C3%A9drale_Lisbonne_6.jpg",
+"q": "Elétrico 28 Lisboa incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/8.jpg",
+"t": "File:Lissabon - Alfama - Largo de Santa Luzia - Streetcar - 2.jpg",
+"a": "Ingo Mehling",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Alfama_-_Largo_de_Santa_Luzia_-_Streetcar_-_2.jpg",
+"q": "Elétrico 28 Lisboa incategory:Quality_images"
+}
+],
+"alfama": [
+{
+"f": "tools/cm/tt-lisbonne/9.jpg",
+"t": "File:Alfama Rooftops and Tagus River View, Lisbon (54733828355).jpg",
+"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Alfama_Rooftops_and_Tagus_River_View,_Lisbon_(54733828355).jpg",
+"q": "Alfama Lisbon rooftops"
+},
+{
+"f": "tools/cm/tt-lisbonne/10.jpg",
+"t": "File:Alfama Rooftops and Tagus River View, Lisbon (54733698959).jpg",
+"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Alfama_Rooftops_and_Tagus_River_View,_Lisbon_(54733698959).jpg",
+"q": "Alfama Lisbon rooftops"
+},
+{
+"f": "tools/cm/tt-lisbonne/11.jpg",
+"t": "File:São Vicente de Fora and Castelo de São Jorge Over Alfama Rooftops, Lisbon, Portugal (54739478457).jpg",
+"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Vicente_de_Fora_and_Castelo_de_S%C3%A3o_Jorge_Over_Alfama_Rooftops,_Lisbon,_Portugal_(54739478457).jpg",
+"q": "Alfama Lisbon rooftops"
+},
+{
+"f": "tools/cm/tt-lisbonne/12.jpg",
+"t": "File:Miradouro de Santa Luzia View over Alfama, Lisbon (54733651122).jpg",
+"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Miradouro_de_Santa_Luzia_View_over_Alfama,_Lisbon_(54733651122).jpg",
+"q": "Alfama Lisbon rooftops"
+},
+{
+"f": "tools/cm/tt-lisbonne/13.jpg",
+"t": "File:View from Miradouro de Santa Luzia, Lisbon, 20250603 2016 9045.jpg",
+"a": "Jakub Hałun",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia,_Lisbon,_20250603_2016_9045.jpg",
+"q": "Miradouro Santa Luzia incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/14.jpg",
+"t": "File:View from Miradouro de Santa Luzia, Lisbon, 20250603 2015 9043.jpg",
+"a": "Jakub Hałun",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia,_Lisbon,_20250603_2015_9043.jpg",
+"q": "Miradouro Santa Luzia incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/15.jpg",
+"t": "File:Lissabon - Santa Luzia - Alfama - 1.jpg",
+"a": "Ingo Mehling",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Santa_Luzia_-_Alfama_-_1.jpg",
+"q": "Miradouro Santa Luzia incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/16.jpg",
+"t": "File:Lissabon - Santa Luzia - Alfama - 2.jpg",
+"a": "Ingo Mehling",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Santa_Luzia_-_Alfama_-_2.jpg",
+"q": "Miradouro Santa Luzia incategory:Quality_images"
+}
+],
+"bairro": [
+{
+"f": "tools/cm/tt-lisbonne/17.jpg",
+"t": "File:Steep street in Bairro Alto, Lisbon, Portugal.jpg",
+"a": "Dudva",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Steep_street_in_Bairro_Alto,_Lisbon,_Portugal.jpg",
+"q": "Bairro Alto Lisbon street"
+},
+{
+"f": "tools/cm/tt-lisbonne/18.jpg",
+"t": "File:Lisbon panorama from the Bairro Alto.jpg",
+"a": "Dudva",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lisbon_panorama_from_the_Bairro_Alto.jpg",
+"q": "Bairro Alto Lisbon street"
+},
+{
+"f": "tools/cm/tt-lisbonne/19.jpg",
+"t": "File:Lisboa - Bairro Alto (53860263796).jpg",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lisboa_-_Bairro_Alto_(53860263796).jpg",
+"q": "Bairro Alto Lisbon street"
+},
+{
+"f": "tools/cm/tt-lisbonne/20.jpg",
+"t": "File:Lisboa - Bairro Alto (53846519737).jpg",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lisboa_-_Bairro_Alto_(53846519737).jpg",
+"q": "Bairro Alto Lisbon street"
+},
+{
+"f": "tools/cm/tt-lisbonne/21.jpg",
+"t": "File:Arco Triunfal da Rua Augusta, Plaza del Comercio, Lisboa, Portugal, 2012-05-12, DD 02.JPG",
+"a": "Diego Delso",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta,_Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_02.JPG",
+"q": "Rua Augusta Lisbon incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/22.jpg",
+"t": "File:Rua Augusta from the Arco Triunfal, Lisbon, 20250604 1428 9280.jpg",
+"a": "Jakub Hałun",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rua_Augusta_from_the_Arco_Triunfal,_Lisbon,_20250604_1428_9280.jpg",
+"q": "Rua Augusta Lisbon incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/23.jpg",
+"t": "File:Rua Augusta from the Arco Triunfal, Lisbon, 20250604 1428 9281.jpg",
+"a": "Jakub Hałun",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rua_Augusta_from_the_Arco_Triunfal,_Lisbon,_20250604_1428_9281.jpg",
+"q": "Rua Augusta Lisbon incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/24.jpg",
+"t": "File:Arco Triunfal da Rua Augusta - Lisbon - Portugal - 03.jpg",
+"a": "NorbertNagel",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta_-_Lisbon_-_Portugal_-_03.jpg",
+"q": "Rua Augusta Lisbon incategory:Quality_images"
+}
+],
+"pont": [
+{
+"f": "tools/cm/tt-lisbonne/25.jpg",
+"t": "File:Marina and 25 de Abril Bridge after sunset - Jppico 44.jpg",
+"a": "Jppico",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Marina_and_25_de_Abril_Bridge_after_sunset_-_Jppico_44.jpg",
+"q": "Ponte 25 de Abril sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/27.jpg",
+"t": "File:Sonneuntergang und Ponte 25 de Abril im Blick (14008867865).jpg",
+"a": "jad99 from Graz, Austria",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sonneuntergang_und_Ponte_25_de_Abril_im_Blick_(14008867865).jpg",
+"q": "Ponte 25 de Abril sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/28.jpg",
+"t": "File:Sonneuntergang und Ponte 25 de Abril im Blick (14005680671).jpg",
+"a": "jad99 from Graz, Austria",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sonneuntergang_und_Ponte_25_de_Abril_im_Blick_(14005680671).jpg",
+"q": "Ponte 25 de Abril sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/30.jpg",
+"t": "File:25 de Abril Bridge (36831545756).jpg",
+"a": "Deensel",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:25_de_Abril_Bridge_(36831545756).jpg",
+"q": "Ponte 25 de Abril sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/31.jpg",
+"t": "File:Sunset 2007-2.jpg",
+"a": "Alvesgaspar",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_2007-2.jpg",
+"q": "Lisbon Tagus sunset incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/32.jpg",
+"t": "File:Sunset Sailing on Tagus River (50657098277).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_Sailing_on_Tagus_River_(50657098277).jpg",
+"q": "Lisbon Tagus sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/34.jpg",
+"t": "File:Sunset Sailing on Tagus River (50657005681).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_Sailing_on_Tagus_River_(50657005681).jpg",
+"q": "Lisbon Tagus sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/35.jpg",
+"t": "File:Sunset by the river Tagus (36234308471).jpg",
+"a": "Maria  Eklind",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_by_the_river_Tagus_(36234308471).jpg",
+"q": "Lisbon Tagus sunset"
+},
+{
+"f": "tools/cm/tt-lisbonne/36.jpg",
+"t": "File:Sunset Sailing on Tagus River (50657097567).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_Sailing_on_Tagus_River_(50657097567).jpg",
+"q": "Lisbon Tagus sunset"
+}
+],
+"nata": [
+{
+"f": "tools/cm/tt-lisbonne/37.jpg",
+"t": "File:Funchal (Madeira, Portugal), Rua Dr. Fernão de Ornelas, Nata 7 - Fernão Ornelas -- 2025 -- 1205.jpg",
+"a": "Dietmar Rabich",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_Dr._Fern%C3%A3o_de_Ornelas,_Nata_7_-_Fern%C3%A3o_Ornelas_--_2025_--_1205.jpg",
+"q": "Pastel de nata incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/40.jpg",
+"t": "File:Pastel de nata - Nazare 2021.jpg",
+"a": "Addshore",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_-_Nazare_2021.jpg",
+"q": "Pastel de nata"
+},
+{
+"f": "tools/cm/tt-lisbonne/43.jpg",
+"t": "File:Pastel de Nata - Cornish Bakery, Lewes 2026-07-03.jpg",
+"a": "Andy Li",
 "l": "CC0",
-"u": "https://commons.wikimedia.org/wiki/File:Skyline_in_Nanjing_(20250325).jpg",
-"q": "Nanjing skyline"
+"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_-_Cornish_Bakery,_Lewes_2026-07-03.jpg",
+"q": "Pastel de nata"
 },
 {
-"f": "tools/cm/cp-nanjing/2.jpg",
-"t": "File:Nanjing Skyline.jpg",
-"a": "_大面",
-"l": "CC BY-SA 2.5",
-"u": "https://commons.wikimedia.org/wiki/File:Nanjing_Skyline.jpg",
-"q": "Nanjing skyline"
+"f": "tools/cm/tt-lisbonne/44.jpg",
+"t": "File:Pastel de Nata \"custard tart\" - Latina 2023-12-18.jpg",
+"a": "Andy Li",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_%22custard_tart%22_-_Latina_2023-12-18.jpg",
+"q": "Pastel de nata"
 },
 {
-"f": "tools/cm/cp-nanjing/3.jpg",
-"t": "File:Skyline of Nanjing (View from Nanjing Railway Station), Jul 4 2024.jpg",
-"a": "A Chinese ID",
+"f": "tools/cm/tt-lisbonne/45.jpg",
+"t": "File:Pastel de Nata and Latte macchiato - Bussing 2024-12-03.jpg",
+"a": "Andy Li",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_and_Latte_macchiato_-_Bussing_2024-12-03.jpg",
+"q": "Pastel de nata"
+},
+{
+"f": "tools/cm/tt-lisbonne/46.jpg",
+"t": "File:Pastéis de Belém工房風景.jpg",
+"a": "OJ-JP",
 "l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Skyline_of_Nanjing_(View_from_Nanjing_Railway_Station),_Jul_4_2024.jpg",
-"q": "Nanjing skyline"
+"u": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m%E5%B7%A5%E6%88%BF%E9%A2%A8%E6%99%AF.jpg",
+"q": "Pastéis de Belém"
 },
 {
-"f": "tools/cm/cp-nanjing/4.jpg",
-"t": "File:Nanjing skyline from Jiming Temple.jpg",
-"a": "Radosław Botev",
-"l": "CC BY 3.0 pl",
-"u": "https://commons.wikimedia.org/wiki/File:Nanjing_skyline_from_Jiming_Temple.jpg",
-"q": "Nanjing skyline"
+"f": "tools/cm/tt-lisbonne/47.jpg",
+"t": "File:Pastéis de Belém -13.jpg",
+"a": "claralieu",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m_-13.jpg",
+"q": "Pastéis de Belém"
 },
 {
-"f": "tools/cm/cp-nanjing/5.jpg",
-"t": "File:20260803 Xuanwu Lake and Nanjing Railway Station.jpg",
-"a": "Windmemories",
+"f": "tools/cm/tt-lisbonne/49.jpg",
+"t": "File:Takeout • Original Pastéis de Belém (1837) (50660175068).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Takeout_%E2%80%A2_Original_Past%C3%A9is_de_Bel%C3%A9m_(1837)_(50660175068).jpg",
+"q": "Pastéis de Belém"
+},
+{
+"f": "tools/cm/tt-lisbonne/50.jpg",
+"t": "File:Pastéis de Belém -1.jpg",
+"a": "claralieu",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m_-1.jpg",
+"q": "Pastéis de Belém"
+}
+],
+"beach": [
+{
+"f": "tools/cm/tt-lisbonne/54.jpg",
+"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662666991).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662666991).jpg",
+"q": "Carcavelos beach"
+},
+{
+"f": "tools/cm/tt-lisbonne/55.jpg",
+"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662669256).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662669256).jpg",
+"q": "Carcavelos beach"
+},
+{
+"f": "tools/cm/tt-lisbonne/56.jpg",
+"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662758252).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662758252).jpg",
+"q": "Carcavelos beach"
+},
+{
+"f": "tools/cm/tt-lisbonne/57.jpg",
+"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662756212).jpg",
+"a": "Sonse",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662756212).jpg",
+"q": "Carcavelos beach"
+},
+{
+"f": "tools/cm/tt-lisbonne/59.jpg",
+"t": "File:Guincho June 2013-1.jpg",
+"a": "Alvesgaspar",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Guincho_June_2013-1.jpg",
+"q": "Cascais beach incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/60.jpg",
+"t": "File:Guincho June 2013-2.jpg",
+"a": "Alvesgaspar",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Guincho_June_2013-2.jpg",
+"q": "Cascais beach incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-lisbonne/61.jpg",
+"t": "File:Praia da Rainha - Q49323776.jpg",
+"a": "PESP/ Wikimedia",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Praia_da_Rainha_-_Q49323776.jpg",
+"q": "Cascais beach"
+},
+{
+"f": "tools/cm/tt-lisbonne/62.jpg",
+"t": "File:2019-06-09 Praia Da Rainha seen by Largo Praia Da Rainha Cascais.jpg",
+"a": "Alexmar983",
 "l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Nanjing_Railway_Station.jpg",
-"q": "Xuanwu Lake Nanjing"
+"u": "https://commons.wikimedia.org/wiki/File:2019-06-09_Praia_Da_Rainha_seen_by_Largo_Praia_Da_Rainha_Cascais.jpg",
+"q": "Cascais beach"
 },
 {
-"f": "tools/cm/cp-nanjing/6.jpg",
-"t": "File:Xuanwu Lake at dusk, seen from Bank of Beijing (Nanjing Branch).png",
-"a": "Vanished User d421Lj4N3Cr45as0",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Xuanwu_Lake_at_dusk,_seen_from_Bank_of_Beijing_(Nanjing_Branch).png",
-"q": "Xuanwu Lake Nanjing"
+"f": "tools/cm/tt-lisbonne/63.jpg",
+"t": "File:Cascais Praia da Rainha (53890743661).jpg",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cascais_Praia_da_Rainha_(53890743661).jpg",
+"q": "Cascais beach"
 },
 {
-"f": "tools/cm/cp-nanjing/7.jpg",
-"t": "File:Xuanwu Lake at night, seen from Bank of Beijing (Nanjing Branch).png",
-"a": "Vanished User d421Lj4N3Cr45as0",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Xuanwu_Lake_at_night,_seen_from_Bank_of_Beijing_(Nanjing_Branch).png",
-"q": "Xuanwu Lake Nanjing"
-},
-{
-"f": "tools/cm/cp-nanjing/8.jpg",
-"t": "File:20260803 Xuanwu Lake and Purple Mountain.jpg",
-"a": "Windmemories",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg",
-"q": "Xuanwu Lake Nanjing"
-},
-{
-"f": "tools/cm/cp-nanjing/9.jpg",
-"t": "File:2024Apr - Nanjing City Wall (south section) - img 11.jpg",
-"a": "Chainwit.",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:2024Apr_-_Nanjing_City_Wall_(south_section)_-_img_11.jpg",
-"q": "Nanjing city wall incategory:Quality_images"
-},
-{
-"f": "tools/cm/cp-nanjing/10.jpg",
-"t": "File:2024Apr - Nanjing City Wall (south section) - img 10.jpg",
-"a": "Chainwit.",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:2024Apr_-_Nanjing_City_Wall_(south_section)_-_img_10.jpg",
-"q": "Nanjing city wall incategory:Quality_images"
-},
-{
-"f": "tools/cm/cp-nanjing/11.jpg",
-"t": "File:2024-Apr Linggu Pagoda 灵谷塔 Nanjing - img 04.jpg",
-"a": "Chainwit.",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:2024-Apr_Linggu_Pagoda_%E7%81%B5%E8%B0%B7%E5%A1%94_Nanjing_-_img_04.jpg",
-"q": "Nanjing city wall incategory:Quality_images"
-},
-{
-"f": "tools/cm/cp-nanjing/12.jpg",
-"t": "File:2024-Apr Niushoushan Nanjing - 佛顶宫 Foding Palace (exterior) 02.jpg",
-"a": "Chainwit.",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:2024-Apr_Niushoushan_Nanjing_-_%E4%BD%9B%E9%A1%B6%E5%AE%AB_Foding_Palace_(exterior)_02.jpg",
-"q": "Nanjing city wall incategory:Quality_images"
+"f": "tools/cm/tt-lisbonne/67.jpg",
+"t": "File:Praia da Rainha - Portugal (8684841677).jpg",
+"a": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Praia_da_Rainha_-_Portugal_(8684841677).jpg",
+"q": "Cascais beach"
 }
 ]
 }
