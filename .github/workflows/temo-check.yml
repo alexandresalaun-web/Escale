@@ -11,4 +11,6 @@ jobs:
           echo "admin: $(curl -s -o /dev/null -w '%{http_code}' $U/admin)"
           echo "envoi sans origine: $(curl -s -X POST -H 'Content-Type: application/json' -d '{}' $U/envoyer)"
           echo "envoi incomplet: $(curl -s -X POST -H 'Content-Type: application/json' -H 'Origin: https://alexandresalaun-web.github.io' -d '{"c":"lisbonne"}' $U/envoyer)"
+          echo "envoi incomplet goescale: $(curl -s -X POST -H 'Content-Type: application/json' -H 'Origin: https://goescale.com' -d '{"c":"lisbonne"}' $U/envoyer)"
+          echo "cors goescale: $(curl -s -o /dev/null -D - -X OPTIONS -H 'Origin: https://goescale.com' $U/envoyer | grep -i access-control-allow-origin)"
           echo "admin sans cle: $(curl -s -X POST $U/admin/liste)"
