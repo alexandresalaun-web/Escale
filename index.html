@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pw6VEF0dCNvI0jahPg3vl1QaQXOE/497ebu3WmueRYM=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-KLQxfnonfq9GqRUdyYv8sHKjzBiP7tJco66ZRnG0GZU=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -47,6 +47,9 @@
 .tm-r label:has(input:checked){border-color:var(--blue2);background:var(--soft)}.tm-r label{min-height:42px;padding:0 16px;box-sizing:border-box}.tm-note input{position:absolute;opacity:0}.tm-note label{min-width:44px;justify-content:center}
 .tm-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}.tm-ok{display:flex!important;gap:10px;align-items:flex-start;font-weight:500!important;color:var(--mute)}.tm-ok input{margin-top:3px;width:18px;height:18px;flex:none}
 .tm-e{color:var(--pink2);margin:0;min-height:0;font-weight:600}.tm-e:empty{display:none}.tm-send{width:100%;margin-top:0}.tm-done p{margin:0;line-height:1.5}
+.av-0{background:var(--soft2);border:1px solid var(--line);border-radius:20px;padding:22px 24px;max-width:640px}.av-0 h3{margin:0 0 8px;font-size:20px}.av-0 p{margin:0 0 12px;line-height:1.55}.av-0 ul{margin:0 0 14px;padding-left:20px;line-height:1.7}.av-0 .btn{width:auto}
+.av-city{display:inline-block;font-weight:800;font-size:16px;color:var(--ink);text-decoration:none;margin-bottom:6px}.av-city:hover{text-decoration:underline}.av-go{width:auto;margin:0}
+.vt-x{display:none}@media(max-width:1300px){.vtabs a{padding:8px 9px;font-size:13.5px}}@media(min-width:1101px) and (max-width:1300px){#vbar .vb-in{flex-wrap:nowrap}#vbar .vtabs{flex:0 1 auto}#vbar .srch{flex:1 1 180px;min-width:150px}}
 </style>
 <style>[hidden]{display:none!important}
 /* VOICE everyday travel and study, airy and sure of itself, like an airline's best product page
@@ -1148,7 +1151,7 @@ html{scroll-padding-top:76px}
 <div class="vbar" id="vbar"><div class="vb-in">
 <a class="logo" href="#accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#ff2f7a"/><path d="M8 18.5l16-7-4.5 9.5-3-3-3.5 3 .5-4z" fill="#fff"/></svg>Escale</a>
 <div class="srch" id="srch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Rechercher une ville ou un pays" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="qList" aria-label="Rechercher une destination"><ul id="qList" role="listbox" hidden></ul></div>
-<nav class="vtabs" aria-label="Principale"><a href="#accueil" data-v="home">Accueil</a><a href="#ville" data-v="ville" id="vtVille">Fiche ville</a><a href="#annee" data-v="annee">Mon année</a><a href="#comparer" data-v="comparer">Comparer</a><a href="#ecoles" data-v="ecoles">Écoles</a><a href="#campus" data-v="campus">Campus<span class="vt-x"> à l'étranger</span></a></nav>
+<nav class="vtabs" aria-label="Principale"><a href="#accueil" data-v="home">Accueil</a><a href="#ville" data-v="ville" id="vtVille">Fiche ville</a><a href="#avis" data-v="avis">Témoignages</a><a href="#annee" data-v="annee">Mon année</a><a href="#comparer" data-v="comparer">Comparer</a><a href="#ecoles" data-v="ecoles">Écoles</a><a href="#campus" data-v="campus">Campus<span class="vt-x"> à l'étranger</span></a></nav>
 </div></div>
 <header class="sky band nt v-e" id="top">
 <div class="skyph" aria-hidden="true"></div><canvas id="fx" aria-hidden="true"></canvas>
@@ -1247,6 +1250,10 @@ html{scroll-padding-top:76px}
 <p class="note2 eco-note">Accords relevés en novembre 2026 sur les sites des écoles. Seuls les partenaires situés dans une ville Escale apparaissent ici.</p>
 </div>
 </section>
+<section class="band" id="avis" hidden><div class="wrap">
+<div class="dest-head"><div><h2>Témoignages d'étudiants</h2><p class="eco-lead">Ce que les étudiants partis disent vraiment : le loyer payé, le budget, ce qu'ils auraient aimé savoir. Chaque avis est relu avant publication.</p></div><button type="button" class="btn av-go">Raconte ton échange</button></div>
+<div id="avList" aria-live="polite"></div>
+</div></section>
 <section class="band" id="campus"><div class="wrap">
 <div class="dest-head"><div><h2>Campus à l'étranger</h2><p class="eco-lead">Certaines écoles ont leurs propres campus hors de France. Tu y pars avec ton école, sans passer par un accord d'échange.</p></div></div>
 <div class="cmpk cpk" id="cpK" role="group" aria-label="Filtrer par école"></div>
@@ -3530,13 +3537,21 @@ window.__temoOpen=open;
 const ul=$("temo");
 if(ul){let last=null;const tick=()=>{if(sel&&sel!==last){last=sel;show(sel)}};
  const u=$("fUnis");if(u)new MutationObserver(tick).observe(u,{childList:true});tick()}
+/* onglet principal Témoignages */
+{const sec=$("avis");
+ if(sec){sec.querySelector(".av-go").onclick=()=>open(null);let done=false;
+  const render=async()=>{if(sec.hidden||done)return;done=true;const box=$("avList");box.innerHTML='<p class="tm-in">Chargement…</p>';
+   let R={items:[],n:0};try{const r=await fetch(TEMO_URL+"/recents");if(r.ok)R=await r.json()}catch(_){}
+   if(!R.items.length){box.innerHTML=`<div class="av-0"><h3>Les premiers témoignages arrivent</h3><p>Cette page vient d'ouvrir. Si tu es déjà parti en échange ou en double diplôme, ton avis sera parmi les premiers et aidera directement ceux qui hésitent.</p><ul><li><b>Le loyer que tu as vraiment payé</b>, et ton budget du mois</li><li><b>Ce que tu aurais aimé savoir</b> avant de partir</li><li><b>Ta note</b> et ton meilleur conseil</li></ul><p class="tm-in">3 minutes, sans compte, sans email. Ton prénom seulement si tu veux.</p><button type="button" class="btn av-go2">Raconte ton échange</button></div>`;box.querySelector(".av-go2").onclick=()=>open(null);return}
+   box.innerHTML=`<p class="tm-in">${R.n} témoignage${R.n>1?"s":""} publié${R.n>1?"s":""}. Les plus récents :</p><div class="tm-l av-l">${R.items.map(x=>card(x).replace('<article class="tm-c">',`<article class="tm-c"><a class="av-city" href="#${esc(x.c)}">${esc(x.ville)}</a>`)).join("")}</div>`};
+  new MutationObserver(render).observe(sec,{attributes:true,attributeFilter:["hidden"]});render()}}
 /* lien direct à partager : #raconte */
 const hr=()=>{if(location.hash==="#raconte"){open(null);history.replaceState(null,"",location.pathname)}};
 addEventListener("hashchange",hr);setTimeout(hr,300);
 }
 
 /* vues : accueil, fiche ville, mon année, comparer, écoles, campus */
-const VIEWS={home:["top","destinations","contribuer"],ville:["fiche"],annee:["annee"],comparer:["comparer"],quiz:["quiz"],ecoles:["ecoles"],campus:["campus"]};
+const VIEWS={home:["top","destinations","contribuer"],ville:["fiche"],annee:["annee"],comparer:["comparer"],quiz:["quiz"],ecoles:["ecoles"],campus:["campus"],avis:["avis"]};
 const VALL=[...new Set(Object.values(VIEWS).flat())];
 function goView(v,opt){opt=opt||{};document.body.dataset.v=v;VALL.forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=!VIEWS[v].includes(id)});
  document.querySelectorAll(".vtabs a").forEach(a=>a.dataset.v===v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));

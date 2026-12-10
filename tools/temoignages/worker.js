@@ -83,6 +83,12 @@ export default {
       return json({ items }, 200, { ...cors, "Cache-Control": "public, max-age=300" });
     }
 
+    // derniers témoignages publiés, toutes villes
+    if (req.method === "GET" && path === "/recents") {
+      const items = (await env.TEMO.get("recent", "json")) || [];
+      return json({ items, n: Number(await env.TEMO.get("n")) || items.length }, 200, { ...cors, "Cache-Control": "public, max-age=300" });
+    }
+
     // envoi d'un témoignage depuis le site
     if (req.method === "POST" && path === "/envoyer") {
       if (!ok) return json({ err: "interdit" }, 403, cors);
@@ -120,6 +126,10 @@ export default {
         const L = (await env.TEMO.get("c:" + t.c, "json")) || [];
         L.unshift(t);
         await env.TEMO.put("c:" + t.c, JSON.stringify(L.slice(0, 200)));
+        const R = (await env.TEMO.get("recent", "json")) || [];
+        R.unshift(t);
+        await env.TEMO.put("recent", JSON.stringify(R.slice(0, 60)));
+        await env.TEMO.put("n", String((Number(await env.TEMO.get("n")) || 0) + 1));
         await env.TEMO.delete("p:" + id);
         return json({ ok: true }, 200, {});
       }
@@ -128,6 +138,9 @@ export default {
       if (path === "/admin/retirer" && c && id) {
         const L = ((await env.TEMO.get("c:" + c, "json")) || []).filter(t => t.id !== id);
         await env.TEMO.put("c:" + c, JSON.stringify(L));
+        const R = ((await env.TEMO.get("recent", "json")) || []).filter(t => t.id !== id);
+        await env.TEMO.put("recent", JSON.stringify(R));
+        await env.TEMO.put("n", String(Math.max(0, (Number(await env.TEMO.get("n")) || 1) - 1)));
         return json({ ok: true }, 200, {});
       }
       return json({ err: "inconnu" }, 404, {});
