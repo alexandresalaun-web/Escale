@@ -1,431 +1,1481 @@
 {
-"tt-lisbonne": {
+"tt-barcelone": {
 "main": [
 {
-"f": "tools/cm/tt-lisbonne/1.jpg",
-"t": "File:Tram 28 Lisbon Portuguese.jpg",
-"a": "Ввласенко",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Tram_28_Lisbon_Portuguese.jpg",
-"q": "Lisbon tram 28 incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/2.jpg",
-"t": "File:Number 28 tram, Calçada de São Francisco, Lisbon, Portugal julesvernex2.jpg",
-"a": "Jules Verne Times Two\n\nhttp://julesvernex2.com",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Number_28_tram,_Cal%C3%A7ada_de_S%C3%A3o_Francisco,_Lisbon,_Portugal_julesvernex2.jpg",
-"q": "Lisbon tram 28 incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/3.jpg",
-"t": "File:Tram of line 28E on Rua Augusto Rosa in Lisbon, 20250603 2011 9033.jpg",
-"a": "Jakub Hałun",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Tram_of_line_28E_on_Rua_Augusto_Rosa_in_Lisbon,_20250603_2011_9033.jpg",
-"q": "Lisbon tram 28 incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/4.jpg",
-"t": "File:Lisbon BW 2018-10-03 13-34-55.jpg",
-"a": "Berthold Werner",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lisbon_BW_2018-10-03_13-34-55.jpg",
-"q": "Lisbon tram 28 incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/5.jpg",
-"t": "File:View from Balcón de Europa in Nerja 2014.jpg",
-"a": "Tuxyso",
-"l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:View_from_Balc%C3%B3n_de_Europa_in_Nerja_2014.jpg",
-"q": "Elétrico 28 Lisboa incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/6.jpg",
-"t": "File:01-พระที่นั่งคูหาคฤหาสน์.jpg",
-"a": "BerryJ",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:01-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%99%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B9%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A4%E0%B8%AB%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B9%8C.jpg",
-"q": "Elétrico 28 Lisboa incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/7.jpg",
-"t": "File:Tramway place Cathédrale Lisbonne 6.jpg",
-"a": "Chabe01",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Tramway_place_Cath%C3%A9drale_Lisbonne_6.jpg",
-"q": "Elétrico 28 Lisboa incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/8.jpg",
-"t": "File:Lissabon - Alfama - Largo de Santa Luzia - Streetcar - 2.jpg",
-"a": "Ingo Mehling",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Alfama_-_Largo_de_Santa_Luzia_-_Streetcar_-_2.jpg",
-"q": "Elétrico 28 Lisboa incategory:Quality_images"
-}
-],
-"alfama": [
-{
-"f": "tools/cm/tt-lisbonne/9.jpg",
-"t": "File:Alfama Rooftops and Tagus River View, Lisbon (54733828355).jpg",
-"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Alfama_Rooftops_and_Tagus_River_View,_Lisbon_(54733828355).jpg",
-"q": "Alfama Lisbon rooftops"
-},
-{
-"f": "tools/cm/tt-lisbonne/10.jpg",
-"t": "File:Alfama Rooftops and Tagus River View, Lisbon (54733698959).jpg",
-"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Alfama_Rooftops_and_Tagus_River_View,_Lisbon_(54733698959).jpg",
-"q": "Alfama Lisbon rooftops"
-},
-{
-"f": "tools/cm/tt-lisbonne/11.jpg",
-"t": "File:São Vicente de Fora and Castelo de São Jorge Over Alfama Rooftops, Lisbon, Portugal (54739478457).jpg",
-"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Vicente_de_Fora_and_Castelo_de_S%C3%A3o_Jorge_Over_Alfama_Rooftops,_Lisbon,_Portugal_(54739478457).jpg",
-"q": "Alfama Lisbon rooftops"
-},
-{
-"f": "tools/cm/tt-lisbonne/12.jpg",
-"t": "File:Miradouro de Santa Luzia View over Alfama, Lisbon (54733651122).jpg",
-"a": "Dale Cruse - 10M views from San Francisco, CA, USA",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Miradouro_de_Santa_Luzia_View_over_Alfama,_Lisbon_(54733651122).jpg",
-"q": "Alfama Lisbon rooftops"
-},
-{
-"f": "tools/cm/tt-lisbonne/13.jpg",
-"t": "File:View from Miradouro de Santa Luzia, Lisbon, 20250603 2016 9045.jpg",
-"a": "Jakub Hałun",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia,_Lisbon,_20250603_2016_9045.jpg",
-"q": "Miradouro Santa Luzia incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/14.jpg",
-"t": "File:View from Miradouro de Santa Luzia, Lisbon, 20250603 2015 9043.jpg",
-"a": "Jakub Hałun",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_de_Santa_Luzia,_Lisbon,_20250603_2015_9043.jpg",
-"q": "Miradouro Santa Luzia incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/15.jpg",
-"t": "File:Lissabon - Santa Luzia - Alfama - 1.jpg",
-"a": "Ingo Mehling",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Santa_Luzia_-_Alfama_-_1.jpg",
-"q": "Miradouro Santa Luzia incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/16.jpg",
-"t": "File:Lissabon - Santa Luzia - Alfama - 2.jpg",
-"a": "Ingo Mehling",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lissabon_-_Santa_Luzia_-_Alfama_-_2.jpg",
-"q": "Miradouro Santa Luzia incategory:Quality_images"
-}
-],
-"bairro": [
-{
-"f": "tools/cm/tt-lisbonne/17.jpg",
-"t": "File:Steep street in Bairro Alto, Lisbon, Portugal.jpg",
-"a": "Dudva",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Steep_street_in_Bairro_Alto,_Lisbon,_Portugal.jpg",
-"q": "Bairro Alto Lisbon street"
-},
-{
-"f": "tools/cm/tt-lisbonne/18.jpg",
-"t": "File:Lisbon panorama from the Bairro Alto.jpg",
-"a": "Dudva",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lisbon_panorama_from_the_Bairro_Alto.jpg",
-"q": "Bairro Alto Lisbon street"
-},
-{
-"f": "tools/cm/tt-lisbonne/19.jpg",
-"t": "File:Lisboa - Bairro Alto (53860263796).jpg",
-"a": "Jorge Franganillo",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lisboa_-_Bairro_Alto_(53860263796).jpg",
-"q": "Bairro Alto Lisbon street"
-},
-{
-"f": "tools/cm/tt-lisbonne/20.jpg",
-"t": "File:Lisboa - Bairro Alto (53846519737).jpg",
-"a": "Jorge Franganillo",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Lisboa_-_Bairro_Alto_(53846519737).jpg",
-"q": "Bairro Alto Lisbon street"
-},
-{
-"f": "tools/cm/tt-lisbonne/21.jpg",
-"t": "File:Arco Triunfal da Rua Augusta, Plaza del Comercio, Lisboa, Portugal, 2012-05-12, DD 02.JPG",
-"a": "Diego Delso",
-"l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta,_Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_02.JPG",
-"q": "Rua Augusta Lisbon incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/22.jpg",
-"t": "File:Rua Augusta from the Arco Triunfal, Lisbon, 20250604 1428 9280.jpg",
-"a": "Jakub Hałun",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Rua_Augusta_from_the_Arco_Triunfal,_Lisbon,_20250604_1428_9280.jpg",
-"q": "Rua Augusta Lisbon incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/23.jpg",
-"t": "File:Rua Augusta from the Arco Triunfal, Lisbon, 20250604 1428 9281.jpg",
-"a": "Jakub Hałun",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Rua_Augusta_from_the_Arco_Triunfal,_Lisbon,_20250604_1428_9281.jpg",
-"q": "Rua Augusta Lisbon incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/24.jpg",
-"t": "File:Arco Triunfal da Rua Augusta - Lisbon - Portugal - 03.jpg",
-"a": "NorbertNagel",
-"l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Arco_Triunfal_da_Rua_Augusta_-_Lisbon_-_Portugal_-_03.jpg",
-"q": "Rua Augusta Lisbon incategory:Quality_images"
-}
-],
-"pont": [
-{
-"f": "tools/cm/tt-lisbonne/25.jpg",
-"t": "File:Marina and 25 de Abril Bridge after sunset - Jppico 44.jpg",
-"a": "Jppico",
-"l": "CC BY 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Marina_and_25_de_Abril_Bridge_after_sunset_-_Jppico_44.jpg",
-"q": "Ponte 25 de Abril sunset"
-},
-{
-"f": "tools/cm/tt-lisbonne/27.jpg",
-"t": "File:Sonneuntergang und Ponte 25 de Abril im Blick (14008867865).jpg",
-"a": "jad99 from Graz, Austria",
-"l": "CC BY-SA 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sonneuntergang_und_Ponte_25_de_Abril_im_Blick_(14008867865).jpg",
-"q": "Ponte 25 de Abril sunset"
-},
-{
-"f": "tools/cm/tt-lisbonne/28.jpg",
-"t": "File:Sonneuntergang und Ponte 25 de Abril im Blick (14005680671).jpg",
-"a": "jad99 from Graz, Austria",
-"l": "CC BY-SA 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sonneuntergang_und_Ponte_25_de_Abril_im_Blick_(14005680671).jpg",
-"q": "Ponte 25 de Abril sunset"
-},
-{
-"f": "tools/cm/tt-lisbonne/30.jpg",
-"t": "File:25 de Abril Bridge (36831545756).jpg",
-"a": "Deensel",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:25_de_Abril_Bridge_(36831545756).jpg",
-"q": "Ponte 25 de Abril sunset"
-},
-{
-"f": "tools/cm/tt-lisbonne/31.jpg",
-"t": "File:Sunset 2007-2.jpg",
+"f": "tools/cm/tt-barcelone/1.jpg",
+"t": "File:Sagrada Familia March 2015-19bw.jpg",
 "a": "Alvesgaspar",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_March_2015-19bw.jpg",
+"q": "Sagrada Familia Barcelona incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/2.jpg",
+"t": "File:Sagrada Familia March 2015-10a.jpg",
+"a": "Alvesgaspar",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia_March_2015-10a.jpg",
+"q": "Sagrada Familia Barcelona incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/3.jpg",
+"t": "File:Sagrada Familia, Barcelona (P1170687).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia,_Barcelona_(P1170687).jpg",
+"q": "Sagrada Familia Barcelona incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/4.jpg",
+"t": "File:Sagrada Familia, Barcelona (P1170689).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sagrada_Familia,_Barcelona_(P1170689).jpg",
+"q": "Sagrada Familia Barcelona incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/5.jpg",
+"t": "File:Park Güell 02.jpg",
+"a": "Bernard Gagnon",
 "l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_2007-2.jpg",
-"q": "Lisbon Tagus sunset incategory:Quality_images"
+"u": "https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_02.jpg",
+"q": "Park Güell Barcelona incategory:Quality_images"
 },
 {
-"f": "tools/cm/tt-lisbonne/32.jpg",
-"t": "File:Sunset Sailing on Tagus River (50657098277).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_Sailing_on_Tagus_River_(50657098277).jpg",
-"q": "Lisbon Tagus sunset"
+"f": "tools/cm/tt-barcelone/6.jpg",
+"t": "File:Barcelona Parc Güell el drac.jpg",
+"a": "Isiwal",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_Parc_G%C3%BCell_el_drac.jpg",
+"q": "Park Güell Barcelona incategory:Quality_images"
 },
 {
-"f": "tools/cm/tt-lisbonne/34.jpg",
-"t": "File:Sunset Sailing on Tagus River (50657005681).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_Sailing_on_Tagus_River_(50657005681).jpg",
-"q": "Lisbon Tagus sunset"
+"f": "tools/cm/tt-barcelone/7.jpg",
+"t": "File:Barcelona parc Güell la placa benches.jpg",
+"a": "Isiwal",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_parc_G%C3%BCell_la_placa_benches.jpg",
+"q": "Park Güell Barcelona incategory:Quality_images"
 },
 {
-"f": "tools/cm/tt-lisbonne/35.jpg",
-"t": "File:Sunset by the river Tagus (36234308471).jpg",
-"a": "Maria  Eklind",
-"l": "CC BY-SA 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_by_the_river_Tagus_(36234308471).jpg",
-"q": "Lisbon Tagus sunset"
-},
-{
-"f": "tools/cm/tt-lisbonne/36.jpg",
-"t": "File:Sunset Sailing on Tagus River (50657097567).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_Sailing_on_Tagus_River_(50657097567).jpg",
-"q": "Lisbon Tagus sunset"
+"f": "tools/cm/tt-barcelone/8.jpg",
+"t": "File:Barcelona parc Güell la placa 2013 04.jpg",
+"a": "Isiwal",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_parc_G%C3%BCell_la_placa_2013_04.jpg",
+"q": "Park Güell Barcelona incategory:Quality_images"
 }
 ],
-"nata": [
+"gothic": [
 {
-"f": "tools/cm/tt-lisbonne/37.jpg",
-"t": "File:Funchal (Madeira, Portugal), Rua Dr. Fernão de Ornelas, Nata 7 - Fernão Ornelas -- 2025 -- 1205.jpg",
+"f": "tools/cm/tt-barcelone/10.jpg",
+"t": "File:Street cleaning in the Barri Gotic 02.jpg",
+"a": "Kritzolina",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Street_cleaning_in_the_Barri_Gotic_02.jpg",
+"q": "Barri Gòtic Barcelona street"
+},
+{
+"f": "tools/cm/tt-barcelone/11.jpg",
+"t": "File:Street cleaning in the Barri Gotic 01.jpg",
+"a": "Kritzolina",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Street_cleaning_in_the_Barri_Gotic_01.jpg",
+"q": "Barri Gòtic Barcelona street"
+},
+{
+"f": "tools/cm/tt-barcelone/13.jpg",
+"t": "File:Arpella del Barri Gòtic - 20210515 193634.jpg",
+"a": "pere prlpz",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Arpella_del_Barri_G%C3%B2tic_-_20210515_193634.jpg",
+"q": "Barri Gòtic Barcelona street"
+},
+{
+"f": "tools/cm/tt-barcelone/21.jpg",
+"t": "File:Barcelona - El Born. Passeig del Born.jpg",
+"a": "Fred Romero",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_-_El_Born._Passeig_del_Born.jpg",
+"q": "El Born Barcelona street"
+},
+{
+"f": "tools/cm/tt-barcelone/22.jpg",
+"t": "File:Barcelona - El Born. Passeig del Born (1).jpg",
+"a": "Fred Romero",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_-_El_Born._Passeig_del_Born_(1).jpg",
+"q": "El Born Barcelona street"
+},
+{
+"f": "tools/cm/tt-barcelone/23.jpg",
+"t": "File:Barcelona El Born (50262879947).jpg",
+"a": "Jorge Franganillo",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_El_Born_(50262879947).jpg",
+"q": "El Born Barcelona street"
+},
+{
+"f": "tools/cm/tt-barcelone/24.jpg",
+"t": "File:246 Jaciment del Born (Barcelona), el Bornet.jpg",
+"a": "Enric",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:246_Jaciment_del_Born_(Barcelona),_el_Bornet.jpg",
+"q": "El Born Barcelona street"
+}
+],
+"market": [
+{
+"f": "tools/cm/tt-barcelone/26.jpg",
+"t": "File:Boqueria, Barcelona (P1170751).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Boqueria,_Barcelona_(P1170751).jpg",
+"q": "Mercat de la Boqueria incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/27.jpg",
+"t": "File:Oysters for sale at Mercat de la Boqueria.jpg",
+"a": "Kritzolina",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Oysters_for_sale_at_Mercat_de_la_Boqueria.jpg",
+"q": "Mercat de la Boqueria incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/29.jpg",
+"t": "File:Boqueria, Barcelona (P1170752).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Boqueria,_Barcelona_(P1170752).jpg",
+"q": "Mercat de la Boqueria incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/30.jpg",
+"t": "File:Boqueria, Barcelona (P1170750).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Boqueria,_Barcelona_(P1170750).jpg",
+"q": "Mercat de la Boqueria incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/32.jpg",
+"t": "File:Puesto de frutas en el Mercado de La Boquería en Barcelona.jpg",
+"a": "AJordan1971",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Puesto_de_frutas_en_el_Mercado_de_La_Boquer%C3%ADa_en_Barcelona.jpg",
+"q": "Boqueria market fruit"
+}
+],
+"metro": [
+{
+"f": "tools/cm/tt-barcelone/40.jpg",
+"t": "File:12-07-12-wikimania-wdc-by-RalfR-010.jpg",
+"a": "Ralf Roletschek",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:12-07-12-wikimania-wdc-by-RalfR-010.jpg",
+"q": "Barcelona metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/41.jpg",
+"t": "File:Reloj de flores, Stadtpark, Viena, Austria, 2020-01-31, DD 96-98 HDR.jpg",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Reloj_de_flores,_Stadtpark,_Viena,_Austria,_2020-01-31,_DD_96-98_HDR.jpg",
+"q": "Barcelona metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/42.jpg",
+"t": "File:Ipanema and Leblon as seen from Morro Dois Irmãos, with Lagoa and Cantagalo in the background, Rio de Janeiro, Brazil.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Ipanema_and_Leblon_as_seen_from_Morro_Dois_Irm%C3%A3os,_with_Lagoa_and_Cantagalo_in_the_background,_Rio_de_Janeiro,_Brazil.jpg",
+"q": "Barcelona metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/43.jpg",
+"t": "File:Goiaba vermelha.jpg",
+"a": "Rodrigo.Argenton",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Goiaba_vermelha.jpg",
+"q": "Barcelona metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/44.jpg",
+"t": "File:13-08-08-hongkong-by-RalfR-009.jpg",
+"a": "Ralf Roletschek",
+"l": "CC BY 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:13-08-08-hongkong-by-RalfR-009.jpg",
+"q": "Barcelona metro train incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/45.jpg",
+"t": "File:13-08-08-hongkong-by-RalfR-007.jpg",
+"a": "Ralf Roletschek",
+"l": "CC BY 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:13-08-08-hongkong-by-RalfR-007.jpg",
+"q": "Barcelona metro train incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/46.jpg",
+"t": "File:Barcelona L10S metro (interior).jpg",
+"a": "Haobo12",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_L10S_metro_(interior).jpg",
+"q": "Barcelona metro train"
+},
+{
+"f": "tools/cm/tt-barcelone/47.jpg",
+"t": "File:L'Hospitalet de Llobregat Rodalies station.JPG",
+"a": "Smiley.toerist",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:L%27Hospitalet_de_Llobregat_Rodalies_station.JPG",
+"q": "Barcelona metro train"
+},
+{
+"f": "tools/cm/tt-barcelone/49.jpg",
+"t": "File:Barcelona Peu del Funicular metro station (above).jpg",
+"a": "Haobo12",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_Peu_del_Funicular_metro_station_(above).jpg",
+"q": "Barcelona metro train"
+},
+{
+"f": "tools/cm/tt-barcelone/50.jpg",
+"t": "File:Barcelona Peu del Funicular metro station (interior).jpg",
+"a": "Haobo12",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_Peu_del_Funicular_metro_station_(interior).jpg",
+"q": "Barcelona metro train"
+}
+],
+"night": [
+{
+"f": "tools/cm/tt-barcelone/51.jpg",
+"t": "File:Beach, Barcelona (P1170713).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Beach,_Barcelona_(P1170713).jpg",
+"q": "Barceloneta beach incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/52.jpg",
+"t": "File:Beach, Barcelona (P1170712).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Beach,_Barcelona_(P1170712).jpg",
+"q": "Barceloneta beach incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/53.jpg",
+"t": "File:Beach, Barcelona (P1170715).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Beach,_Barcelona_(P1170715).jpg",
+"q": "Barceloneta beach incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-barcelone/54.jpg",
+"t": "File:Bunkers del Carmel Barcelona.jpg",
+"a": "Barcelonatips",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bunkers_del_Carmel_Barcelona.jpg",
+"q": "Bunkers del Carmel Barcelona"
+},
+{
+"f": "tools/cm/tt-barcelone/55.jpg",
+"t": "File:Nice afternoon at the Bunkers del Carmel in Barcelona.jpg",
+"a": "Thingstodoinbarcelona",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Nice_afternoon_at_the_Bunkers_del_Carmel_in_Barcelona.jpg",
+"q": "Bunkers del Carmel Barcelona"
+},
+{
+"f": "tools/cm/tt-barcelone/56.jpg",
+"t": "File:Barcelona, View from Bunkers del Carmel.jpg",
+"a": "Alexey Komarov",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona,_View_from_Bunkers_del_Carmel.jpg",
+"q": "Bunkers del Carmel Barcelona"
+},
+{
+"f": "tools/cm/tt-barcelone/57.jpg",
+"t": "File:View from the Bunkers del Carmel.jpg",
+"a": "Thingstodoinbarcelona",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:View_from_the_Bunkers_del_Carmel.jpg",
+"q": "Bunkers del Carmel Barcelona"
+}
+],
+"view": [
+{
+"f": "tools/cm/tt-barcelone/58.jpg",
+"t": "File:Barcelona-panorama.jpg",
+"a": "Benutzer:Ralf Roletschek.\n\nOriginal uploader was Ralf Roletschek at de.wikipedia",
+"l": "CC BY-SA 2.0 de",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona-panorama.jpg",
+"q": "Barcelona skyline Montjuïc"
+},
+{
+"f": "tools/cm/tt-barcelone/59.jpg",
+"t": "File:Skyline Barcelona graffiti193341.jpg",
+"a": "Manuel C.",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Skyline_Barcelona_graffiti193341.jpg",
+"q": "Barcelona skyline Montjuïc"
+},
+{
+"f": "tools/cm/tt-barcelone/60.jpg",
+"t": "File:Barcelona Docks Panorama.jpg",
+"a": "MarcusObal",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_Docks_Panorama.jpg",
+"q": "Barcelona skyline Montjuïc"
+},
+{
+"f": "tools/cm/tt-barcelone/61.jpg",
+"t": "File:Barcelona Cityscape Panorama - Jan 2007.jpg",
+"a": "Diliff",
+"l": "CC BY 2.5",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona_Cityscape_Panorama_-_Jan_2007.jpg",
+"q": "Barcelona skyline Montjuïc"
+},
+{
+"f": "tools/cm/tt-barcelone/64.jpg",
+"t": "File:Catalonia Panorama Tibidabo 2007.jpg",
+"a": "Friviere",
+"l": "CC BY 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Catalonia_Panorama_Tibidabo_2007.jpg",
+"q": "Barcelona panorama Tibidabo"
+},
+{
+"f": "tools/cm/tt-barcelone/65.jpg",
+"t": "File:Panorama of night in Barcelona.jpg",
+"a": "vplachouras",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Panorama_of_night_in_Barcelona.jpg",
+"q": "Barcelona panorama Tibidabo"
+},
+{
+"f": "tools/cm/tt-barcelone/66.jpg",
+"t": "File:Barcelona. View from Tibidabo.jpg",
+"a": "Oliver-Bonjoch",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Barcelona._View_from_Tibidabo.jpg",
+"q": "Barcelona panorama Tibidabo"
+},
+{
+"f": "tools/cm/tt-barcelone/68.jpg",
+"t": "File:Panoramic view from Tibidabo, from Badalona to Poble Nou.jpg",
+"a": "Joe Mabel",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Panoramic_view_from_Tibidabo,_from_Badalona_to_Poble_Nou.jpg",
+"q": "Barcelona panorama Tibidabo"
+}
+]
+},
+"tt-montreal": {
+"main": [
+{
+"f": "tools/cm/tt-montreal/1.jpg",
+"t": "File:Kondiaronk Belvedere, Montreal city, Canada.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Kondiaronk_Belvedere,_Montreal_city,_Canada.jpg",
+"q": "Montreal skyline Mont Royal incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/2.jpg",
+"t": "File:Vista de Montreal desde el Monte Royal, Canadá, 2017-08-12, DD 126-137 HDR PAN.jpg",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Vista_de_Montreal_desde_el_Monte_Royal,_Canad%C3%A1,_2017-08-12,_DD_126-137_HDR_PAN.jpg",
+"q": "Montreal skyline Mont Royal incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/3.jpg",
+"t": "File:Montreal - QC - Skyline.jpg",
+"a": "Taxiarchos228",
+"l": "CC BY 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montreal_-_QC_-_Skyline.jpg",
+"q": "Montreal skyline Mont Royal incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/4.jpg",
+"t": "File:Montreal city, downtown 002.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Montreal_city,_downtown_002.jpg",
+"q": "Montreal downtown winter"
+},
+{
+"f": "tools/cm/tt-montreal/5.jpg",
+"t": "File:Downtown Montreal skyline from Mount Royal, black and white.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Downtown_Montreal_skyline_from_Mount_Royal,_black_and_white.jpg",
+"q": "Montreal downtown winter"
+},
+{
+"f": "tools/cm/tt-montreal/7.jpg",
+"t": "File:Downtown Montreal, Quebec (29985251111).jpg",
+"a": "Ken Lund from Reno, Nevada, USA",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Downtown_Montreal,_Quebec_(29985251111).jpg",
+"q": "Montreal downtown winter"
+},
+{
+"f": "tools/cm/tt-montreal/8.jpg",
+"t": "File:Downtown Montreal, Quebec (30068530275).jpg",
+"a": "Ken Lund from Reno, Nevada, USA",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Downtown_Montreal,_Quebec_(30068530275).jpg",
+"q": "Montreal downtown winter"
+}
+],
+"old": [
+{
+"f": "tools/cm/tt-montreal/9.jpg",
+"t": "File:Notre-Dame de Montréal Basilica 12.jpg",
+"a": "Louis-Philippe Hébert",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Montr%C3%A9al_Basilica_12.jpg",
+"q": "Old Montreal street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/10.jpg",
+"t": "File:Brick corner building on Rue Saint-Paul, Quebec City.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Brick_corner_building_on_Rue_Saint-Paul,_Quebec_City.jpg",
+"q": "Old Montreal street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/15.jpg",
+"t": "File:Vieux palais de justice de Montréal panorama.jpg",
+"a": "СССР",
+"l": "CC BY-SA 2.5 ca",
+"u": "https://commons.wikimedia.org/wiki/File:Vieux_palais_de_justice_de_Montr%C3%A9al_panorama.jpg",
+"q": "Old Montreal street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/16.jpg",
+"t": "File:Annexe du Vieux Palais de Justice.jpg",
+"a": "СССР",
+"l": "CC BY-SA 2.5 ca",
+"u": "https://commons.wikimedia.org/wiki/File:Annexe_du_Vieux_Palais_de_Justice.jpg",
+"q": "Old Montreal street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/17.jpg",
+"t": "File:Brick building with fire escapes seen from above, Vieux-Québec.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Brick_building_with_fire_escapes_seen_from_above,_Vieux-Qu%C3%A9bec.jpg",
+"q": "Rue Saint-Paul Montréal incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/19.jpg",
+"t": "File:Rue Saint-Paul, Montreal 02.JPG",
+"a": "Jeangagnon",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Paul,_Montreal_02.JPG",
+"q": "Rue Saint-Paul Montréal"
+},
+{
+"f": "tools/cm/tt-montreal/21.jpg",
+"t": "File:Rue Saint-Paul Montreal 12.jpg",
+"a": "Xicotencatl",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Paul_Montreal_12.jpg",
+"q": "Rue Saint-Paul Montréal"
+},
+{
+"f": "tools/cm/tt-montreal/26.jpg",
+"t": "File:Rue Saint-Paul Montreal 7.jpg",
+"a": "Xicotencatl",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Paul_Montreal_7.jpg",
+"q": "Rue Saint-Paul Montréal"
+},
+{
+"f": "tools/cm/tt-montreal/29.jpg",
+"t": "File:Rue Saint-Paul Montreal 11.jpg",
+"a": "Xicotencatl",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_Saint-Paul_Montreal_11.jpg",
+"q": "Rue Saint-Paul Montréal"
+}
+],
+"market": [
+{
+"f": "tools/cm/tt-montreal/30.jpg",
+"t": "File:Marché Jean-Talon 4.jpg",
+"a": "Great11",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Jean-Talon_4.jpg",
+"q": "Marché Jean-Talon"
+},
+{
+"f": "tools/cm/tt-montreal/31.jpg",
+"t": "File:Marché Jean-Talon 5.jpg",
+"a": "Great11",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Jean-Talon_5.jpg",
+"q": "Marché Jean-Talon"
+},
+{
+"f": "tools/cm/tt-montreal/32.jpg",
+"t": "File:Marché Jean-Talon 8.jpg",
+"a": "Great11",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Jean-Talon_8.jpg",
+"q": "Marché Jean-Talon"
+},
+{
+"f": "tools/cm/tt-montreal/33.jpg",
+"t": "File:Marché Jean-Talon 14.jpg",
+"a": "Great11",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:March%C3%A9_Jean-Talon_14.jpg",
+"q": "Marché Jean-Talon"
+},
+{
+"f": "tools/cm/tt-montreal/34.jpg",
+"t": "File:Ostermarsch in Hof (Saale) am 08.04.2023 HOF09514 RAW-Export.png",
+"a": "PantheraLeo1359531",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ostermarsch_in_Hof_(Saale)_am_08.04.2023_HOF09514_RAW-Export.png",
+"q": "Poutine incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/36.jpg",
+"t": "File:Poutine coques frites.jpg",
+"a": "Safyrr",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Poutine_coques_frites.jpg",
+"q": "Poutine"
+},
+{
+"f": "tools/cm/tt-montreal/42.jpg",
+"t": "File:Japanese poutine dish at Little Wolf.jpg",
+"a": "Sdkb",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Japanese_poutine_dish_at_Little_Wolf.jpg",
+"q": "Poutine"
+},
+{
+"f": "tools/cm/tt-montreal/43.jpg",
+"t": "File:Provence Poutine, Flower and Garden Festival, 2025.jpg",
+"a": "(Oinkers42)",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Provence_Poutine,_Flower_and_Garden_Festival,_2025.jpg",
+"q": "Poutine"
+},
+{
+"f": "tools/cm/tt-montreal/45.jpg",
+"t": "File:Alestine's pulled pork poutine.jpg",
+"a": "OhanaUnitedTalk page",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Alestine%27s_pulled_pork_poutine.jpg",
+"q": "Poutine"
+}
+],
+"metro": [
+{
+"f": "tools/cm/tt-montreal/46.jpg",
+"t": "File:Montreal Metro MPM-10 trains at Plamondon Station dllu.jpg",
+"a": "Dllu",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montreal_Metro_MPM-10_trains_at_Plamondon_Station_dllu.jpg",
+"q": "Montreal Metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/47.jpg",
+"t": "File:Rue Marcellin Fabre in Villefranche-de-Rouergue.jpg",
+"a": "Krzysztof Golik",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_Marcellin_Fabre_in_Villefranche-de-Rouergue.jpg",
+"q": "Montreal Metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/51.jpg",
+"t": "File:Skulptur Searching for Utopia von Jan Fabre in Nieuwpoort (Belgien) 2020-09-6.jpg",
+"a": "Gordito1869",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Skulptur_Searching_for_Utopia_von_Jan_Fabre_in_Nieuwpoort_(Belgien)_2020-09-6.jpg",
+"q": "Montreal Metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/52.jpg",
+"t": "File:Passa Monastir-del-Camp two epitaphs 1304 (left) 1323 (right).jpg",
+"a": "Palauenc05",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Passa_Monastir-del-Camp_two_epitaphs_1304_(left)_1323_(right).jpg",
+"q": "Montreal Metro station incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/54.jpg",
+"t": "File:Montreal Metro Train.jpg",
+"a": "Shanmugamp7",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montreal_Metro_Train.jpg",
+"q": "Montreal Metro train"
+},
+{
+"f": "tools/cm/tt-montreal/55.jpg",
+"t": "File:20161004 53 Montreal Metro (26694265058).jpg",
+"a": "David Wilson from Oak Park, Illinois, USA",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:20161004_53_Montreal_Metro_(26694265058).jpg",
+"q": "Montreal Metro train"
+},
+{
+"f": "tools/cm/tt-montreal/56.jpg",
+"t": "File:Jolicoeur Station Platform with train (Montreal).jpg",
+"a": "JustYou80",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Jolicoeur_Station_Platform_with_train_(Montreal).jpg",
+"q": "Montreal Metro train"
+},
+{
+"f": "tools/cm/tt-montreal/57.jpg",
+"t": "File:Montreal Metro (7552207058).jpg",
+"a": "Loozrboy from Toronto, Canada",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montreal_Metro_(7552207058).jpg",
+"q": "Montreal Metro train"
+}
+],
+"night": [
+{
+"f": "tools/cm/tt-montreal/60.jpg",
+"t": "File:Caisse Desjardins du Plateau-Mont-Royal - 05.jpg",
+"a": "Jeangagnon",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Caisse_Desjardins_du_Plateau-Mont-Royal_-_05.jpg",
+"q": "Plateau Mont-Royal street"
+},
+{
+"f": "tools/cm/tt-montreal/61.jpg",
+"t": "File:Caisse Desjardins du Plateau-Mont-Royal - 06.jpg",
+"a": "Jeangagnon",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Caisse_Desjardins_du_Plateau-Mont-Royal_-_06.jpg",
+"q": "Plateau Mont-Royal street"
+},
+{
+"f": "tools/cm/tt-montreal/62.jpg",
+"t": "File:Caisse Desjardins du Plateau-Mont-Royal - 01.jpg",
+"a": "Jeangagnon",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Caisse_Desjardins_du_Plateau-Mont-Royal_-_01.jpg",
+"q": "Plateau Mont-Royal street"
+},
+{
+"f": "tools/cm/tt-montreal/63.jpg",
+"t": "File:Caisse Desjardins du Plateau-Mont-Royal - 04.jpg",
+"a": "Jeangagnon",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Caisse_Desjardins_du_Plateau-Mont-Royal_-_04.jpg",
+"q": "Plateau Mont-Royal street"
+},
+{
+"f": "tools/cm/tt-montreal/65.jpg",
+"t": "File:20181013 - 09 - Montreal panorama (Mile End).jpg",
+"a": "Andre Carrotflower",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:20181013_-_09_-_Montreal_panorama_(Mile_End).jpg",
+"q": "Mile End Montreal"
+}
+],
+"winter": [
+{
+"f": "tools/cm/tt-montreal/66.jpg",
+"t": "File:Kondiaronk Belvedere, Montreal city, Canada.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Kondiaronk_Belvedere,_Montreal_city,_Canada.jpg",
+"q": "Montreal snow street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/67.jpg",
+"t": "File:Chalet du Mont-Royal panorama.jpg",
+"a": "СССР",
+"l": "CC BY-SA 2.5 ca",
+"u": "https://commons.wikimedia.org/wiki/File:Chalet_du_Mont-Royal_panorama.jpg",
+"q": "Montreal snow street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-montreal/68.jpg",
+"t": "File:Snow Flake Light on Saint Cathrine Street, Montreal.jpg",
+"a": "Mathieu Landretti",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Snow_Flake_Light_on_Saint_Cathrine_Street,_Montreal.jpg",
+"q": "Montreal snow street"
+},
+{
+"f": "tools/cm/tt-montreal/69.jpg",
+"t": "File:Rue Ontario at night in the snow, Montreal.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Rue_Ontario_at_night_in_the_snow,_Montreal.jpg",
+"q": "Montreal snow street"
+},
+{
+"f": "tools/cm/tt-montreal/70.jpg",
+"t": "File:Montreal-Bagg-Street-Shul-2023-02-11.jpg",
+"a": "LenMontreal",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Montreal-Bagg-Street-Shul-2023-02-11.jpg",
+"q": "Montreal snow street"
+},
+{
+"f": "tools/cm/tt-montreal/72.jpg",
+"t": "File:Snow in Montreal.jpg",
+"a": "CarlaClemens",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Snow_in_Montreal.jpg",
+"q": "Montreal snow street"
+},
+{
+"f": "tools/cm/tt-montreal/73.jpg",
+"t": "File:London, Greenwich, Royal Greenwich Observatory -- 2016 -- 4745-6-8.jpg",
 "a": "Dietmar Rabich",
 "l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_Dr._Fern%C3%A3o_de_Ornelas,_Nata_7_-_Fern%C3%A3o_Ornelas_--_2025_--_1205.jpg",
-"q": "Pastel de nata incategory:Quality_images"
+"u": "https://commons.wikimedia.org/wiki/File:London,_Greenwich,_Royal_Greenwich_Observatory_--_2016_--_4745-6-8.jpg",
+"q": "Mount Royal winter incategory:Quality_images"
 },
 {
-"f": "tools/cm/tt-lisbonne/40.jpg",
-"t": "File:Pastel de nata - Nazare 2021.jpg",
-"a": "Addshore",
-"l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_nata_-_Nazare_2021.jpg",
-"q": "Pastel de nata"
-},
-{
-"f": "tools/cm/tt-lisbonne/43.jpg",
-"t": "File:Pastel de Nata - Cornish Bakery, Lewes 2026-07-03.jpg",
-"a": "Andy Li",
-"l": "CC0",
-"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_-_Cornish_Bakery,_Lewes_2026-07-03.jpg",
-"q": "Pastel de nata"
-},
-{
-"f": "tools/cm/tt-lisbonne/44.jpg",
-"t": "File:Pastel de Nata \"custard tart\" - Latina 2023-12-18.jpg",
-"a": "Andy Li",
-"l": "CC0",
-"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_%22custard_tart%22_-_Latina_2023-12-18.jpg",
-"q": "Pastel de nata"
-},
-{
-"f": "tools/cm/tt-lisbonne/45.jpg",
-"t": "File:Pastel de Nata and Latte macchiato - Bussing 2024-12-03.jpg",
-"a": "Andy Li",
-"l": "CC0",
-"u": "https://commons.wikimedia.org/wiki/File:Pastel_de_Nata_and_Latte_macchiato_-_Bussing_2024-12-03.jpg",
-"q": "Pastel de nata"
-},
-{
-"f": "tools/cm/tt-lisbonne/46.jpg",
-"t": "File:Pastéis de Belém工房風景.jpg",
-"a": "OJ-JP",
+"f": "tools/cm/tt-montreal/74.jpg",
+"t": "File:London, Greenwich, Royal Greenwich Observatory -- 2016 -- 4744.jpg",
+"a": "Dietmar Rabich",
 "l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m%E5%B7%A5%E6%88%BF%E9%A2%A8%E6%99%AF.jpg",
-"q": "Pastéis de Belém"
+"u": "https://commons.wikimedia.org/wiki/File:London,_Greenwich,_Royal_Greenwich_Observatory_--_2016_--_4744.jpg",
+"q": "Mount Royal winter incategory:Quality_images"
 },
 {
-"f": "tools/cm/tt-lisbonne/47.jpg",
-"t": "File:Pastéis de Belém -13.jpg",
-"a": "claralieu",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m_-13.jpg",
-"q": "Pastéis de Belém"
+"f": "tools/cm/tt-montreal/75.jpg",
+"t": "File:Stairs on Mount Royal in winter.JPG",
+"a": "Jami430",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Stairs_on_Mount_Royal_in_winter.JPG",
+"q": "Mount Royal winter"
 },
 {
-"f": "tools/cm/tt-lisbonne/49.jpg",
-"t": "File:Takeout • Original Pastéis de Belém (1837) (50660175068).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Takeout_%E2%80%A2_Original_Past%C3%A9is_de_Bel%C3%A9m_(1837)_(50660175068).jpg",
-"q": "Pastéis de Belém"
+"f": "tools/cm/tt-montreal/76.jpg",
+"t": "File:View of Montreal in winter from Mount Royal.JPG",
+"a": "Jami430",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:View_of_Montreal_in_winter_from_Mount_Royal.JPG",
+"q": "Mount Royal winter"
 },
 {
-"f": "tools/cm/tt-lisbonne/50.jpg",
-"t": "File:Pastéis de Belém -1.jpg",
-"a": "claralieu",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Past%C3%A9is_de_Bel%C3%A9m_-1.jpg",
-"q": "Pastéis de Belém"
+"f": "tools/cm/tt-montreal/77.jpg",
+"t": "File:SPVM mounted police in Mount Royal Park in winter.jpg",
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:SPVM_mounted_police_in_Mount_Royal_Park_in_winter.jpg",
+"q": "Mount Royal winter"
+},
+{
+"f": "tools/cm/tt-montreal/78.jpg",
+"t": "File:Sledding on Mount Royal.JPG",
+"a": "Jami430",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Sledding_on_Mount_Royal.JPG",
+"q": "Mount Royal winter"
+}
+]
+},
+"tt-seoul": {
+"main": [
+{
+"f": "tools/cm/tt-seoul/1.jpg",
+"t": "File:Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg",
+"a": "Frank Schulenburg",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
+"q": "Gyeongbokgung incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/2.jpg",
+"t": "File:Front view of Jibokjae Hall under blue sky at Gyeongbokgung Palace in Seoul.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Front_view_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+"q": "Gyeongbokgung incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/3.jpg",
+"t": "File:Finely painted wooden ceiling of Jibokjae Hall seen from below at Gyeongbokgung Palace in Seoul.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Finely_painted_wooden_ceiling_of_Jibokjae_Hall_seen_from_below_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+"q": "Gyeongbokgung incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/4.jpg",
+"t": "File:Water reflection of Hyangwonjeong Pavilion at Gyeongbokgung Palace in Seoul.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Water_reflection_of_Hyangwonjeong_Pavilion_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+"q": "Gyeongbokgung incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/5.jpg",
+"t": "File:Bukchon-ro 11-gil street with hanok houses at blue hour in Bukchon Hanok Village Seoul.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+"q": "Bukchon Hanok Village"
+},
+{
+"f": "tools/cm/tt-seoul/6.jpg",
+"t": "File:Traditional hanok house with wooden doors along a steeply sloping street in Bukchon Hanok Village Seoul.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Traditional_hanok_house_with_wooden_doors_along_a_steeply_sloping_street_in_Bukchon_Hanok_Village_Seoul.jpg",
+"q": "Bukchon Hanok Village"
+},
+{
+"f": "tools/cm/tt-seoul/7.jpg",
+"t": "File:Gyedong-gil street with climbing plants at golden hour in Seoul South Korea.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Gyedong-gil_street_with_climbing_plants_at_golden_hour_in_Seoul_South_Korea.jpg",
+"q": "Bukchon Hanok Village"
+},
+{
+"f": "tools/cm/tt-seoul/8.jpg",
+"t": "File:Bukchon-ro 11-gil street with hanok houses in Bukchon Hanok Village Seoul.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_in_Bukchon_Hanok_Village_Seoul.jpg",
+"q": "Bukchon Hanok Village"
 }
 ],
-"beach": [
+"street": [
 {
-"f": "tools/cm/tt-lisbonne/54.jpg",
-"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662666991).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662666991).jpg",
-"q": "Carcavelos beach"
-},
-{
-"f": "tools/cm/tt-lisbonne/55.jpg",
-"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662669256).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662669256).jpg",
-"q": "Carcavelos beach"
-},
-{
-"f": "tools/cm/tt-lisbonne/56.jpg",
-"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662758252).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662758252).jpg",
-"q": "Carcavelos beach"
-},
-{
-"f": "tools/cm/tt-lisbonne/57.jpg",
-"t": "File:Sunset on Praia de Carcavelos • Carcavelos beach (50662756212).jpg",
-"a": "Sonse",
-"l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Sunset_on_Praia_de_Carcavelos_%E2%80%A2_Carcavelos_beach_(50662756212).jpg",
-"q": "Carcavelos beach"
-},
-{
-"f": "tools/cm/tt-lisbonne/59.jpg",
-"t": "File:Guincho June 2013-1.jpg",
-"a": "Alvesgaspar",
-"l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:Guincho_June_2013-1.jpg",
-"q": "Cascais beach incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/60.jpg",
-"t": "File:Guincho June 2013-2.jpg",
-"a": "Alvesgaspar",
-"l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:Guincho_June_2013-2.jpg",
-"q": "Cascais beach incategory:Quality_images"
-},
-{
-"f": "tools/cm/tt-lisbonne/61.jpg",
-"t": "File:Praia da Rainha - Q49323776.jpg",
-"a": "PESP/ Wikimedia",
-"l": "CC BY-SA 3.0",
-"u": "https://commons.wikimedia.org/wiki/File:Praia_da_Rainha_-_Q49323776.jpg",
-"q": "Cascais beach"
-},
-{
-"f": "tools/cm/tt-lisbonne/62.jpg",
-"t": "File:2019-06-09 Praia Da Rainha seen by Largo Praia Da Rainha Cascais.jpg",
-"a": "Alexmar983",
+"f": "tools/cm/tt-seoul/10.jpg",
+"t": "File:PJ view 1.jpg",
+"a": "kallerna",
 "l": "CC BY-SA 4.0",
-"u": "https://commons.wikimedia.org/wiki/File:2019-06-09_Praia_Da_Rainha_seen_by_Largo_Praia_Da_Rainha_Cascais.jpg",
-"q": "Cascais beach"
+"u": "https://commons.wikimedia.org/wiki/File:PJ_view_1.jpg",
+"q": "Myeongdong street incategory:Quality_images"
 },
 {
-"f": "tools/cm/tt-lisbonne/63.jpg",
-"t": "File:Cascais Praia da Rainha (53890743661).jpg",
-"a": "Jorge Franganillo",
+"f": "tools/cm/tt-seoul/11.jpg",
+"t": "File:PJ view 6.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:PJ_view_6.jpg",
+"q": "Myeongdong street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/12.jpg",
+"t": "File:PJ view 5.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:PJ_view_5.jpg",
+"q": "Myeongdong street incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/13.jpg",
+"t": "File:Street hongdae Seoul.jpg",
+"a": "U0894629",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Street_hongdae_Seoul.jpg",
+"q": "Hongdae street Seoul"
+},
+{
+"f": "tools/cm/tt-seoul/14.jpg",
+"t": "File:Hongdae, Seoul- Part II - Hongdae2237.jpg",
+"a": "lumoplank",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2237.jpg",
+"q": "Hongdae street Seoul"
+},
+{
+"f": "tools/cm/tt-seoul/15.jpg",
+"t": "File:Hongdae, Seoul- Part II - Hongdae2252.jpg",
+"a": "lumoplank",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Hongdae,_Seoul-_Part_II_-_Hongdae2252.jpg",
+"q": "Hongdae street Seoul"
+},
+{
+"f": "tools/cm/tt-seoul/16.jpg",
+"t": "File:Gyeonguiseon Forest Trail Park and Ttaeng-ttaeng Street in Seoul (near Hongdae, 4).jpg",
+"a": "Christian Bolz (크리스티안 볼츠)",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Gyeonguiseon_Forest_Trail_Park_and_Ttaeng-ttaeng_Street_in_Seoul_(near_Hongdae,_4).jpg",
+"q": "Hongdae street Seoul"
+}
+],
+"food": [
+{
+"f": "tools/cm/tt-seoul/17.jpg",
+"t": "File:Gwangjang Market, Seoul 02.jpg",
+"a": "Bgag",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_02.jpg",
+"q": "Gwangjang Market incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/18.jpg",
+"t": "File:Dongdaemun Shopping Complex, Seoul 2.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
+"q": "Gwangjang Market incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/19.jpg",
+"t": "File:Dongdaemun Shopping Complex, Seoul 4.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_4.jpg",
+"q": "Gwangjang Market incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/20.jpg",
+"t": "File:Octopus as food at Noryangjin Fisheries Wholesale Market in Seoul South Korea.jpg",
+"a": "Basile Morin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Octopus_as_food_at_Noryangjin_Fisheries_Wholesale_Market_in_Seoul_South_Korea.jpg",
+"q": "Korean street food Seoul incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/21.jpg",
+"t": "File:Deputy Secretary Blinken and Ambassador Lippert Enjoy Korean Food in Seoul - Flickr - U.S. Department of State.jpg",
+"a": "U.S. Department of State from United States",
+"l": "Public domain",
+"u": "https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Blinken_and_Ambassador_Lippert_Enjoy_Korean_Food_in_Seoul_-_Flickr_-_U.S._Department_of_State.jpg",
+"q": "Korean street food Seoul"
+},
+{
+"f": "tools/cm/tt-seoul/22.jpg",
+"t": "File:Seoul street food 2011 march 28.jpg",
+"a": "LinasD",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_28.jpg",
+"q": "Korean street food Seoul"
+},
+{
+"f": "tools/cm/tt-seoul/23.jpg",
+"t": "File:Seoul street food 2011 march 20.jpg",
+"a": "LinasD",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_20.jpg",
+"q": "Korean street food Seoul"
+},
+{
+"f": "tools/cm/tt-seoul/25.jpg",
+"t": "File:Tornado gamja (Seoul street food) tornado potato.jpg",
+"a": "tragrpx",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Tornado_gamja_(Seoul_street_food)_tornado_potato.jpg",
+"q": "Korean street food Seoul"
+}
+],
+"metro": [
+{
+"f": "tools/cm/tt-seoul/31.jpg",
+"t": "File:Suin–Bundang Line (Korail Class 319000) 20240713 (02).jpg",
+"a": "LandAndTree",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Suin%E2%80%93Bundang_Line_(Korail_Class_319000)_20240713_(02).jpg",
+"q": "Seoul Metropolitan Subway train"
+},
+{
+"f": "tools/cm/tt-seoul/32.jpg",
+"t": "File:Suin–Bundang Line (Korail Class 319000) 20240713 (01).jpg",
+"a": "LandAndTree",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Suin%E2%80%93Bundang_Line_(Korail_Class_319000)_20240713_(01).jpg",
+"q": "Seoul Metropolitan Subway train"
+},
+{
+"f": "tools/cm/tt-seoul/34.jpg",
+"t": "File:KwangwoonUniv-pf1.jpg",
+"a": "Cocapepper",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:KwangwoonUniv-pf1.jpg",
+"q": "Seoul Metropolitan Subway train"
+},
+{
+"f": "tools/cm/tt-seoul/37.jpg",
+"t": "File:Seoul-metro-220-Seolleung-station-platform-20181121-151412.jpg",
+"a": "LERK",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul-metro-220-Seolleung-station-platform-20181121-151412.jpg",
+"q": "Seoul subway station"
+},
+{
+"f": "tools/cm/tt-seoul/38.jpg",
+"t": "File:Seoul Station (Seoul Subway) 20230408 011.jpg",
+"a": "Mobius6",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_Station_(Seoul_Subway)_20230408_011.jpg",
+"q": "Seoul subway station"
+},
+{
+"f": "tools/cm/tt-seoul/39.jpg",
+"t": "File:Korail-Bundang-line-K215-Seolleung-station-platform-20181121-152700.jpg",
+"a": "LERK",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Korail-Bundang-line-K215-Seolleung-station-platform-20181121-152700.jpg",
+"q": "Seoul subway station"
+},
+{
+"f": "tools/cm/tt-seoul/40.jpg",
+"t": "File:Seoul Station (Seoul Subway) 20230408 010.jpg",
+"a": "Mobius6",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_Station_(Seoul_Subway)_20230408_010.jpg",
+"q": "Seoul subway station"
+}
+],
+"night": [
+{
+"f": "tools/cm/tt-seoul/42.jpg",
+"t": "File:Seoul night skyline 2018.jpg",
+"a": "Takipoint123",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_night_skyline_2018.jpg",
+"q": "Seoul night skyline"
+},
+{
+"f": "tools/cm/tt-seoul/44.jpg",
+"t": "File:Yeouido Night View 2010.jpg",
+"a": "Bryan Dorrough",
 "l": "CC BY 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Cascais_Praia_da_Rainha_(53890743661).jpg",
-"q": "Cascais beach"
+"u": "https://commons.wikimedia.org/wiki/File:Yeouido_Night_View_2010.jpg",
+"q": "Seoul night skyline"
 },
 {
-"f": "tools/cm/tt-lisbonne/67.jpg",
-"t": "File:Praia da Rainha - Portugal (8684841677).jpg",
-"a": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+"f": "tools/cm/tt-seoul/45.jpg",
+"t": "File:Seoul city skyline at night from Namsan Mountain (49174548523).jpg",
+"a": "Matt Kieffer from London, United Kingdom",
 "l": "CC BY-SA 2.0",
-"u": "https://commons.wikimedia.org/wiki/File:Praia_da_Rainha_-_Portugal_(8684841677).jpg",
-"q": "Cascais beach"
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
+"q": "Seoul night skyline"
+},
+{
+"f": "tools/cm/tt-seoul/46.jpg",
+"t": "File:Seoul city skyline at night from Namsan Mountain (49175035266).jpg",
+"a": "Matt Kieffer from London, United Kingdom",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul_city_skyline_at_night_from_Namsan_Mountain_(49175035266).jpg",
+"q": "Seoul night skyline"
+},
+{
+"f": "tools/cm/tt-seoul/47.jpg",
+"t": "File:N Seoul Tower view 2.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_view_2.jpg",
+"q": "Namsan Seoul Tower night incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-seoul/48.jpg",
+"t": "File:Namsan Tower, Seoul - Namsan2299.jpg",
+"a": "lumoplank",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Namsan_Tower,_Seoul_-_Namsan2299.jpg",
+"q": "Namsan Seoul Tower night"
+},
+{
+"f": "tools/cm/tt-seoul/52.jpg",
+"t": "File:N Seoul Tower view 1.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_view_1.jpg",
+"q": "Namsan Seoul Tower night"
+},
+{
+"f": "tools/cm/tt-seoul/54.jpg",
+"t": "File:Seoul-night-pano-cropped.jpg",
+"a": "KLuwak",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seoul-night-pano-cropped.jpg",
+"q": "Namsan Seoul Tower night"
+},
+{
+"f": "tools/cm/tt-seoul/55.jpg",
+"t": "File:Seul montaje.png",
+"a": "Bettyreategui",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Seul_montaje.png",
+"q": "Namsan Seoul Tower night"
+}
+],
+"river": [
+{
+"f": "tools/cm/tt-seoul/56.jpg",
+"t": "File:Han River and Han River Park from Jamsil Bridge (14219133434).jpg",
+"a": "Teddy Cross from Seoul, South Korea",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Han_River_and_Han_River_Park_from_Jamsil_Bridge_(14219133434).jpg",
+"q": "Han River Seoul park"
+},
+{
+"f": "tools/cm/tt-seoul/58.jpg",
+"t": "File:63 Building and Yeouido Han River Park at Night.jpg",
+"a": "Patrick Park",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:63_Building_and_Yeouido_Han_River_Park_at_Night.jpg",
+"q": "Han River Seoul park"
+},
+{
+"f": "tools/cm/tt-seoul/59.jpg",
+"t": "File:Yeouido Han River Seoul Bamseom Pixabay 1602524.jpg",
+"a": "pixabay: @heecheol890102",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Yeouido_Han_River_Seoul_Bamseom_Pixabay_1602524.jpg",
+"q": "Han River Seoul park"
+},
+{
+"f": "tools/cm/tt-seoul/60.jpg",
+"t": "File:Bicycles along Han River at night 20240430191634.jpg",
+"a": "TurnOnTheNight",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bicycles_along_Han_River_at_night_20240430191634.jpg",
+"q": "Han River Seoul park"
+},
+{
+"f": "tools/cm/tt-seoul/61.jpg",
+"t": "File:Han River, Banpo Bridge (36).jpg",
+"a": "Bryan Dorrough",
+"l": "Public domain",
+"u": "https://commons.wikimedia.org/wiki/File:Han_River,_Banpo_Bridge_(36).jpg",
+"q": "Banpo Bridge"
+},
+{
+"f": "tools/cm/tt-seoul/63.jpg",
+"t": "File:Banpo Bridge Fountain.jpg",
+"a": "Bryan Dorrough",
+"l": "Public domain",
+"u": "https://commons.wikimedia.org/wiki/File:Banpo_Bridge_Fountain.jpg",
+"q": "Banpo Bridge"
+},
+{
+"f": "tools/cm/tt-seoul/64.jpg",
+"t": "File:Banpo Bridge-1.jpg",
+"a": "Glabb",
+"l": "Public domain",
+"u": "https://commons.wikimedia.org/wiki/File:Banpo_Bridge-1.jpg",
+"q": "Banpo Bridge"
+},
+{
+"f": "tools/cm/tt-seoul/65.jpg",
+"t": "File:Han River, Banpo Bridge (46).jpg",
+"a": "Bryan Dorrough",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Han_River,_Banpo_Bridge_(46).jpg",
+"q": "Banpo Bridge"
+}
+]
+},
+"tt-dublin": {
+"main": [
+{
+"f": "tools/cm/tt-dublin/1.jpg",
+"t": "File:The Ha'Penny Bridge Dublin - Samuel Frederick Brocas.jpg",
+"a": "Samuel Frederick Brocas",
+"l": "Public domain",
+"u": "https://commons.wikimedia.org/wiki/File:The_Ha%27Penny_Bridge_Dublin_-_Samuel_Frederick_Brocas.jpg",
+"q": "Ha'penny Bridge Dublin"
+},
+{
+"f": "tools/cm/tt-dublin/2.jpg",
+"t": "File:Ha'penny Bridge, Dublin - 2022-07-20.jpg",
+"a": "The wub",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ha%27penny_Bridge,_Dublin_-_2022-07-20.jpg",
+"q": "Ha'penny Bridge Dublin"
+},
+{
+"f": "tools/cm/tt-dublin/3.jpg",
+"t": "File:Ha'Penny Bridge in Dublin, Ireland.jpg",
+"a": "Chris Rycroft",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ha%27Penny_Bridge_in_Dublin,_Ireland.jpg",
+"q": "Ha'penny Bridge Dublin"
+},
+{
+"f": "tools/cm/tt-dublin/5.jpg",
+"t": "File:Dubln - River Liffey with Ha'Penny Bridge in distance.jpg",
+"a": "P. Hughes",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dubln_-_River_Liffey_with_Ha%27Penny_Bridge_in_distance.jpg",
+"q": "Ha'penny Bridge Dublin"
+}
+],
+"street": [
+{
+"f": "tools/cm/tt-dublin/9.jpg",
+"t": "File:The Doors of Dublin (7580307812).jpg",
+"a": "Tim Sackton from Somerville, MA",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:The_Doors_of_Dublin_(7580307812).jpg",
+"q": "Dublin Georgian doors"
+},
+{
+"f": "tools/cm/tt-dublin/10.jpg",
+"t": "File:Doors Of Dublin - Henrietta Street 4282286979.jpg",
+"a": "William Murphy",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Doors_Of_Dublin_-_Henrietta_Street_4282286979.jpg",
+"q": "Dublin Georgian doors"
+},
+{
+"f": "tools/cm/tt-dublin/13.jpg",
+"t": "File:Henrietta Street - Dublin 6035930271.jpg",
+"a": "William Murphy",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Henrietta_Street_-_Dublin_6035930271.jpg",
+"q": "Dublin Georgian doors"
+},
+{
+"f": "tools/cm/tt-dublin/14.jpg",
+"t": "File:DORSET STREET SHOWS JUST HOW COMPLEX DUBLIN ACTUALLY IS (THE STREETS OF DUBLIN 2 AUGUST 2026)-272072.jpg",
+"a": "William Murphy",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:DORSET_STREET_SHOWS_JUST_HOW_COMPLEX_DUBLIN_ACTUALLY_IS_(THE_STREETS_OF_DUBLIN_2_AUGUST_2026)-272072.jpg",
+"q": "Dublin Georgian doors"
+},
+{
+"f": "tools/cm/tt-dublin/15.jpg",
+"t": "File:Royal Hotel Sanremo.jpg",
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Royal_Hotel_Sanremo.jpg",
+"q": "Grafton Street Dublin incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/16.jpg",
+"t": "File:Slug & Lettuce, St Mary Street, Cardiff.jpg",
+"a": "Dominic Nelson",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Slug_%26_Lettuce,_St_Mary_Street,_Cardiff.jpg",
+"q": "Grafton Street Dublin incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/17.jpg",
+"t": "File:Frankfurt vom Goetheturm 2026.jpg",
+"a": "Jörg Braukmann",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Frankfurt_vom_Goetheturm_2026.jpg",
+"q": "Grafton Street Dublin incategory:Quality_images"
+}
+],
+"food": [
+{
+"f": "tools/cm/tt-dublin/19.jpg",
+"t": "File:Fades and Blades. 130 Thomas Street, Dublin, Ireland. The oldest house in Dublin.jpg",
+"a": "Ridiculopathy",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Fades_and_Blades._130_Thomas_Street,_Dublin,_Ireland._The_oldest_house_in_Dublin.jpg",
+"q": "Dublin pub interior"
+},
+{
+"f": "tools/cm/tt-dublin/20.jpg",
+"t": "File:Belfast Pub - The Carrick (5701908670).jpg",
+"a": "William Murphy from Dublin, Ireland",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Belfast_Pub_-_The_Carrick_(5701908670).jpg",
+"q": "Dublin pub interior"
+},
+{
+"f": "tools/cm/tt-dublin/21.jpg",
+"t": "File:BleedingHorseInterior.jpg",
+"a": "Marcus Meissner",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:BleedingHorseInterior.jpg",
+"q": "Dublin pub interior"
+}
+],
+"metro": [
+{
+"f": "tools/cm/tt-dublin/22.jpg",
+"t": "File:Store Street, Dublin ( DSC6326).jpg",
+"a": "Matti Blume",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Store_Street,_Dublin_(_DSC6326).jpg",
+"q": "Luas tram Dublin incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/25.jpg",
+"t": "File:Lok 99 222 im Bahnhof Wernigerode.jpg",
+"a": "Richard Bartz",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lok_99_222_im_Bahnhof_Wernigerode.jpg",
+"q": "Luas tram Dublin incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/27.jpg",
+"t": "File:Volcán Miñiques, Chile, 2016-02-08, DD 52-55 PAN.jpg",
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Mi%C3%B1iques,_Chile,_2016-02-08,_DD_52-55_PAN.jpg",
+"q": "Luas tram Dublin incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/28.jpg",
+"t": "File:The sun and the moon in South New Brighton's beach, New Zealand.jpg",
+"a": "Michal Klajban",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:The_sun_and_the_moon_in_South_New_Brighton%27s_beach,_New_Zealand.jpg",
+"q": "Luas tram Dublin incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/29.jpg",
+"t": "File:Ireland Dublin AEC Routemaster BW 2025-09-15 14-54-50.jpg",
+"a": "Berthold Werner",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Ireland_Dublin_AEC_Routemaster_BW_2025-09-15_14-54-50.jpg",
+"q": "Dublin Bus incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/30.jpg",
+"t": "File:Dublin Bus route 38 bus May 2025.jpg",
+"a": "4300streetcar",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dublin_Bus_route_38_bus_May_2025.jpg",
+"q": "Dublin Bus"
+},
+{
+"f": "tools/cm/tt-dublin/31.jpg",
+"t": "File:Dublin Bus route 7 at Rotunda, Dublin Bus Head Office May 2025.jpg",
+"a": "4300streetcar",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dublin_Bus_route_7_at_Rotunda,_Dublin_Bus_Head_Office_May_2025.jpg",
+"q": "Dublin Bus"
+},
+{
+"f": "tools/cm/tt-dublin/32.jpg",
+"t": "File:Dublin Bus route 13C at Rotunda, Dublin Bus Head Office May 2025.jpg",
+"a": "4300streetcar",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dublin_Bus_route_13C_at_Rotunda,_Dublin_Bus_Head_Office_May_2025.jpg",
+"q": "Dublin Bus"
+},
+{
+"f": "tools/cm/tt-dublin/33.jpg",
+"t": "File:Dublin Bus route 15 bus May 2025 1.jpg",
+"a": "4300streetcar",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dublin_Bus_route_15_bus_May_2025_1.jpg",
+"q": "Dublin Bus"
+}
+],
+"night": [
+{
+"f": "tools/cm/tt-dublin/37.jpg",
+"t": "File:The Dogbones (Dublin Castle, London, 13 May 2010) -1.jpg",
+"a": "GanMed64",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:The_Dogbones_(Dublin_Castle,_London,_13_May_2010)_-1.jpg",
+"q": "Dublin pub music"
+},
+{
+"f": "tools/cm/tt-dublin/40.jpg",
+"t": "File:The Dogbones (Dublin Castle, London, 13 May 2010) -2.jpg",
+"a": "GanMed64",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:The_Dogbones_(Dublin_Castle,_London,_13_May_2010)_-2.jpg",
+"q": "Dublin pub music"
+},
+{
+"f": "tools/cm/tt-dublin/42.jpg",
+"t": "File:Covid - Dublin - 018.jpg",
+"a": "Cityswift",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Covid_-_Dublin_-_018.jpg",
+"q": "Dublin pub music"
+}
+],
+"coast": [
+{
+"f": "tools/cm/tt-dublin/43.jpg",
+"t": "File:A view of the Baily Lighthouse from the Howth Cliff Walk 01.jpg",
+"a": "Satdeep Gill",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Baily_Lighthouse_from_the_Howth_Cliff_Walk_01.jpg",
+"q": "Howth cliff walk incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/44.jpg",
+"t": "File:A view from the Howth Cliff Walk.jpg",
+"a": "Satdeep Gill",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:A_view_from_the_Howth_Cliff_Walk.jpg",
+"q": "Howth cliff walk incategory:Quality_images"
+},
+{
+"f": "tools/cm/tt-dublin/51.jpg",
+"t": "File:A view of the Baily Lighthouse from the Howth Cliff Walk 02.jpg",
+"a": "Satdeep Gill",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Baily_Lighthouse_from_the_Howth_Cliff_Walk_02.jpg",
+"q": "Howth cliff walk"
+},
+{
+"f": "tools/cm/tt-dublin/52.jpg",
+"t": "File:Howth - distant view of Howth Harbour from the cliffs.jpg",
+"a": "Barrowbob",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Howth_-_distant_view_of_Howth_Harbour_from_the_cliffs.jpg",
+"q": "Howth cliff walk"
+},
+{
+"f": "tools/cm/tt-dublin/53.jpg",
+"t": "File:Howth - distant view of Howth Harbour and Ireland's Eye from the cliffs.jpg",
+"a": "Barrowbob",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Howth_-_distant_view_of_Howth_Harbour_and_Ireland%27s_Eye_from_the_cliffs.jpg",
+"q": "Howth cliff walk"
+},
+{
+"f": "tools/cm/tt-dublin/55.jpg",
+"t": "File:On second thoughts, let's not do the cliff walk today - panoramio.jpg",
+"a": "andrew mcmillan",
+"l": "CC BY 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:On_second_thoughts,_let%27s_not_do_the_cliff_walk_today_-_panoramio.jpg",
+"q": "Howth cliff walk"
+},
+{
+"f": "tools/cm/tt-dublin/56.jpg",
+"t": "File:Dún Laoghaire Harbour (2023).jpg",
+"a": "Darren J. Prior",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:D%C3%BAn_Laoghaire_Harbour_(2023).jpg",
+"q": "Dún Laoghaire pier"
+},
+{
+"f": "tools/cm/tt-dublin/57.jpg",
+"t": "File:Towards Carlisle Pier, Dun Laoghaire - geograph.org.uk - 8045531.jpg",
+"a": "Gareth James",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Towards_Carlisle_Pier,_Dun_Laoghaire_-_geograph.org.uk_-_8045531.jpg",
+"q": "Dún Laoghaire pier"
+},
+{
+"f": "tools/cm/tt-dublin/58.jpg",
+"t": "File:Dun Laoghaire Marina pier - geograph.org.uk - 8045365.jpg",
+"a": "Gareth James",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dun_Laoghaire_Marina_pier_-_geograph.org.uk_-_8045365.jpg",
+"q": "Dún Laoghaire pier"
+},
+{
+"f": "tools/cm/tt-dublin/61.jpg",
+"t": "File:Dun Laoghaire West Pier - geograph.org.uk - 8045361.jpg",
+"a": "Gareth James",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Dun_Laoghaire_West_Pier_-_geograph.org.uk_-_8045361.jpg",
+"q": "Dún Laoghaire pier"
 }
 ]
 }
