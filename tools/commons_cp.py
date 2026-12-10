@@ -13,14 +13,14 @@ for k,slots in Q.items():
     res=[];seen=set()
     for q in qs:
       for qual in [' incategory:Quality_images','']:
-        p=dict(action='query',format='json',generator='search',gsrsearch='filetype:bitmap '+q+qual,gsrnamespace=6,gsrlimit=20,prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=1400)
+        p=dict(action='query',format='json',generator='search',gsrsearch='filetype:bitmap '+q+qual,gsrnamespace=6,gsrlimit=20,prop='imageinfo',iiprop='url|size|extmetadata',iiurlwidth=2400)
         try: d=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p)))
         except Exception as e: print(k,q,e);continue
         pages=sorted(d.get('query',{}).get('pages',{}).values(),key=lambda x:x.get('index',99))
         c=0
         for pg in pages:
           ii=(pg.get('imageinfo') or [{}])[0];w,h=ii.get('width',0),ii.get('height',0)
-          if pg['title'] in seen or w<1600 or w<h*1.25: continue
+          if pg['title'] in seen or w<2400: continue
           m=ii.get('extmetadata',{});lic=strip(m.get('LicenseShortName',{}).get('value'))
           if not re.search(r'CC BY|CC0|Public domain',lic,re.I): continue
           seen.add(pg['title']);n+=1;fn=f'tools/cm/{k}/{n}.jpg'
