@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-j2dYPgSGu/HY63Z/vk3VMVolqpw0IkQJpJzrKGjsQRA=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-9SQYRax5uglC6QuU0gP1aCcDULjZl+0LpcXolXOs3/Q=' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://i.ytimg.com https://server.arcgisonline.com https://escale-etudes.goatcounter.com; font-src 'self'; connect-src 'self' https://escale-assistant.contact-escale-app.workers.dev https://escale-temoignages.contact-escale-app.workers.dev https://tiles.openfreemap.org https://escale-etudes.goatcounter.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Escale destinations d'études</title>
@@ -66,6 +66,14 @@
 .av-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}.av-c{padding:0;overflow:hidden}.av-c>:not(.av-ph){margin-left:16px;margin-right:16px}.av-c>:last-child{margin-bottom:14px}
 .av-ph{position:relative;aspect-ratio:16/7;margin-bottom:10px}.av-ph img{width:100%;height:100%;object-fit:cover;display:block}.av-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.55))}
 .av-ph a{position:absolute;left:14px;bottom:10px;z-index:1;color:#fff;font-weight:800;font-size:18px;text-decoration:none}.av-ph a:hover{text-decoration:underline}.av-n{font-weight:700}
+.ck-top{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;margin-bottom:18px}.ck-top label{display:grid;gap:6px;font-size:13px;font-weight:700;color:var(--mute)}
+.ck-dep{font:inherit;font-size:15px;font-weight:600;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:var(--soft2);color:var(--ink)}
+.ck-seg{display:flex;background:var(--soft2);border:1px solid var(--line);border-radius:12px;padding:3px}.ck-seg button{font:inherit;font-size:14px;font-weight:700;border:0;background:none;color:var(--mute);padding:8px 14px;border-radius:9px;cursor:pointer}.ck-seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ck-pg{flex:1 1 220px;display:grid;gap:6px;font-size:13px;color:var(--mute);font-weight:600}.ck-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.ck-bar i{display:block;height:100%;background:#2bb886;border-radius:99px;transition:width .3s}
+.ck-g{margin-bottom:16px}.ck-g h4{margin:0 0 8px;font-size:15px}.ck-g h4 small{font-weight:600;color:var(--mute);font-size:13px;margin-left:6px}
+.ck-g ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ck-g li label{display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:start;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--soft2);cursor:pointer}
+.ck-g input{width:20px;height:20px;margin:2px 0 0;accent-color:#2bb886}.ck-g b{display:block;font-size:15px}.ck-g em{display:block;font-style:normal;font-weight:400;color:var(--mute);font-size:14px;line-height:1.45;margin-top:3px}
+.ck-g li.on b{text-decoration:line-through;opacity:.6}.ck-g li.on em{opacity:.6}.ck-g em a{color:var(--ink);font-weight:700}.ck-n{font-size:13px;color:var(--mute);margin:4px 0 0}
 </style>
 <style>[hidden]{display:none!important}
 /* VOICE everyday travel and study, airy and sure of itself, like an airline's best product page
@@ -1230,7 +1238,7 @@ html{scroll-padding-top:76px}
 <div class="panel" data-tab="apercu logement" id="s-carte"><h3><svg><use href="#i-pin"/></svg>Carte des quartiers</h3><div class="qmap"><div class="qmv" id="qMap"></div><ol class="qlist" id="qzList"></ol></div><p class="note2">Loyer estimé pour une chambre en colocation, selon le quartier. Distances à vol d'oiseau jusqu'au campus le plus proche.</p></div><div class="panel full" data-tab="apercu vie" id="s-trans"><h3><svg><use href="#i-bus"/></svg>Transports</h3><div id="fTrans"></div></div><div class="panel" data-tab="logement" id="s-quart"><h3><svg><use href="#i-pin"/></svg>Quartiers où loger</h3><ul class="list" id="fQuart"></ul></div>
 <div class="panel full" data-tab="logement" id="s-scam"><h3><svg><use href="#i-home"/></svg>Cette annonce est-elle une arnaque ?</h3><p class="scam-in">Tu as trouvé une annonce ? Coche tout ce qui correspond, le risque s’affiche en direct.</p><div id="scam"><div class="scam-q"></div><div class="scam-r" aria-live="polite"></div></div></div><div class="panel full" data-tab="logement" id="s-hlinks"><h3><svg><use href="#i-home"/></svg>Où chercher un logement</h3><div class="links" id="fHLinks"></div></div>
 <div class="panel full calc" data-tab="budget" id="s-calc"><h3><svg><use href="#i-wallet"/></svg>Calcule ton budget</h3><div class="calcg"><form class="cform" id="cForm"><label>Logement<select id="cHouse"><option value="room">Chambre en colocation</option><option value="studio">Studio</option><option value="dorm">Résidence universitaire</option><option value="host">Chez l'habitant</option></select></label><label>Repas<select id="cFood"><option value=".8">Je cuisine surtout moi-même</option><option value="1" selected>Un mélange des deux</option><option value="1.6">Je mange souvent dehors</option></select></label><label>Sorties<select id="cOut"><option value=".6">Plutôt calme</option><option value="1" selected>Normal</option><option value="1.7">Très festif</option></select></label><label>Durée du séjour<select id="cMonths"><option value="5">Un semestre (5 mois)</option><option value="10" selected>Une année (10 mois)</option><option value="12">12 mois</option></select></label><label>Voyages dans la région <output id="cTripsOut">4</output><input type="range" id="cTrips" min="0" max="10" value="4"></label><label class="chk"><input type="checkbox" id="cAmi"> Je suis boursier CROUS (AMI, 400 € par mois, 10 mois max)</label><label class="chk"><input type="checkbox" id="cEra"> Je pars avec une bourse Erasmus+</label><label>Autres aides par mois (bourse, région, parents)<input type="number" id="cAid" min="0" step="50" value="0" inputmode="numeric"></label></form><div class="cres" id="cRes"></div></div></div>
-<div class="panel full" data-tab="demarches" id="s-prep"><h3><svg><use href="#i-pass"/></svg>Avant de partir</h3><div id="fPrep"></div></div><div class="panel s2" data-tab="demarches" id="s-dlinks"><h3><svg><use href="#i-pass"/></svg>Visa et liens officiels</h3><div class="links" id="fDLinks"></div></div>
+<div class="panel full" data-tab="demarches" id="s-check"><h3><svg><use href="#i-pass"/></svg>Ta check-list de départ</h3><div id="fCheck"></div></div><div class="panel full" data-tab="demarches" id="s-prep"><h3><svg><use href="#i-pass"/></svg>Avant de partir</h3><div id="fPrep"></div></div><div class="panel s2" data-tab="demarches" id="s-dlinks"><h3><svg><use href="#i-pass"/></svg>Visa et liens officiels</h3><div class="links" id="fDLinks"></div></div>
 <div class="panel" data-tab="demarches" id="s-pvt"><h3><svg><use href="#i-plane"/></svg>Après les études</h3><div id="fPvt"></div></div>
 
 <div class="panel full" data-tab="vie" id="s-vid"><h3><svg><use href="#i-people"/></svg>Vidéos pour te projeter</h3><div class="vids" id="fVids"></div></div>
@@ -3562,6 +3570,61 @@ const photo=t=>`<div class="av-ph"><img src="img/${esc(t.c)}-s.jpg" alt="" loadi
 /* lien direct à partager : #raconte */
 const hr=()=>{if(location.hash==="#raconte")goForm(null)};
 addEventListener("hashchange",hr);setTimeout(hr,300);
+}
+
+/* check-list de départ, par ville, cochée et gardée dans le navigateur */
+{
+const EUID=new Set(["Suisse","Lituanie","Lettonie","Estonie","Grèce","Slovaquie","Roumanie","Croatie","Bulgarie","Slovénie","Chypre","Irlande","Portugal","Allemagne","Espagne","Pays-Bas","Danemark","Italie","Autriche","Tchéquie","Hongrie","Pologne","Suède","Finlande","Belgique","Norvège","Luxembourg","Malte","Islande"]);
+const MO=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
+const goTab=(t,id)=>`<a href="#" class="ck-l" data-tab="${t}"${id?` data-id="${id}"`:""}>`;
+function items(c,an){
+ const K=(typeof CTRY!=="undefined"&&CTRY[c.country])||{},V=K.visa||{},f=V.f||[0,0],fee=an?f[1]:f[0];
+ const eu=EUID.has(c.country),vt=(an?V.y:V.s)||"";
+ const L=[];
+ const add=(w,id,t,d)=>L.push({w,id,t,d});
+ /* 6 mois avant */
+ add(6,"cours","Valide ton choix de cours avec ton école et l'université d'accueil","C'est le contrat d'études (learning agreement) : sans lui, tes crédits risquent de ne pas être reconnus.");
+ if(K.lang)add(6,"langue","Vérifie le niveau de langue demandé",K.lang);
+ add(6,"bourses","Demande tes bourses",`Aide à la mobilité internationale (AMI) via ton école, aide de ta région${eu||c.country==="Royaume-Uni"?", Erasmus+":""}. Les dossiers ferment tôt. ${goTab("demarches","s-bourses")}Voir les bourses accessibles</a>`);
+ add(6,"papiers",eu?"Vérifie ta carte d'identité ou ton passeport":"Vérifie ton passeport",eu?"Il doit être valable pendant tout ton séjour.":"Il doit en général être valable au moins 6 mois après ta date de retour. Un renouvellement prend plusieurs semaines.");
+ /* 3 mois avant */
+ if(fee>0||!/^Pas de visa/i.test(vt))add(3,"visa",`Demande ton visa${fee>0?` (environ ${fee} €)`:""}`,vt+(V.u?` <a href="${esc(V.u)}" target="_blank" rel="noopener">Site officiel</a>`:""));
+ else add(3,"visa","Pas de visa à demander",vt);
+ add(3,"logement","Trouve ton logement",`Les résidences universitaires ferment vite, inscris-toi dès ton admission. ${goTab("logement","s-scam")}Vérifier une annonce</a> avant de payer quoi que ce soit.`);
+ if(K.ins&&K.ins[0])add(3,"sante","Organise ton assurance santé",K.ins[0]+(eu?"":" Vérifie aussi que ton assurance couvre le rapatriement."));
+ add(3,"vol","Réserve ton billet d'avion",`Réserver 2 à 3 mois avant coûte en général moins cher. ${goTab("apercu","s-vol")}Voir le prix du billet</a>`);
+ /* 1 mois avant */
+ add(1,"banque","Prépare ta carte bancaire","Une carte sans frais à l'étranger évite 2 à 3 % de frais par paiement. Préviens ta banque de ton départ.");
+ add(1,"tel","Règle ton téléphone",eu?"Dans l'Union européenne, ton forfait marche comme en France. Vérifie quand même les conditions de ton opérateur.":"Prends une eSIM ou une carte SIM locale à l'arrivée, ton forfait français coûtera très cher.");
+ add(1,"copies","Scanne tes documents importants","Passeport, visa, lettre d'admission, assurance : une copie sur ton téléphone et une dans tes emails.");
+ add(1,"france","Organise ta vie en France","Préavis de ton logement ou sous-location, CAF, abonnements, adresse pour ton courrier.");
+ if(!eu)add(1,"medecin","Passe chez ton médecin","Ordonnances pour la durée du séjour et vaccins conseillés pour le pays (site de l'Institut Pasteur).");
+ /* à l'arrivée */
+ add(0,"ariane","Inscris-toi sur Ariane et au registre des Français de l'étranger","Gratuit, sur diplomatie.gouv.fr et service-public.fr. Le consulat peut te joindre en cas de crise.");
+ if(!eu&&/sur place|carte|enregistr|ARC|FRRO|permis de résidence|résident/i.test(an?V.y||"":V.s||""))add(0,"arrivee","Fais tes démarches d'arrivée",an?V.y:V.s);
+ else if(an&&V.y&&!/^Pas de visa\.?$/i.test(V.y)&&/déclaration|enregistr|inscri/i.test(V.y))add(0,"arrivee","Fais tes démarches d'arrivée",V.y);
+ if(K.sec&&/enregistrement|police/i.test(K.sec[1]||""))add(0,"police","Respecte les règles locales",K.sec[1]);
+ return L}
+const GRP=[[6,"6 mois avant"],[3,"3 mois avant"],[1,"1 mois avant"],[0,"À l'arrivée"]];
+function guessDep(c){const K=(typeof CTRY!=="undefined"&&CTRY[c.country])||{},m=/Automne\s*:\s*(?:fin |mi-|début )?([a-zéû]+)/i.exec(K.cal||"");const i=m?MO.indexOf(m[1].toLowerCase()):8;return i<0?8:i}
+function render(c){const box=$("fCheck");if(!box||!c)return;
+ const st=ls.get("escale-check",{}),me=st[c.id]||{};
+ const an=me.an===true,dep=me.dep||(()=>{const d=new Date(),m=guessDep(c);let y=d.getFullYear();if(m<=d.getMonth())y++;return y+"-"+String(m+1).padStart(2,"0")})();
+ const [Y,M]=dep.split("-").map(Number),L=items(c,an),done=me.done||{},n=L.filter(x=>done[x.id]).length;
+ const when=w=>{if(!w)return "";const d=new Date(Y,M-1-w,1);return "d'ici "+MO[d.getMonth()]+" "+d.getFullYear()};
+ const opts=(()=>{const d=new Date(),o=[];for(let i=0;i<24;i++){const x=new Date(d.getFullYear(),d.getMonth()+i,1),v=x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0");o.push(`<option value="${v}"${v===dep?" selected":""}>${MO[x.getMonth()]} ${x.getFullYear()}</option>`)}return o.join("")})();
+ box.innerHTML=`<div class="ck-top"><label>Départ<select class="ck-dep">${opts}</select></label><div class="ck-seg" role="group" aria-label="Durée"><button type="button" data-an="0" aria-pressed="${!an}">Un semestre</button><button type="button" data-an="1" aria-pressed="${an}">Une année</button></div>
+ <div class="ck-pg"><div class="ck-bar"><i style="width:${Math.round(n/L.length*100)}%"></i></div><span>${n} sur ${L.length} fait${n>1?"s":""}</span></div></div>
+ ${GRP.map(([w,t])=>{const g=L.filter(x=>x.w===w);if(!g.length)return "";return `<div class="ck-g"><h4>${t}${w?` <small>${when(w)}</small>`:""}</h4><ul>${g.map(x=>`<li class="${done[x.id]?"on":""}"><label><input type="checkbox" data-id="${x.id}"${done[x.id]?" checked":""}><span><b>${esc(x.t)}</b><em>${x.d.includes("<a ")?x.d:esc(x.d)}</em></span></label></li>`).join("")}</ul></div>`}).join("")}
+ <p class="ck-n">Tes cases cochées restent sur cet appareil, sans compte. Les règles changent : vérifie toujours sur les sites officiels avant de déposer un dossier.</p>`;
+ const save=p=>{const s=ls.get("escale-check",{});s[c.id]=Object.assign(s[c.id]||{dep},p);ls.set("escale-check",s);render(c)};
+ box.querySelector(".ck-dep").onchange=e=>save({dep:e.target.value});
+ box.querySelectorAll(".ck-seg button").forEach(b=>b.onclick=()=>save({an:b.dataset.an==="1",dep}));
+ box.querySelectorAll("input[data-id]").forEach(i=>i.onchange=()=>{const d=Object.assign({},(ls.get("escale-check",{})[c.id]||{}).done);if(i.checked)d[i.dataset.id]=1;else delete d[i.dataset.id];save({done:d,dep})});
+ box.querySelectorAll(".ck-l").forEach(a=>a.onclick=e=>{e.preventDefault();const t=document.querySelector(`#tabs [data-t="${a.dataset.tab}"]`);if(t)t.click();const id=a.dataset.id;if(id)setTimeout(()=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})},120)})}
+/* la fiche se redessine quand on change de ville */
+{const u=$("fUnis");let last=null;const tick=()=>{if(sel&&sel!==last){last=sel;render(sel)}};if(u&&$("fCheck")){new MutationObserver(tick).observe(u,{childList:true});tick()}}
 }
 
 /* vues : accueil, fiche ville, mon année, comparer, écoles, campus */
